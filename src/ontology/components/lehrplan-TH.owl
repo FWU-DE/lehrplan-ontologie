@@ -23,25 +23,24 @@ Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030026>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030028>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030029>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030031>))
-Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030032>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030097>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030277>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030283>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030284>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030285>))
-Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030286>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030287>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030288>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030289>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030290>))
-Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030291>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030292>))
-Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030293>))
-Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030294>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030295>))
-Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030296>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030297>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030298>))
+Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030321>))
+Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030322>))
+Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030323>))
+Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030324>))
+Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030337>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000309>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000310>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000311>))
@@ -116,7 +115,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030019> ObjectIntersectionOf(
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030024> "Lernbereich (TH)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030024> "Mathe Primar
 Fremdsprach Primar, Englisch Sek I & II
-Heimat- und Sachkunde Primar, Natur und Technik Sek I")
+Heimat- und Sachkunde Primar, Natur und Technik Sek I
+NaWis Sek I & II")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030024> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030025> (Kompetenzbereich (TH))
@@ -127,7 +127,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030025> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030026> (Kompetenz (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030026> "Kompetenz (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030026> "Kompetenzbeschreibung (TH)")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030026> "Kompetenzbeschreibung (TH)"@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030026> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000479>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030028> (Lehrplanfragment (TH))
@@ -135,24 +135,16 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030026> ObjectIntersectionOf(
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030028> "Lehrplanfragment (TH)"@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030028> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000627>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030029> (Thema (TH))
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030029> (Themenfeld (TH))
 
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030029> "Thema (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030029> "Deutsch Sek I")
-SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030029> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030029> "Themenfeld (TH)"@de)
+SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030029> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030031> (Inhalt (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030031> "Inhalt (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030031> "Zentraler Inhalt (TH)")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030031> "Zentraler Inhalt (TH)"@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030031> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>)))
-
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030032> (Schwerpunkt (TH))
-
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030032> "Schwerpunkt (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030032> "Deutsch Gymnasium Sek I?
-Englisch Sek I und Sek II")
-SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030032> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030097> (Ziel (TH))
 
@@ -172,7 +164,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030283> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030284> (Möglicher inhaltlicher Aspekt (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030284> "Möglicher inhaltlicher Aspekt (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030284> "Englisch / Fremdsprache Primar")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030284> "Englisch / Fremdsprache Primar -> vermutlich veraltet")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030284> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0001014>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030285> (Thema und Kommunikationsbereich (TH))
@@ -181,22 +173,16 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030285> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030285> "Englisch / Fremdsprache Primar")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030285> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030286> (Einblick in andere Kulturen (TH))
-
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030286> "Einblick in andere Kulturen (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030286> "Englisch / Fremdsprache")
-SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030286> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
-
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030287> (Sprachfunktion/Redeabsicht (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030287> "Sprachfunktion/Redeabsicht (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030287> "Englisch / Fremdsprache Primar")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030287> "Englisch / Fremdsprache Primar -> vermutlich veraltet")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030287> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030288> (Mögliches sprachliche Mittel zur Realisierung der Redeabsichten (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030288> "Mögliches sprachliche Mittel zur Realisierung der Redeabsichten (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030288> "Englisch / Fremdsprache Primar")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030288> "Englisch / Fremdsprache Primar -> vermutlich veraltet")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030288> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0001014>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030289> (Thema und Situation (TH))
@@ -208,14 +194,10 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030289> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030290> (Wesentlicher inhaltlicher Schwerpunkt (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030290> "Wesentlicher inhaltlicher Schwerpunkt (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030290> "Englisch Sek I")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030290> "Schwerpunkt (TH)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030290> "Wesentlicher inhaltlicher Aspekt (TH)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030290> "Englisch Sek I & II")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030290> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>)))
-
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030291> (Wesentlicher inhaltlicher Aspekt (TH))
-
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030291> "Wesentlicher inhaltlicher Aspekt (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030291> "Englisch / Fremdsprache Sek I und II")
-SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030291> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030292> (Sprachliches Mittel (TH))
 
@@ -223,31 +205,12 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030292> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030292> "Englisch / Fremdsprache Sek I & II")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030292> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030293> (Structure (TH))
-
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030293> "Structure (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030293> "Englisch / Fremdsprache Sek I & II
-kommt nur unter dem Punkt \"Grammatik\" vor")
-SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030293> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
-
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030294> (Themenkomplex (TH))
-
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030294> "Themenkomplex (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030294> "Englisch / Fremdsprache Sek II Qualifikationsphase")
-SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030294> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
-
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030295> (Schülerexperiment (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030295> "Schülerexperiment (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030295> "Verbindlicher Schwerpunkt für Schülerexperimente (TH)")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030295> "Verbindlicher Schwerpunkt für Schülerexperimente (TH)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030295> "Physik")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030295> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>)))
-
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030296> (Projektvorschlag (TH))
-
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030296> "Projektvorschlag (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030296> "Physik")
-SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030296> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0001014>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030297> (Themenbereich (TH))
 
@@ -260,6 +223,35 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030297> ObjectIntersectionOf(
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030298> "Inhaltsbereich (TH)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030298> "Physik Sek II")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030298> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
+
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030321> (Leitidee (TH))
+
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030321> "Leitidee (TH)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030321> "Mathe Primar")
+SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030321> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
+
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030322> (Querschnittsaufgabe (TH))
+
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030322> "Querschnittsaufgabe (TH)"@de)
+SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030322> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0030326>)))
+
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030323> (Lernausgangslage (TH))
+
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030323> "Lernausgangslage (TH)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030323> "Lernvorraussetzung (TH)"@de)
+SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030323> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000479>)))
+
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030324> (Wahlbereich (TH))
+
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030324> "Wahlbereich (TH)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030324> "z.B. Mathe Gymnasium")
+SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030324> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
+
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030337> (Prinzip (TH))
+
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030337> "Prinzip (TH)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030337> "In den NaWis unter den Basiskonzepten")
+SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030337> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
 
 
 ############################
@@ -282,6 +274,7 @@ ObjectPropertyAssertion(<https://w3id.org/lehrplan/ontology/LP_0000026> <https:/
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000310> (Hauptschulabschlussbezogener Kurs (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000310> "Hauptschulabschlussbezogener Kurs (TH)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000310> "Anspruchsebene I (TH)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000310> "gilt für die Jahrgangsstufen 9-10")
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000834> <https://w3id.org/lehrplan/ontology/LP_0000310>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0001038> <https://w3id.org/lehrplan/ontology/LP_0000310>)
@@ -291,6 +284,7 @@ ObjectPropertyAssertion(<https://w3id.org/lehrplan/ontology/LP_0000026> <https:/
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000311> (Realschulabschlussbezogener Kurs (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000311> "Realschulabschlussbezogener Kurs (TH)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000311> "Anspruchsebene II (TH)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000311> "gilt für die Jahrgangsstufen 9-10")
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000832> <https://w3id.org/lehrplan/ontology/LP_0000311>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0001038> <https://w3id.org/lehrplan/ontology/LP_0000311>)
@@ -339,6 +333,7 @@ ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0001038> <https://w3id.org
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0030359> (Gymnasialniveau Sek I (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030359> "Gymnasialniveau Sek I (TH)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030359> "Anspruchsebene III (TH)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030359> "Niveau für den Erwerb der allgemeinen Hochschulreife Sek I (TH)"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000069> <https://w3id.org/lehrplan/ontology/LP_0030359>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0001038> <https://w3id.org/lehrplan/ontology/LP_0030359>)
