@@ -22,7 +22,6 @@ Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000079>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000081>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000085>))
 Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000024>))
-Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000555>))
 Declaration(NamedIndividual(<http://qudt.org/vocab/unit/MIN>))
 Declaration(NamedIndividual(<https://qudt.org/vocab/unit/HR>))
 
@@ -42,7 +41,7 @@ SubObjectPropertyOf(<https://w3id.org/lehrplan/ontology/LP_0000017> <http://purl
 
 SubObjectPropertyOf(<https://w3id.org/lehrplan/ontology/LP_0000026> <https://w3id.org/lehrplan/ontology/LP_0000024>)
 
-# Object Property: <https://w3id.org/lehrplan/ontology/LP_0000029> (of federal state)
+# Object Property: <https://w3id.org/lehrplan/ontology/LP_0000029> (von Bundesland)
 
 SubObjectPropertyOf(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_0000024>)
 
@@ -73,10 +72,6 @@ SubObjectPropertyOf(<https://w3id.org/lehrplan/ontology/LP_0000495> <http://purl
 # Object Property: <https://w3id.org/lehrplan/ontology/LP_0000537> (hat Schulfach)
 
 SubObjectPropertyOf(<https://w3id.org/lehrplan/ontology/LP_0000537> <https://w3id.org/lehrplan/ontology/LP_0000024>)
-
-# Object Property: <https://w3id.org/lehrplan/ontology/LP_0000555> (ist Schulartrolle von)
-
-SubObjectPropertyOf(<https://w3id.org/lehrplan/ontology/LP_0000555> <http://purl.obolibrary.org/obo/RO_0000081>)
 
 # Object Property: <https://w3id.org/lehrplan/ontology/LP_0000812> (für Schulart)
 
@@ -148,7 +143,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000012> ObjectIntersectionOf(
 
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000013> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000016> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <https://w3id.org/lehrplan/ontology/LP_0000010>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0000019> (Schulabschlussspezifikation)
+# Class: <https://w3id.org/lehrplan/ontology/LP_0000019> (Schulabschluss)
 
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000019> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/IAO_0000030> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000136> <https://w3id.org/lehrplan/ontology/LP_0000008>)))
 
@@ -189,11 +184,10 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000347> <http://purl.obolibra
 
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000438> <http://purl.obolibrary.org/obo/IAO_0000030>)
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0000475> (Schulartfunktion)
+# Class: <https://w3id.org/lehrplan/ontology/LP_0000475> (Schulart Rolle)
 
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000475> <http://purl.obolibrary.org/obo/BFO_0000023>)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000475> ObjectSomeValuesFrom(<https://w3id.org/lehrplan/ontology/LP_0000024> <https://w3id.org/lehrplan/ontology/LP_0000111>))
-SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000475> ObjectSomeValuesFrom(<https://w3id.org/lehrplan/ontology/LP_0000555> <https://w3id.org/lehrplan/ontology/LP_0000809>))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000478> (function specification)
 
