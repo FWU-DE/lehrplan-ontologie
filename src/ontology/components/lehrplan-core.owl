@@ -121,13 +121,11 @@ Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000029>))
 Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000047>))
 Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000071>))
 Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000086>))
-Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000343>))
 Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000440>))
 Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000483>))
 Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000495>))
 Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000537>))
 Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000550>))
-Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000555>))
 Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000556>))
 Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000565>))
 Declaration(ObjectProperty(<https://w3id.org/lehrplan/ontology/LP_0000566>))
@@ -301,12 +299,12 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3
 #   Object Properties
 ############################
 
-# Object Property: <http://purl.obolibrary.org/obo/BFO_0000050> (ist Teil von)
+# Object Property: <http://purl.obolibrary.org/obo/BFO_0000050> (part of)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000050> "ist Teil von"@de)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000050> "part of"@en)
 
-# Object Property: <http://purl.obolibrary.org/obo/BFO_0000051> (hat Teil)
+# Object Property: <http://purl.obolibrary.org/obo/BFO_0000051> (has part)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000051> "has part"@en)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000051> "hat Teil"@de)
@@ -329,7 +327,7 @@ Systems of units may distinguish between base and derived units. Base units are 
 AnnotationAssertion(rdfs:label <http://qudt.org/schema/qudt/hasUnit> "has unit"@en)
 AnnotationAssertion(rdfs:label <http://qudt.org/schema/qudt/hasUnit> "hat Einheit"@de)
 
-# Object Property: <https://w3id.org/lehrplan/ontology/LP_0000017> (konkretisiert Lehrplan)
+# Object Property: <https://w3id.org/lehrplan/ontology/LP_0000017> (concretizes curriculum)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000017> "concretizes curriculum"@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000017> "konkretisiert Lehrplan"@de)
@@ -354,13 +352,13 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000026> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000026> "hat Jahrgangsstufe"@de)
 ObjectPropertyRange(<https://w3id.org/lehrplan/ontology/LP_0000026> <https://w3id.org/lehrplan/ontology/LP_0000009>)
 
-# Object Property: <https://w3id.org/lehrplan/ontology/LP_0000029> (of federal state)
+# Object Property: <https://w3id.org/lehrplan/ontology/LP_0000029> (von Bundesland)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000029> "of federal state"@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000029> "von Bundesland"@de)
 ObjectPropertyRange(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_0000040>)
 
-# Object Property: <https://w3id.org/lehrplan/ontology/LP_0000047> (has educational level)
+# Object Property: <https://w3id.org/lehrplan/ontology/LP_0000047> (hat Schulstufe)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000047> "has educational level"@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000047> "hat Schulstufe"@de)
@@ -376,14 +374,6 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000071> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000086> "is niveau of"@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000086> "ist Niveau von"@de)
 InverseObjectProperties(<https://w3id.org/lehrplan/ontology/LP_0000086> <https://w3id.org/lehrplan/ontology/LP_0000840>)
-
-# Object Property: <https://w3id.org/lehrplan/ontology/LP_0000343> (hat Schulartfunktion)
-
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000343> "has school type function"@en)
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000343> "hat Schulartfunktion"@de)
-SubObjectPropertyOf(<https://w3id.org/lehrplan/ontology/LP_0000343> <http://purl.obolibrary.org/obo/RO_0000087>)
-InverseObjectProperties(<https://w3id.org/lehrplan/ontology/LP_0000343> <https://w3id.org/lehrplan/ontology/LP_0000555>)
-ObjectPropertyRange(<https://w3id.org/lehrplan/ontology/LP_0000343> <https://w3id.org/lehrplan/ontology/LP_0000475>)
 
 # Object Property: <https://w3id.org/lehrplan/ontology/LP_0000440> (für Bildungsgangabschnitt)
 
@@ -436,10 +426,6 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000550> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000550> "hat Gültigkeitsbereich"@de)
 SubObjectPropertyOf(<https://w3id.org/lehrplan/ontology/LP_0000550> <https://w3id.org/lehrplan/ontology/LP_0000024>)
 ObjectPropertyRange(<https://w3id.org/lehrplan/ontology/LP_0000550> <https://w3id.org/lehrplan/ontology/LP_0000547>)
-
-# Object Property: <https://w3id.org/lehrplan/ontology/LP_0000555> (ist Schulartrolle von)
-
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000555> "ist Schulartrolle von"@de)
 
 # Object Property: <https://w3id.org/lehrplan/ontology/LP_0000556> (hat Oberstufensphase)
 
@@ -557,7 +543,7 @@ SubDataPropertyOf(<https://w3id.org/lehrplan/ontology/LP_0000548> <https://w3id.
 DataPropertyDomain(<https://w3id.org/lehrplan/ontology/LP_0000548> <https://w3id.org/lehrplan/ontology/LP_0000547>)
 DataPropertyRange(<https://w3id.org/lehrplan/ontology/LP_0000548> xsd:dateTimeStamp)
 
-# Data Property: <https://w3id.org/lehrplan/ontology/LP_0000549> (bis Datum)
+# Data Property: <https://w3id.org/lehrplan/ontology/LP_0000549> (to date)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000549> "bis Datum"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000549> "to date"@en)
@@ -578,7 +564,7 @@ DataPropertyRange(<https://w3id.org/lehrplan/ontology/LP_0000553> xsd:dateTimeSt
 #   Classes
 ############################
 
-# Class: <http://purl.obolibrary.org/obo/IAO_0000027> (data entity)
+# Class: <http://purl.obolibrary.org/obo/IAO_0000027> (data item)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/IAO_0000027> "data item"@en)
 
@@ -715,7 +701,7 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3
 The specification establishes the conditions under which successful completion of a specified educational track qualifies a person to bear the role. It describes the qualification’s designation, the required educational achievements, and the entitlements associated with holding it.
 These specifications may differ according to the school type, federal state, and educational track. Examples include specifications for the “Erster Schulabschluss”, the “Mittlerer Schulabschluss”, and the “Allgemeine Hochschulreife” (Abitur).
 The specification is distinct from both the qualification role borne by an individual person and the certificate documenting its conferral."@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000019> "Ein Schulabchluss ist eine Informationseinheit, die eine Schulabschlussrolle beschreibt, die Anforderungen für deren offizielle Verleihung an eine Person festlegt und die mit dieser Rolle verbundenen Bildungs- oder Beschäftigungsansprüche definiert.
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000019> "Ein Schulabschluss ist eine Informationseinheit, die eine Schulabschlussrolle beschreibt, die Anforderungen für deren offizielle Verleihung an eine Person festlegt und die mit dieser Rolle verbundenen Bildungs- oder Beschäftigungsansprüche definiert.
 Die Spezifikation legt die Bedingungen fest, unter denen der erfolgreiche Abschluss eines bestimmten Bildungswegs eine Person dazu berechtigt, diese Rolle einzunehmen. Sie beschreibt die Bezeichnung des Abschlusses, die erforderlichen akademischen Leistungen und die mit dem Besitz des Abschlusses verbundenen Ansprüche.
 Diese Spezifikationen können je nach Schulart, Bundesland und Bildungsweg variieren. Beispiele hierfür sind Spezifikationen für den „Ersten Schulabschluss“, den „Mittleren Schulabschluss“ und die „Allgemeine Hochschulreife“ (Abitur).
 Die Spezifikation unterscheidet sich sowohl von der Qualifikationsrolle, die eine Person innehat, als auch von dem Zeugnis, das die Verleihung dieser Qualifikation dokumentiert."@de)
@@ -1255,7 +1241,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000809> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000809> "school"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000809> "Eine Schule ist eine Organisation (Bildungseinrichtung), in der Lernende im Rahmen eines geregelten Bildungsauftrags nach verbindlichen Lehrplänen unterrichtet werden."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000809> "School is an organization (educational institution) that provides organized and continuous instruction and learning for students, typically within a defined educational framework, curriculum, and governance structure."@en)
-SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000809> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000808> ObjectSomeValuesFrom(<https://w3id.org/lehrplan/ontology/LP_0000343> <https://w3id.org/lehrplan/ontology/LP_0000475>)))
+SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000809> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000808> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000475> ObjectSomeValuesFrom(<https://w3id.org/lehrplan/ontology/LP_0000024> <https://w3id.org/lehrplan/ontology/LP_0000111>)))))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000810> (school class)
 
@@ -1425,10 +1411,10 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030266> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030266> "Kompetenz (Bistas)"@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030266> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000536> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000479>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030267> (Allgemeinbildende Schule)
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030267> (Allgemeinbildende Schulart)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0030267> "Eine allgemeinbildende Schule ist eine Schulart, deren Bildungsauftrag vorrangig auf die Vermittlung einer allgemeinen, nicht berufsbezogenen Bildung ausgerichtet ist und auf weiterführende Schul- oder Bildungsabschlüsse vorbereitet."@de)
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030267> "Allgemeinbildende Schule"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030267> "Allgemeinbildende Schulart"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030267> "Eine allgemeinbildende Schulart ist eine Schulart, deren Bildungsauftrag vorrangig auf die Vermittlung einer allgemeinen, nicht berufsbezogenen Bildung ausgerichtet ist und auf weiterführende Schul- oder Bildungsabschlüsse vorbereitet."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030267> <https://w3id.org/lehrplan/ontology/LP_0000111>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030268> (Basiskonzept (Bistas))
@@ -1447,16 +1433,16 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https:/
 Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030269> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000536> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030319> (Berufsbildende Schule)
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030319> (Berufsbildende Schulart)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0030319> "Eine berufsbildende Schule ist eine Schulart, deren Bildungsauftrag schwerpunktmäßig auf die berufliche Bildung und Qualifizierung ausgerichtet ist und die auf die Aufnahme, Ausübung oder Höherqualifizierung in beruflichen Tätigkeiten vorbereitet."@de)
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030319> "Berufsbildende Schule"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030319> "Berufsbildende Schulart"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030319> "Eine berufsbildende Schulart ist eine Schulart, deren Bildungsauftrag schwerpunktmäßig auf die berufliche Bildung und Qualifizierung ausgerichtet ist und die auf die Aufnahme, Ausübung oder Höherqualifizierung in beruflichen Tätigkeiten vorbereitet."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030319> <https://w3id.org/lehrplan/ontology/LP_0000111>)
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030320> (Förderschule)
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030320> (Förderschulart)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0030320> "Eine Förderschule ist eine Schualrt für Schülerinnen und Schüler mit festgestelltem sonderpädagogischem Förderbedarf, die durch spezielle pädagogische, therapeutische und organisatorische Maßnahmen eine individuelle Förderung gewährleisten."@de)
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030320> "Förderschule"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030320> "Förderschulart"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030320> "Die Förderschulart ist eine Schulart für Schülerinnen und Schüler mit festgestelltem sonderpädagogischem Förderbedarf, die durch spezielle pädagogische, therapeutische und organisatorische Maßnahmen eine individuelle Förderung gewährleisten."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030320> <https://w3id.org/lehrplan/ontology/LP_0000111>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030325> (CE-Querschnittsthema)
@@ -1939,7 +1925,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000001> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000001> "1.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000001>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000002> (class level 2)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000002> (Jahrgangsstufe 2)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000002> "2"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000002> "Jahrgangsstufe 2"@de)
@@ -1947,7 +1933,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000002> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000002> "2.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000002>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000003> (Jahrgangsstufe 3)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000003> (class level 3)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000003> "3"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000003> "Jahrgangsstufe 3"@de)
@@ -1963,7 +1949,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000004> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000004> "4.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000004>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000005> (class level 5)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000005> (Jahrgangsstufe 5)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000005> "5"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000005> "Jahrgangsstufe 5"@de)
@@ -1971,7 +1957,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000005> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000005> "5.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000005>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000006> (class level 6)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000006> (Jahrgangsstufe 6)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000006> "6"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000006> "Jahrgangsstufe 6"@de)
@@ -1979,7 +1965,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000006> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000006> "6.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000006>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000007> (class level 7)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000007> (Jahrgangsstufe 7)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000007> "7"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000007> "Jahrgangsstufe 7"@de)
@@ -1987,7 +1973,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000007> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000007> "7.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000007>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000008> (class level 8)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000008> (Jahrgangsstufe 8)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000008> "8"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000008> "Jahrgangsstufe 8"@de)
@@ -1995,7 +1981,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000008> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000008> "8.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000008>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000009> (class level 9)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000009> (Jahrgangsstufe 9)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000009> "9"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000009> "Jahrgangsstufe 9"@de)
@@ -2003,7 +1989,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000009> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000009> "9.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000009>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000010> (Jahrgangsstufe 10)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000010> (class level 10)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000010> "10"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000010> "Jahrgangsstufe 10"@de)
@@ -2011,7 +1997,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000010> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000010> "10.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000010>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000011> (Jahrgangsstufe 11)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000011> (class level 11)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000011> "11"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000011> "Jahrgangsstufe 11"@de)
@@ -2019,7 +2005,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000011> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000011> "11.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000011>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000012> (Jahrgangsstufe 12)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000012> (class level 12)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000012> "12"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000012> "Jahrgangsstufe 12"@de)
