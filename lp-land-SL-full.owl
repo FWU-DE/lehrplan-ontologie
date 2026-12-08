@@ -17,15 +17,16 @@ Prefix(ontology:=<https://w3id.org/lehrplan/ontology/>)
 
 
 Ontology(<https://w3id.org/lehrplan/ontology/SL>
-<https://w3id.org/lehrplan/ontology/SL/1.0.0rc6>
-Annotation(terms:bibliographicCitation "Lehrplan Ontology. Version 1.0.0rc6, https://w3id.org/lehrplan/ontology")
-Annotation(terms:created "2026-10-25")
+<https://w3id.org/lehrplan/ontology/SL/1.0.0rc7>
+Annotation(terms:bibliographicCitation "Lehrplan Ontology. Version 1.0.0rc7, https://w3id.org/lehrplan/ontology")
+Annotation(terms:created "2026-12-08")
 Annotation(terms:creator <https://orcid.org/0000-0001-6378-2618>)
 Annotation(terms:creator <https://orcid.org/0000-0001-7192-7143>)
 Annotation(terms:creator "Almut Steinlein"@de)
 Annotation(terms:creator "Cindy Bloes"@de)
 Annotation(terms:creator "Johann Bergh"@de)
 Annotation(terms:creator "Laura Junghanns"@de)
+Annotation(terms:creator "Winfried Prokert"@de)
 Annotation(terms:description "Diese Ontologie ist eine formale Repräsentation, die die grundlegenden Konzepte und ihre Beziehungen zueinander im Bereich der Lehrplangestaltung und -umsetzung im deutschen Schulsystem erfasst."@de)
 Annotation(terms:description "This ontology is a formal representation that captures the fundamental concepts and their relationships to one another in the field of curriculum design and implementation of the German school system."@en)
 Annotation(terms:license <https://creativecommons.org/licenses/by-sa/4.0/>)
@@ -33,8 +34,8 @@ Annotation(terms:subject "Lehrplan Saarland")
 Annotation(terms:title "Curriculum Ontology"@en)
 Annotation(terms:title "Lehrplan Ontologie"@de)
 Annotation(doap:repository <https://github.com/FWU-DE/lehrplan-ontologie>)
-Annotation(owl:priorVersion <https://w3id.org/lehrplan/ontology/>)
-Annotation(owl:versionInfo "1.0.0rc6")
+Annotation(owl:priorVersion <https://w3id.org/lehrplan/ontology/1.0.0rc6>)
+Annotation(owl:versionInfo "1.0.0rc7")
 
 Declaration(Class(obo:BFO_0000001))
 Declaration(Class(obo:BFO_0000002))
@@ -239,8 +240,11 @@ Declaration(Class(ontology:LP_0030263))
 Declaration(Class(ontology:LP_0030264))
 Declaration(Class(ontology:LP_0030265))
 Declaration(Class(ontology:LP_0030266))
+Declaration(Class(ontology:LP_0030267))
 Declaration(Class(ontology:LP_0030268))
 Declaration(Class(ontology:LP_0030269))
+Declaration(Class(ontology:LP_0030319))
+Declaration(Class(ontology:LP_0030320))
 Declaration(Class(ontology:LP_0030325))
 Declaration(Class(ontology:LP_0030335))
 Declaration(Class(ontology:LP_0030361))
@@ -268,6 +272,7 @@ Declaration(ObjectProperty(obo:RO_0002234))
 Declaration(ObjectProperty(obo:RO_0002352))
 Declaration(ObjectProperty(obo:RO_0002353))
 Declaration(ObjectProperty(<http://qudt.org/schema/qudt/hasUnit>))
+Declaration(ObjectProperty(skos:closeMatch))
 Declaration(ObjectProperty(skos:exactMatch))
 Declaration(ObjectProperty(skos:topConceptOf))
 Declaration(ObjectProperty(ontology:LP_0000017))
@@ -278,13 +283,11 @@ Declaration(ObjectProperty(ontology:LP_0000029))
 Declaration(ObjectProperty(ontology:LP_0000047))
 Declaration(ObjectProperty(ontology:LP_0000071))
 Declaration(ObjectProperty(ontology:LP_0000086))
-Declaration(ObjectProperty(ontology:LP_0000343))
 Declaration(ObjectProperty(ontology:LP_0000440))
 Declaration(ObjectProperty(ontology:LP_0000483))
 Declaration(ObjectProperty(ontology:LP_0000495))
 Declaration(ObjectProperty(ontology:LP_0000537))
 Declaration(ObjectProperty(ontology:LP_0000550))
-Declaration(ObjectProperty(ontology:LP_0000555))
 Declaration(ObjectProperty(ontology:LP_0000556))
 Declaration(ObjectProperty(ontology:LP_0000565))
 Declaration(ObjectProperty(ontology:LP_0000566))
@@ -369,6 +372,7 @@ Declaration(NamedIndividual(<http://w3id.org/kim/schulfaecher/s1044>))
 Declaration(NamedIndividual(<http://w3id.org/kim/schulfaecher/s1045>))
 Declaration(NamedIndividual(<http://w3id.org/kim/schulfaecher/s1046>))
 Declaration(NamedIndividual(<http://w3id.org/kim/schulfaecher/s1047>))
+Declaration(NamedIndividual(<http://w3id.org/kim/schulfaecher/s1048>))
 Declaration(NamedIndividual(<http://w3id.org/kim/schulfaecher/s1051>))
 Declaration(NamedIndividual(<http://w3id.org/kim/schulfaecher/s1052>))
 Declaration(NamedIndividual(<http://w3id.org/kim/schulfaecher/s1058>))
@@ -637,7 +641,7 @@ AnnotationAssertion(skos:definition ontology:LP_0000015 "IRIs or similar locator
 #   Object Properties
 ############################
 
-# Object Property: obo:BFO_0000050 (ist Teil von)
+# Object Property: obo:BFO_0000050 (part of)
 
 AnnotationAssertion(obo:IAO_0000112 obo:BFO_0000050 "my brain is part of my body (continuant parthood, two material entities)"@en)
 AnnotationAssertion(obo:IAO_0000112 obo:BFO_0000050 "my stomach cavity is part of my stomach (continuant parthood, immaterial entity is part of material entity)"@en)
@@ -937,14 +941,6 @@ AnnotationAssertion(rdfs:label ontology:LP_0000086 "ist Niveau von"@de)
 SubObjectPropertyOf(ontology:LP_0000086 obo:IAO_0000136)
 InverseObjectProperties(ontology:LP_0000086 ontology:LP_0000840)
 
-# Object Property: ontology:LP_0000343 (hat Schulartfunktion)
-
-AnnotationAssertion(rdfs:label ontology:LP_0000343 "has school type function"@en)
-AnnotationAssertion(rdfs:label ontology:LP_0000343 "hat Schulartfunktion"@de)
-SubObjectPropertyOf(ontology:LP_0000343 obo:RO_0000087)
-InverseObjectProperties(ontology:LP_0000343 ontology:LP_0000555)
-ObjectPropertyRange(ontology:LP_0000343 ontology:LP_0000475)
-
 # Object Property: ontology:LP_0000440 (für Bildungsgangabschnitt)
 
 AnnotationAssertion(rdfs:label ontology:LP_0000440 "for educational track"@en)
@@ -1000,11 +996,6 @@ AnnotationAssertion(rdfs:label ontology:LP_0000550 "has validity scope"@en)
 AnnotationAssertion(rdfs:label ontology:LP_0000550 "hat Gültigkeitsbereich"@de)
 SubObjectPropertyOf(ontology:LP_0000550 ontology:LP_0000024)
 ObjectPropertyRange(ontology:LP_0000550 ontology:LP_0000547)
-
-# Object Property: ontology:LP_0000555 (ist Schulartrolle von)
-
-AnnotationAssertion(rdfs:label ontology:LP_0000555 "ist Schulartrolle von"@de)
-SubObjectPropertyOf(ontology:LP_0000555 obo:RO_0000081)
 
 # Object Property: ontology:LP_0000556 (hat Oberstufensphase)
 
@@ -1130,7 +1121,7 @@ SubDataPropertyOf(ontology:LP_0000548 ontology:LP_0000344)
 DataPropertyDomain(ontology:LP_0000548 ontology:LP_0000547)
 DataPropertyRange(ontology:LP_0000548 xsd:dateTimeStamp)
 
-# Data Property: ontology:LP_0000549 (to date)
+# Data Property: ontology:LP_0000549 (bis Datum)
 
 AnnotationAssertion(rdfs:label ontology:LP_0000549 "bis Datum"@de)
 AnnotationAssertion(rdfs:label ontology:LP_0000549 "to date"@en)
@@ -1598,9 +1589,9 @@ AnnotationAssertion(rdfs:label ontology:LP_0000007 "learning process"@en)
 AnnotationAssertion(skos:definition ontology:LP_0000007 "A natural process that occurs in a person (bearer). It might be caused by a teaching process."@en)
 SubClassOf(ontology:LP_0000007 obo:BFO_0000015)
 
-# Class: ontology:LP_0000008 (school-leaving qualification role)
+# Class: ontology:LP_0000008 (Schulabschluss Rolle)
 
-AnnotationAssertion(rdfs:label ontology:LP_0000008 "Schulabschluss"@de)
+AnnotationAssertion(rdfs:label ontology:LP_0000008 "Schulabschluss Rolle"@de)
 AnnotationAssertion(rdfs:label ontology:LP_0000008 "school-leaving qualification role"@en)
 AnnotationAssertion(skos:definition ontology:LP_0000008 "A school-leaving qualification role is a role inherent in a person, conferred through official recognition of successful completion of a specified school educational track, and associated with eligibility for specified further educational or employment opportunities."@en)
 AnnotationAssertion(skos:definition ontology:LP_0000008 "Ein Schulabschluss ist ein einer Person innewohnender Status (Rolle), der durch die offizielle Anerkennung des erfolgreichen Abschlusses eines bestimmten schulischen Bildungswegs verliehen wird und mit der Berechtigung zu bestimmten Weiterbildungs- oder Beschäftigungsmöglichkeiten verbunden ist."@de)
@@ -1608,7 +1599,7 @@ SubClassOf(ontology:LP_0000008 obo:BFO_0000023)
 SubClassOf(ontology:LP_0000008 ObjectSomeValuesFrom(obo:RO_0000081 ontology:LP_0000010))
 SubClassOf(ontology:LP_0000008 ObjectSomeValuesFrom(ontology:LP_0000024 ontology:LP_0000019))
 
-# Class: ontology:LP_0000009 (Jahrgangsstufe)
+# Class: ontology:LP_0000009 (class level)
 
 AnnotationAssertion(rdfs:label ontology:LP_0000009 "Jahrgangsstufe"@de)
 AnnotationAssertion(rdfs:label ontology:LP_0000009 "class level"@en)
@@ -1659,16 +1650,16 @@ Im Unterschied zur “CE-Kompetenzspezifikation”, die eine “Kompetenz” im 
 SubClassOf(ontology:LP_0000013 ObjectIntersectionOf(obo:BFO_0000016 ObjectSomeValuesFrom(obo:RO_0000052 ontology:LP_0000010)))
 SubClassOf(ontology:LP_0000013 ObjectSomeValuesFrom(ontology:LP_0000024 ontology:LP_0000263))
 
-# Class: ontology:LP_0000019 (Schulabschlussspezifikation)
+# Class: ontology:LP_0000019 (Schulabschluss)
 
-AnnotationAssertion(rdfs:label ontology:LP_0000019 "Schulabschlussspezifikation"@de)
+AnnotationAssertion(rdfs:label ontology:LP_0000019 "Schulabschluss"@de)
 AnnotationAssertion(rdfs:label ontology:LP_0000019 "school-leaving qualification specification"@en)
 AnnotationAssertion(skos:altLabel ontology:LP_0000019 "Abschluss")
 AnnotationAssertion(skos:definition ontology:LP_0000019 "A school-leaving qualification specification is an information content entity that describes a school-leaving qualification role, specifies the requirements for its official conferral on a person, and defines the educational or employment eligibility associated with that role.
 The specification establishes the conditions under which successful completion of a specified educational track qualifies a person to bear the role. It describes the qualification’s designation, the required educational achievements, and the entitlements associated with holding it.
 These specifications may differ according to the school type, federal state, and educational track. Examples include specifications for the “Erster Schulabschluss”, the “Mittlerer Schulabschluss”, and the “Allgemeine Hochschulreife” (Abitur).
 The specification is distinct from both the qualification role borne by an individual person and the certificate documenting its conferral."@en)
-AnnotationAssertion(skos:definition ontology:LP_0000019 "Eine Schulabchlussspezifikation ist eine Informationseinheit, die eine Schulabschlussrolle beschreibt, die Anforderungen für deren offizielle Verleihung an eine Person festlegt und die mit dieser Rolle verbundenen Bildungs- oder Beschäftigungsansprüche definiert.
+AnnotationAssertion(skos:definition ontology:LP_0000019 "Ein Schulabschluss ist eine Informationseinheit, die eine Schulabschlussrolle beschreibt, die Anforderungen für deren offizielle Verleihung an eine Person festlegt und die mit dieser Rolle verbundenen Bildungs- oder Beschäftigungsansprüche definiert.
 Die Spezifikation legt die Bedingungen fest, unter denen der erfolgreiche Abschluss eines bestimmten Bildungswegs eine Person dazu berechtigt, diese Rolle einzunehmen. Sie beschreibt die Bezeichnung des Abschlusses, die erforderlichen akademischen Leistungen und die mit dem Besitz des Abschlusses verbundenen Ansprüche.
 Diese Spezifikationen können je nach Schulart, Bundesland und Bildungsweg variieren. Beispiele hierfür sind Spezifikationen für den „Ersten Schulabschluss“, den „Mittleren Schulabschluss“ und die „Allgemeine Hochschulreife“ (Abitur).
 Die Spezifikation unterscheidet sich sowohl von der Qualifikationsrolle, die eine Person innehat, als auch von dem Zeugnis, das die Verleihung dieser Qualifikation dokumentiert."@de)
@@ -1944,7 +1935,7 @@ Beispiel:
 
 CE-Kompetenzspezifikation: Die Schülerinnen und Schüler setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.
 CE-Lerninhalt: Kanada: Einblicke in Geographie und Gesellschaft; Inuit/First People"@de)
-EquivalentClasses(ontology:LP_0000263 ObjectIntersectionOf(ontology:LP_0000261 ObjectSomeValuesFrom(obo:BFO_0000050 ontology:LP_0000349) ObjectSomeValuesFrom(ontology:LP_0000024 ontology:LP_0000346) ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479)))
+EquivalentClasses(ontology:LP_0000263 ObjectIntersectionOf(ontology:LP_0000261 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479)))
 SubClassOf(ontology:LP_0000263 ontology:LP_0000261)
 SubClassOf(ontology:LP_0000263 ObjectSomeValuesFrom(obo:BFO_0000050 ontology:LP_0000349))
 SubClassOf(ontology:LP_0000263 ObjectSomeValuesFrom(ontology:LP_0000024 ontology:LP_0000346))
@@ -1983,7 +1974,7 @@ Beispiel:
 
 CE-Kompetenzspezifikation: Die Schülerinnen und Schüler setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.
 CE-Lerninhalt: Kanada: Einblicke in Geographie und Gesellschaft; Inuit/First People"@de)
-EquivalentClasses(ontology:LP_0000332 ObjectIntersectionOf(ontology:LP_0000261 ObjectSomeValuesFrom(obo:BFO_0000050 ObjectUnionOf(ontology:LP_0000332 ontology:LP_0000349)) ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480)))
+EquivalentClasses(ontology:LP_0000332 ObjectIntersectionOf(ontology:LP_0000261 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480)))
 SubClassOf(ontology:LP_0000332 ontology:LP_0000261)
 SubClassOf(ontology:LP_0000332 ObjectSomeValuesFrom(obo:BFO_0000050 ObjectUnionOf(ontology:LP_0000332 ontology:LP_0000349)))
 
@@ -2061,9 +2052,9 @@ SubClassOf(ontology:LP_0000438 obo:IAO_0000030)
 # Class: ontology:LP_0000441 (ontology:LP_0000441)
 
 
-# Class: ontology:LP_0000475 (Schulartfunktion)
+# Class: ontology:LP_0000475 (Schulart Rolle)
 
-AnnotationAssertion(rdfs:label ontology:LP_0000475 "Schulartfunktion"@de)
+AnnotationAssertion(rdfs:label ontology:LP_0000475 "Schulart Rolle"@de)
 AnnotationAssertion(rdfs:label ontology:LP_0000475 "school type role"@en)
 AnnotationAssertion(skos:definition ontology:LP_0000475 "A school type role assigned to a school based on its institutional recognition as a school of a specific type. It is linked to a school-type-specific educational mission and the associated organizational and pedagogical guidelines, and is carried out through the provision of corresponding educational programs.
 This role is fulfilled by a specific school and is described by a school type specification. A school may hold multiple school type functions simultaneously. Through institutional reclassification, existing school type functions may end and new ones may be added without the school ceasing to exist as an organization."@en)
@@ -2072,7 +2063,6 @@ Die Rolle wird von einer konkreten Schule getragen und durch eine Schulartspezif
 AnnotationAssertion(skos:editorialNote ontology:LP_0000475 "BFO’s technical function is a disposition grounded in the bearer’s physical makeup and its evolutionary or design history. An institution’s designation as a Realschule or Gesamtschule is primarily grounded in institutional arrangements. I would therefore prefer a school-type role for that designation.")
 SubClassOf(ontology:LP_0000475 obo:BFO_0000023)
 SubClassOf(ontology:LP_0000475 ObjectSomeValuesFrom(ontology:LP_0000024 ontology:LP_0000111))
-SubClassOf(ontology:LP_0000475 ObjectSomeValuesFrom(ontology:LP_0000555 ontology:LP_0000809))
 
 # Class: ontology:LP_0000478 (function specification)
 
@@ -2259,7 +2249,7 @@ AnnotationAssertion(rdfs:label ontology:LP_0000809 "Schule"@de)
 AnnotationAssertion(rdfs:label ontology:LP_0000809 "school"@en)
 AnnotationAssertion(skos:definition ontology:LP_0000809 "Eine Schule ist eine Organisation (Bildungseinrichtung), in der Lernende im Rahmen eines geregelten Bildungsauftrags nach verbindlichen Lehrplänen unterrichtet werden."@de)
 AnnotationAssertion(skos:definition ontology:LP_0000809 "School is an organization (educational institution) that provides organized and continuous instruction and learning for students, typically within a defined educational framework, curriculum, and governance structure."@en)
-SubClassOf(ontology:LP_0000809 ObjectIntersectionOf(ontology:LP_0000808 ObjectSomeValuesFrom(ontology:LP_0000343 ontology:LP_0000475)))
+SubClassOf(ontology:LP_0000809 ObjectIntersectionOf(ontology:LP_0000808 ObjectSomeValuesFrom(obo:RO_0000087 ObjectIntersectionOf(ontology:LP_0000475 ObjectSomeValuesFrom(ontology:LP_0000024 ontology:LP_0000111)))))
 
 # Class: ontology:LP_0000810 (Schulklasse)
 
@@ -2469,6 +2459,7 @@ SubClassOf(ontology:LP_0002230 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 AnnotationAssertion(rdfs:label ontology:LP_0002232 "Kompetenzerwartung (SL)"@de)
 AnnotationAssertion(skos:altLabel ontology:LP_0002232 "Verbindliche Kompetenzerwartung (SL)")
 AnnotationAssertion(skos:editorialNote ontology:LP_0002232 "Kompetenz (SL)")
+SubClassOf(ontology:LP_0002232 ontology:LP_0000263)
 SubClassOf(ontology:LP_0002232 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479)))
 
 # Class: ontology:LP_0002233 (Hinweis zur Umsetzung (SL))
@@ -2476,6 +2467,7 @@ SubClassOf(ontology:LP_0002232 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 AnnotationAssertion(rdfs:label ontology:LP_0002233 "Hinweis zur Umsetzung (SL)")
 AnnotationAssertion(skos:altLabel ontology:LP_0002233 "Hinweis und Umsetzungsbeispiel (SL)")
 AnnotationAssertion(skos:altLabel ontology:LP_0002233 "Zur Umsetzung (SL)"@de)
+SubClassOf(ontology:LP_0002233 ontology:LP_0000332)
 SubClassOf(ontology:LP_0002233 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480) ObjectHasValue(ontology:LP_0000483 ontology:LP_0001014)))
 
 # Class: ontology:LP_0002234 (Themenfeld (SL))
@@ -2489,12 +2481,14 @@ SubClassOf(ontology:LP_0002234 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 
 AnnotationAssertion(rdfs:label ontology:LP_0002235 "Verbindliches Fachwissen (SL)"@de)
 AnnotationAssertion(skos:altLabel ontology:LP_0002235 "Fachwissen (SL)")
+SubClassOf(ontology:LP_0002235 ontology:LP_0000332)
 SubClassOf(ontology:LP_0002235 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480)))
 
 # Class: ontology:LP_0002238 (Verbindlicher Kompetenzschwerpunkt (SL))
 
 AnnotationAssertion(rdfs:label ontology:LP_0002238 "Verbindlicher Kompetenzschwerpunkt (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0002238 "Mathematik Gemeinschaftsschule, Oberstufe")
+SubClassOf(ontology:LP_0002238 ontology:LP_0000263)
 SubClassOf(ontology:LP_0002238 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479)))
 
 # Class: ontology:LP_0002239 (Vorschlag und Hinweis (SL))
@@ -2513,6 +2507,7 @@ SubClassOf(ontology:LP_0002239 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 
 AnnotationAssertion(rdfs:label ontology:LP_0002240 "Basisbegriff (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0002240 "kommt vor im Fach Mathematik im Gymnasium Sek I und Naturwissenschaften/ Physik Gemeinschaftsschule")
+SubClassOf(ontology:LP_0002240 ontology:LP_0000332)
 SubClassOf(ontology:LP_0002240 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480)))
 
 # Class: ontology:LP_0002241 (Lernbereich (SL))
@@ -2577,12 +2572,15 @@ SubClassOf(ontology:LP_0030060 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 
 AnnotationAssertion(rdfs:label ontology:LP_0030061 "Verbindliche Form mündlicher Kommunikation (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030061 "Deutsch Gemeinschaftschule")
+SubClassOf(ontology:LP_0030061 ontology:LP_0000332)
 SubClassOf(ontology:LP_0030061 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480)))
 
 # Class: ontology:LP_0030062 (Verbindliche fachspezifische Fertigkeit/Fähigkeit und fachspezifische Methode (SL))
 
 AnnotationAssertion(rdfs:label ontology:LP_0030062 "Verbindliche fachspezifische Fertigkeit/Fähigkeit und fachspezifische Methode (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030062 "Deutsch Sek I & II")
+SubClassOf(ontology:LP_0030062 ontology:LP_0000263)
+SubClassOf(ontology:LP_0030062 ontology:LP_0000332)
 SubClassOf(ontology:LP_0030062 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479) ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480)))
 
 # Class: ontology:LP_0030063 (Verbindlicher Lerngegenstand (SL))
@@ -2590,12 +2588,14 @@ SubClassOf(ontology:LP_0030062 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 AnnotationAssertion(rdfs:label ontology:LP_0030063 "Verbindlicher Lerngegenstand (SL)"@de)
 AnnotationAssertion(skos:altLabel ontology:LP_0030063 "Verbindlicher Gegenstand (SL)")
 AnnotationAssertion(skos:editorialNote ontology:LP_0030063 "Deutsch Gymnasium Sek I und Sek II")
+SubClassOf(ontology:LP_0030063 ontology:LP_0000332)
 SubClassOf(ontology:LP_0030063 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480)))
 
 # Class: ontology:LP_0030064 (Vorschlag und Hinweis zu Inhalten und Methoden (SL))
 
 AnnotationAssertion(rdfs:label ontology:LP_0030064 "Vorschlag und Hinweis zu Inhalten und Methoden (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030064 "Deutsch Sek II")
+SubClassOf(ontology:LP_0030064 ontology:LP_0000332)
 SubClassOf(ontology:LP_0030064 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480) ObjectHasValue(ontology:LP_0000483 ontology:LP_0001014)))
 
 # Class: ontology:LP_0030065 (reference)
@@ -2618,6 +2618,7 @@ SubClassOf(ontology:LP_0030092 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 
 AnnotationAssertion(rdfs:label ontology:LP_0030093 "Sprachanlass (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030093 "Französisch Primar")
+SubClassOf(ontology:LP_0030093 ontology:LP_0000332)
 SubClassOf(ontology:LP_0030093 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480)))
 
 # Class: ontology:LP_0030094 (Redemittel (SL))
@@ -2630,12 +2631,14 @@ SubClassOf(ontology:LP_0030094 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 
 AnnotationAssertion(rdfs:label ontology:LP_0030121 "Verbindliche Form des Schreibens (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030121 "Deutsch Gemeinschaftsschule")
+SubClassOf(ontology:LP_0030121 ontology:LP_0000332)
 SubClassOf(ontology:LP_0030121 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480)))
 
 # Class: ontology:LP_0030125 (Inhaltsbezogene Kompetenz (SL))
 
 AnnotationAssertion(rdfs:label ontology:LP_0030125 "Inhaltsbezogene Kompetenz (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030125 "mathematik")
+SubClassOf(ontology:LP_0030125 ontology:LP_0000332)
 SubClassOf(ontology:LP_0030125 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480) ObjectHasValue(ontology:LP_0000483 ontology:LP_0000501)))
 
 # Class: ontology:LP_0030126 (Verfügung über sprachliche Mittel (SL))
@@ -2654,6 +2657,7 @@ AnnotationAssertion(skos:altLabel ontology:LP_0030127 "Thema und Inhalt (SL)")
 AnnotationAssertion(skos:editorialNote ontology:LP_0030127 "Englisch Sek I Gymnasium
 \"verbindlicher Inhalt\" in Sachunterricht Primar, Deutsch Gymnasiale Oberstufe Hauptphase")
 AnnotationAssertion(skos:editorialNote ontology:LP_0030127 "Verbindlicher Inhalt (SL)")
+SubClassOf(ontology:LP_0030127 ontology:LP_0000332)
 SubClassOf(ontology:LP_0030127 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480)))
 
 # Class: ontology:LP_0030128 (Beispiel (SL))
@@ -2677,18 +2681,24 @@ AnnotationAssertion(skos:altLabel ontology:LP_0030129 "Kooperations- und Kommuni
 AnnotationAssertion(skos:altLabel ontology:LP_0030129 "Lernstrategie (SL)")
 AnnotationAssertion(skos:altLabel ontology:LP_0030129 "Methodenkompetenz/Lernstrategie (SL)")
 AnnotationAssertion(skos:editorialNote ontology:LP_0030129 "Englisch Sek I Gymnasium")
+SubClassOf(ontology:LP_0030129 ontology:LP_0000263)
+SubClassOf(ontology:LP_0030129 ontology:LP_0000852)
 SubClassOf(ontology:LP_0030129 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479) ObjectHasValue(ontology:LP_0000483 ontology:LP_0001014)))
 
 # Class: ontology:LP_0030130 (Orientierungswissen (SL))
 
 AnnotationAssertion(rdfs:label ontology:LP_0030130 "Orientierungswissen (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030130 "Englisch Sek I und II Gymnasium")
+SubClassOf(ontology:LP_0030130 ontology:LP_0000263)
+SubClassOf(ontology:LP_0030130 ontology:LP_0000852)
 SubClassOf(ontology:LP_0030130 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479) ObjectHasValue(ontology:LP_0000483 ontology:LP_0001014)))
 
-# Class: ontology:LP_0030131 (Begegnungssituaton (SL))
+# Class: ontology:LP_0030131 (Begegnungssituation (SL))
 
-AnnotationAssertion(rdfs:label ontology:LP_0030131 "Begegnungssituaton (SL)"@de)
+AnnotationAssertion(rdfs:label ontology:LP_0030131 "Begegnungssituation (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030131 "Englisch Sek I und II Gymnasium")
+SubClassOf(ontology:LP_0030131 ontology:LP_0000263)
+SubClassOf(ontology:LP_0030131 ontology:LP_0000852)
 SubClassOf(ontology:LP_0030131 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479) ObjectHasValue(ontology:LP_0000483 ontology:LP_0001014)))
 
 # Class: ontology:LP_0030132 (Einstellung (SL))
@@ -2696,6 +2706,8 @@ SubClassOf(ontology:LP_0030131 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 AnnotationAssertion(rdfs:label ontology:LP_0030132 "Einstellung (SL)"@de)
 AnnotationAssertion(skos:altLabel ontology:LP_0030132 "Einstellung, Einsicht und Haltung (SL)")
 AnnotationAssertion(skos:editorialNote ontology:LP_0030132 "Englisch Sek I und II Gymnasium")
+SubClassOf(ontology:LP_0030132 ontology:LP_0000263)
+SubClassOf(ontology:LP_0030132 ontology:LP_0000852)
 SubClassOf(ontology:LP_0030132 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479) ObjectHasValue(ontology:LP_0000483 ontology:LP_0001014)))
 
 # Class: ontology:LP_0030133 (Relevantes Genre (SL))
@@ -2710,6 +2722,8 @@ AnnotationAssertion(rdfs:label ontology:LP_0030134 "Wortschatz (SL)"@de)
 AnnotationAssertion(skos:altLabel ontology:LP_0030134 "Orthografie (SL)")
 AnnotationAssertion(skos:altLabel ontology:LP_0030134 "Wortschatz/Orthografie (SL)")
 AnnotationAssertion(skos:editorialNote ontology:LP_0030134 "Englisch")
+SubClassOf(ontology:LP_0030134 ontology:LP_0000263)
+SubClassOf(ontology:LP_0030134 ontology:LP_0000852)
 SubClassOf(ontology:LP_0030134 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479) ObjectHasValue(ontology:LP_0000483 ontology:LP_0001014)))
 
 # Class: ontology:LP_0030135 (Geeignete Methode / Anlass für das exemplarische Arbeiten (SL))
@@ -2753,6 +2767,7 @@ SubClassOf(ontology:LP_0030140 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 
 AnnotationAssertion(rdfs:label ontology:LP_0030141 "Vorgabe zum Erwerb von Methodenkompetenz (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030141 "Sachunterricht Primar")
+SubClassOf(ontology:LP_0030141 ontology:LP_0000332)
 SubClassOf(ontology:LP_0030141 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480)))
 
 # Class: ontology:LP_0030142 (Basiskonzept (SL))
@@ -2766,6 +2781,7 @@ SubClassOf(ontology:LP_0030142 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 
 AnnotationAssertion(rdfs:label ontology:LP_0030143 "Standard für den Kompetenzbereich Fachwissen (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030143 "Naturwissenschaften und Physik Gemeinschaftsschule")
+SubClassOf(ontology:LP_0030143 ontology:LP_0000263)
 SubClassOf(ontology:LP_0030143 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479)))
 
 # Class: ontology:LP_0030145 (Verwendung von Lehrwerken (SL))
@@ -2812,6 +2828,7 @@ SubClassOf(ontology:LP_0030150 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 
 AnnotationAssertion(rdfs:label ontology:LP_0030151 "Prozessbezogene Kompetenz (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030151 "Physik Gymnasium Sek I")
+SubClassOf(ontology:LP_0030151 ontology:LP_0000263)
 SubClassOf(ontology:LP_0030151 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479) ObjectHasValue(ontology:LP_0000483 ontology:LP_0000500)))
 
 # Class: ontology:LP_0030152 (Hinweis zum sprachsensiblen Fachunterricht (SL))
@@ -2844,6 +2861,7 @@ SubClassOf(ontology:LP_0030156 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 
 AnnotationAssertion(rdfs:label ontology:LP_0030157 "Sach-, Erkenntnisgewinnungs-, Kommunikations- und Bewertungskompetenz (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030157 "Physik Gymnasium Sek II")
+SubClassOf(ontology:LP_0030157 ontology:LP_0000263)
 SubClassOf(ontology:LP_0030157 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479)))
 
 # Class: ontology:LP_0030158 (Bildung für nachhaltige Entwicklung (SL))
@@ -2905,6 +2923,7 @@ SubClassOf(ontology:LP_0030237 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 
 AnnotationAssertion(rdfs:label ontology:LP_0030240 "Grammatik (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030240 "Englisch")
+SubClassOf(ontology:LP_0030240 ontology:LP_0000263)
 SubClassOf(ontology:LP_0030240 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479)))
 
 # Class: ontology:LP_0030241 (Aussprache und Prosodie (SL))
@@ -2912,12 +2931,14 @@ SubClassOf(ontology:LP_0030240 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 AnnotationAssertion(rdfs:label ontology:LP_0030241 "Aussprache und Prosodie (SL)"@de)
 AnnotationAssertion(skos:altLabel ontology:LP_0030241 "Aussprache/Prosodie (SL)")
 AnnotationAssertion(skos:editorialNote ontology:LP_0030241 "Englisch")
+SubClassOf(ontology:LP_0030241 ontology:LP_0000263)
 SubClassOf(ontology:LP_0030241 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479)))
 
 # Class: ontology:LP_0030244 (Verstehen und Handeln (SL))
 
 AnnotationAssertion(rdfs:label ontology:LP_0030244 "Verstehen und Handeln (SL)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030244 "Englisch")
+SubClassOf(ontology:LP_0030244 ontology:LP_0000263)
 SubClassOf(ontology:LP_0030244 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479)))
 
 # Class: ontology:LP_0030261 (Dialogisches Sprechen – mündliche Interaktion (SL))
@@ -2925,6 +2946,7 @@ SubClassOf(ontology:LP_0030244 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 AnnotationAssertion(rdfs:label ontology:LP_0030261 "Dialogisches Sprechen – mündliche Interaktion (SL)"@de)
 AnnotationAssertion(skos:altLabel ontology:LP_0030261 "Dialogisches Sprechen – an Gesprächen teilnehmen (SL)")
 AnnotationAssertion(skos:editorialNote ontology:LP_0030261 "Englisch")
+SubClassOf(ontology:LP_0030261 ontology:LP_0000263)
 SubClassOf(ontology:LP_0030261 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479)))
 
 # Class: ontology:LP_0030262 (Zusammenhängendes monologisches Sprechen – mündliche Produktion (SL))
@@ -2932,6 +2954,7 @@ SubClassOf(ontology:LP_0030261 ObjectIntersectionOf(ontology:LP_0002102 ObjectHa
 AnnotationAssertion(rdfs:label ontology:LP_0030262 "Zusammenhängendes monologisches Sprechen – mündliche Produktion (SL)"@de)
 AnnotationAssertion(skos:altLabel ontology:LP_0030262 "Zusammenhängendes monologisches Sprechen (SL)")
 AnnotationAssertion(skos:editorialNote ontology:LP_0030262 "Englisch")
+SubClassOf(ontology:LP_0030262 ontology:LP_0000263)
 SubClassOf(ontology:LP_0030262 ObjectIntersectionOf(ontology:LP_0002102 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479)))
 
 # Class: ontology:LP_0030263 (Kompetenzbereich (Bistas))
@@ -2958,7 +2981,14 @@ SubClassOf(ontology:LP_0030265 ObjectIntersectionOf(ontology:LP_0030263 ObjectHa
 
 AnnotationAssertion(rdfs:label ontology:LP_0030266 "Standard (Bistas)")
 AnnotationAssertion(skos:altLabel ontology:LP_0030266 "Kompetenz (Bistas)"@de)
+SubClassOf(ontology:LP_0030266 ontology:LP_0000263)
 SubClassOf(ontology:LP_0030266 ObjectIntersectionOf(ontology:LP_0000536 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000479)))
+
+# Class: ontology:LP_0030267 (Allgemeinbildende Schulart)
+
+AnnotationAssertion(rdfs:label ontology:LP_0030267 "Allgemeinbildende Schulart"@de)
+AnnotationAssertion(skos:definition ontology:LP_0030267 "Eine allgemeinbildende Schulart ist eine Schulart, deren Bildungsauftrag vorrangig auf die Vermittlung einer allgemeinen, nicht berufsbezogenen Bildung ausgerichtet ist und auf weiterführende Schul- oder Bildungsabschlüsse vorbereitet."@de)
+SubClassOf(ontology:LP_0030267 ontology:LP_0000111)
 
 # Class: ontology:LP_0030268 (Basiskonzept (Bistas))
 
@@ -2966,6 +2996,7 @@ AnnotationAssertion(rdfs:label ontology:LP_0030268 "Basiskonzept (Bistas)"@de)
 AnnotationAssertion(skos:editorialNote ontology:LP_0030268 "Kommt vor in den Bildungsstandards für die Fächer Biologie, Chemie und Physik.
 
 Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!")
+SubClassOf(ontology:LP_0030268 ontology:LP_0000332)
 SubClassOf(ontology:LP_0030268 ontology:LP_0000349)
 SubClassOf(ontology:LP_0030268 ObjectIntersectionOf(ontology:LP_0000536 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480) ObjectHasValue(ontology:LP_0000483 ontology:LP_0000497)))
 
@@ -2975,13 +3006,27 @@ AnnotationAssertion(rdfs:label ontology:LP_0030269 "Verbindlicher inhaltlicher A
 AnnotationAssertion(skos:editorialNote ontology:LP_0030269 "Kommt vor in den Bildungsstandards für die Fächer Biologie, Chemie und Physik.
 
 Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!")
+SubClassOf(ontology:LP_0030269 ontology:LP_0000332)
 SubClassOf(ontology:LP_0030269 ontology:LP_0000349)
 SubClassOf(ontology:LP_0030269 ObjectIntersectionOf(ontology:LP_0000536 ObjectHasValue(ontology:LP_0000483 ontology:LP_0000480) ObjectHasValue(ontology:LP_0000483 ontology:LP_0000497)))
 
-# Class: ontology:LP_0030325 (guiding perspective)
+# Class: ontology:LP_0030319 (Berufsbildende Schulart)
 
-AnnotationAssertion(rdfs:label ontology:LP_0030325 "CE-Leitperspektive"@de)
+AnnotationAssertion(rdfs:label ontology:LP_0030319 "Berufsbildende Schulart"@de)
+AnnotationAssertion(skos:definition ontology:LP_0030319 "Eine berufsbildende Schulart ist eine Schulart, deren Bildungsauftrag schwerpunktmäßig auf die berufliche Bildung und Qualifizierung ausgerichtet ist und die auf die Aufnahme, Ausübung oder Höherqualifizierung in beruflichen Tätigkeiten vorbereitet."@de)
+SubClassOf(ontology:LP_0030319 ontology:LP_0000111)
+
+# Class: ontology:LP_0030320 (Förderschulart)
+
+AnnotationAssertion(rdfs:label ontology:LP_0030320 "Förderschulart"@de)
+AnnotationAssertion(skos:definition ontology:LP_0030320 "Die Förderschulart ist eine Schulart für Schülerinnen und Schüler mit festgestelltem sonderpädagogischem Förderbedarf, die durch spezielle pädagogische, therapeutische und organisatorische Maßnahmen eine individuelle Förderung gewährleisten."@de)
+SubClassOf(ontology:LP_0030320 ontology:LP_0000111)
+
+# Class: ontology:LP_0030325 (CE-Querschnittsthema)
+
+AnnotationAssertion(rdfs:label ontology:LP_0030325 "CE-Querschnittsthema"@de)
 AnnotationAssertion(rdfs:label ontology:LP_0030325 "guiding perspective"@en)
+AnnotationAssertion(skos:altLabel ontology:LP_0030325 "CE-Leitperspektive"@de)
 AnnotationAssertion(skos:definition ontology:LP_0030325 "A guiding perspective is a curricular element that describes overarching educational principles connecting all subjects and types of schools, addressing socially relevant topics such as politics, culture, environment, and economy.
 These educational principles promote key competencies, value orientation, and personal development for an autonomous and responsible life.
 Serving as a unifying thread, they are embedded across subjects in both teaching and school life.
@@ -2997,7 +3042,8 @@ AnnotationAssertion(skos:editorialNote ontology:LP_0030325 "Oder:
 - (Fach)Übergreifendes Ziel
 - Bildungs- und Erziehungsziel
 - Querschnittsthema
-- Weiteres Thema")
+- Weiteres Thema
+- Leitperspektive")
 EquivalentClasses(ontology:LP_0030325 ObjectIntersectionOf(ontology:LP_0000261 ObjectHasValue(ontology:LP_0000483 ontology:LP_0030326)))
 SubClassOf(ontology:LP_0030325 ontology:LP_0000261)
 
@@ -3668,7 +3714,7 @@ AnnotationAssertion(rdfs:label ontology:LP_2000001 "class level 1"@en)
 AnnotationAssertion(skos:altLabel ontology:LP_2000001 "1.Klasse"@de)
 ClassAssertion(ontology:LP_0000009 ontology:LP_2000001)
 
-# Individual: ontology:LP_2000002 (class level 2)
+# Individual: ontology:LP_2000002 (Jahrgangsstufe 2)
 
 AnnotationAssertion(terms:identifier ontology:LP_2000002 "2"^^xsd:integer)
 AnnotationAssertion(rdfs:label ontology:LP_2000002 "Jahrgangsstufe 2"@de)
@@ -3676,7 +3722,7 @@ AnnotationAssertion(rdfs:label ontology:LP_2000002 "class level 2"@en)
 AnnotationAssertion(skos:altLabel ontology:LP_2000002 "2.Klasse"@de)
 ClassAssertion(ontology:LP_0000009 ontology:LP_2000002)
 
-# Individual: ontology:LP_2000003 (class level 3)
+# Individual: ontology:LP_2000003 (Jahrgangsstufe 3)
 
 AnnotationAssertion(terms:identifier ontology:LP_2000003 "3"^^xsd:integer)
 AnnotationAssertion(rdfs:label ontology:LP_2000003 "Jahrgangsstufe 3"@de)
@@ -3708,7 +3754,7 @@ AnnotationAssertion(rdfs:label ontology:LP_2000006 "class level 6"@en)
 AnnotationAssertion(skos:altLabel ontology:LP_2000006 "6.Klasse"@de)
 ClassAssertion(ontology:LP_0000009 ontology:LP_2000006)
 
-# Individual: ontology:LP_2000007 (Jahrgangsstufe 7)
+# Individual: ontology:LP_2000007 (class level 7)
 
 AnnotationAssertion(terms:identifier ontology:LP_2000007 "7"^^xsd:integer)
 AnnotationAssertion(rdfs:label ontology:LP_2000007 "Jahrgangsstufe 7"@de)
@@ -3724,7 +3770,7 @@ AnnotationAssertion(rdfs:label ontology:LP_2000008 "class level 8"@en)
 AnnotationAssertion(skos:altLabel ontology:LP_2000008 "8.Klasse"@de)
 ClassAssertion(ontology:LP_0000009 ontology:LP_2000008)
 
-# Individual: ontology:LP_2000009 (Jahrgangsstufe 9)
+# Individual: ontology:LP_2000009 (class level 9)
 
 AnnotationAssertion(terms:identifier ontology:LP_2000009 "9"^^xsd:integer)
 AnnotationAssertion(rdfs:label ontology:LP_2000009 "Jahrgangsstufe 9"@de)
@@ -3740,7 +3786,7 @@ AnnotationAssertion(rdfs:label ontology:LP_2000010 "class level 10"@en)
 AnnotationAssertion(skos:altLabel ontology:LP_2000010 "10.Klasse"@de)
 ClassAssertion(ontology:LP_0000009 ontology:LP_2000010)
 
-# Individual: ontology:LP_2000011 (Jahrgangsstufe 11)
+# Individual: ontology:LP_2000011 (class level 11)
 
 AnnotationAssertion(terms:identifier ontology:LP_2000011 "11"^^xsd:integer)
 AnnotationAssertion(rdfs:label ontology:LP_2000011 "Jahrgangsstufe 11"@de)
@@ -3964,6 +4010,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/schulfach/SL_0000002> "Arbeitsl
 AnnotationAssertion(skos:editorialNote <https://w3id.org/schulfach/SL_0000002> "Gemeinschaftsschule Jahrgangsstufe 5 und 6")
 ClassAssertion(skos:Concept <https://w3id.org/schulfach/SL_0000002>)
 ClassAssertion(ontology:LP_0000001 <https://w3id.org/schulfach/SL_0000002>)
+ObjectPropertyAssertion(skos:exactMatch <https://w3id.org/schulfach/SL_0000002> <http://w3id.org/kim/schulfaecher/s1048>)
 ObjectPropertyAssertion(skos:topConceptOf <https://w3id.org/schulfach/SL_0000002> <https://w3id.org/schulfach/SL_0000000>)
 ObjectPropertyAssertion(ontology:LP_0000029 <https://w3id.org/schulfach/SL_0000002> ontology:LP_3000055)
 
@@ -3973,7 +4020,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/schulfach/SL_0000003> "Beruf un
 AnnotationAssertion(skos:editorialNote <https://w3id.org/schulfach/SL_0000003> "Gemeinschaftsschule Jahrgangsstufe 7-10")
 ClassAssertion(skos:Concept <https://w3id.org/schulfach/SL_0000003>)
 ClassAssertion(ontology:LP_0000001 <https://w3id.org/schulfach/SL_0000003>)
-ObjectPropertyAssertion(skos:exactMatch <https://w3id.org/schulfach/SL_0000003> <http://w3id.org/kim/schulfaecher/s1033>)
+ObjectPropertyAssertion(skos:closeMatch <https://w3id.org/schulfach/SL_0000003> <http://w3id.org/kim/schulfaecher/s1033>)
+ObjectPropertyAssertion(skos:closeMatch <https://w3id.org/schulfach/SL_0000003> <http://w3id.org/kim/schulfaecher/s1048>)
 ObjectPropertyAssertion(skos:topConceptOf <https://w3id.org/schulfach/SL_0000003> <https://w3id.org/schulfach/SL_0000000>)
 ObjectPropertyAssertion(ontology:LP_0000029 <https://w3id.org/schulfach/SL_0000003> ontology:LP_3000055)
 

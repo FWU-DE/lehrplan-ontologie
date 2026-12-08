@@ -13,24 +13,25 @@
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:ontology="https://w3id.org/lehrplan/ontology/">
     <owl:Ontology rdf:about="https://w3id.org/lehrplan/ontology/">
-        <owl:versionIRI rdf:resource="https://w3id.org/lehrplan/ontology/1.0.0rc6"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/lehrplan/ontology/1.0.0rc7"/>
         <dc:type rdf:resource="http://purl.obolibrary.org/obo/IAO_8000001"/>
-        <terms:bibliographicCitation>Lehrplan Ontology. Version 1.0.0rc6, https://w3id.org/lehrplan/ontology</terms:bibliographicCitation>
-        <terms:created>2026-10-25</terms:created>
+        <terms:bibliographicCitation>Lehrplan Ontology. Version 1.0.0rc7, https://w3id.org/lehrplan/ontology</terms:bibliographicCitation>
+        <terms:created>2026-12-08</terms:created>
         <terms:creator rdf:resource="https://orcid.org/0000-0001-6378-2618"/>
         <terms:creator rdf:resource="https://orcid.org/0000-0001-7192-7143"/>
         <terms:creator xml:lang="de">Almut Steinlein</terms:creator>
         <terms:creator xml:lang="de">Cindy Bloes</terms:creator>
         <terms:creator xml:lang="de">Johann Bergh</terms:creator>
         <terms:creator xml:lang="de">Laura Junghanns</terms:creator>
+        <terms:creator xml:lang="de">Winfried Prokert</terms:creator>
         <terms:description xml:lang="de">Diese Ontologie ist eine formale Repräsentation, die die grundlegenden Konzepte und ihre Beziehungen zueinander im Bereich der Lehrplangestaltung und -umsetzung im deutschen Schulsystem erfasst.</terms:description>
         <terms:description xml:lang="en">This ontology is a formal representation that captures the fundamental concepts and their relationships to one another in the field of curriculum design and implementation of the German school system.</terms:description>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
         <terms:title xml:lang="en">Curriculum Ontology</terms:title>
         <terms:title xml:lang="de">Lehrplan Ontologie</terms:title>
         <doap:repository rdf:resource="https://github.com/FWU-DE/lehrplan-ontologie"/>
-        <owl:priorVersion rdf:resource="https://w3id.org/lehrplan/ontology/"/>
-        <owl:versionInfo>1.0.0rc6</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://w3id.org/lehrplan/ontology/1.0.0rc6"/>
+        <owl:versionInfo>1.0.0rc7</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -290,18 +291,6 @@
     
 
 
-    <!-- https://w3id.org/lehrplan/ontology/LP_0000343 -->
-
-    <owl:ObjectProperty rdf:about="https://w3id.org/lehrplan/ontology/LP_0000343">
-        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/RO_0000087"/>
-        <owl:inverseOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000555"/>
-        <rdfs:range rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000475"/>
-        <rdfs:label xml:lang="en">has school type function</rdfs:label>
-        <rdfs:label xml:lang="de">hat Schulartfunktion</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
     <!-- https://w3id.org/lehrplan/ontology/LP_0000440 -->
 
     <owl:ObjectProperty rdf:about="https://w3id.org/lehrplan/ontology/LP_0000440">
@@ -385,15 +374,6 @@ Anmerkung: Durch die Property Chain wird in Beispiel 2 durch den Reasoner das fo
         <rdfs:range rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000547"/>
         <rdfs:label xml:lang="en">has validity scope</rdfs:label>
         <rdfs:label xml:lang="de">hat Gültigkeitsbereich</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://w3id.org/lehrplan/ontology/LP_0000555 -->
-
-    <owl:ObjectProperty rdf:about="https://w3id.org/lehrplan/ontology/LP_0000555">
-        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/RO_0000081"/>
-        <rdfs:label xml:lang="de">ist Schulartrolle von</rdfs:label>
     </owl:ObjectProperty>
     
 
@@ -831,7 +811,7 @@ Subjects in this category include educational sciences, geography, history, gene
                 <owl:someValuesFrom rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000019"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:label xml:lang="de">Schulabschluss</rdfs:label>
+        <rdfs:label xml:lang="de">Schulabschluss Rolle</rdfs:label>
         <rdfs:label xml:lang="en">school-leaving qualification role</rdfs:label>
         <skos:definition xml:lang="en">A school-leaving qualification role is a role inherent in a person, conferred through official recognition of successful completion of a specified school educational track, and associated with eligibility for specified further educational or employment opportunities.</skos:definition>
         <skos:definition xml:lang="de">Ein Schulabschluss ist ein einer Person innewohnender Status (Rolle), der durch die offizielle Anerkennung des erfolgreichen Abschlusses eines bestimmten schulischen Bildungswegs verliehen wird und mit der Berechtigung zu bestimmten Weiterbildungs- oder Beschäftigungsmöglichkeiten verbunden ist.</skos:definition>
@@ -959,14 +939,14 @@ Im Unterschied zur “CE-Kompetenzspezifikation”, die eine “Kompetenz” im 
                 </owl:intersectionOf>
             </owl:Class>
         </rdfs:subClassOf>
-        <rdfs:label xml:lang="de">Schulabschlussspezifikation</rdfs:label>
+        <rdfs:label xml:lang="de">Schulabschluss</rdfs:label>
         <rdfs:label xml:lang="en">school-leaving qualification specification</rdfs:label>
         <skos:altLabel>Abschluss</skos:altLabel>
         <skos:definition xml:lang="en">A school-leaving qualification specification is an information content entity that describes a school-leaving qualification role, specifies the requirements for its official conferral on a person, and defines the educational or employment eligibility associated with that role.
 The specification establishes the conditions under which successful completion of a specified educational track qualifies a person to bear the role. It describes the qualification’s designation, the required educational achievements, and the entitlements associated with holding it.
 These specifications may differ according to the school type, federal state, and educational track. Examples include specifications for the “Erster Schulabschluss”, the “Mittlerer Schulabschluss”, and the “Allgemeine Hochschulreife” (Abitur).
 The specification is distinct from both the qualification role borne by an individual person and the certificate documenting its conferral.</skos:definition>
-        <skos:definition xml:lang="de">Eine Schulabchlussspezifikation ist eine Informationseinheit, die eine Schulabschlussrolle beschreibt, die Anforderungen für deren offizielle Verleihung an eine Person festlegt und die mit dieser Rolle verbundenen Bildungs- oder Beschäftigungsansprüche definiert.
+        <skos:definition xml:lang="de">Ein Schulabschluss ist eine Informationseinheit, die eine Schulabschlussrolle beschreibt, die Anforderungen für deren offizielle Verleihung an eine Person festlegt und die mit dieser Rolle verbundenen Bildungs- oder Beschäftigungsansprüche definiert.
 Die Spezifikation legt die Bedingungen fest, unter denen der erfolgreiche Abschluss eines bestimmten Bildungswegs eine Person dazu berechtigt, diese Rolle einzunehmen. Sie beschreibt die Bezeichnung des Abschlusses, die erforderlichen akademischen Leistungen und die mit dem Besitz des Abschlusses verbundenen Ansprüche.
 Diese Spezifikationen können je nach Schulart, Bundesland und Bildungsweg variieren. Beispiele hierfür sind Spezifikationen für den „Ersten Schulabschluss“, den „Mittleren Schulabschluss“ und die „Allgemeine Hochschulreife“ (Abitur).
 Die Spezifikation unterscheidet sich sowohl von der Qualifikationsrolle, die eine Person innehat, als auch von dem Zeugnis, das die Verleihung dieser Qualifikation dokumentiert.</skos:definition>
@@ -2642,14 +2622,6 @@ Unterklassen des “Curricularen Elements”, die nicht bundeslandspezifisch sin
                 <owl:intersectionOf rdf:parseType="Collection">
                     <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0000261"/>
                     <owl:Restriction>
-                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
-                        <owl:someValuesFrom rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
-                    </owl:Restriction>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000024"/>
-                        <owl:someValuesFrom rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000346"/>
-                    </owl:Restriction>
-                    <owl:Restriction>
                         <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
                         <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000479"/>
                     </owl:Restriction>
@@ -2755,17 +2727,6 @@ s. außerdem Moderne Fremdsprache - Englisch Sek I.</skos:editorialNote>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
                     <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0000261"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
-                        <owl:someValuesFrom>
-                            <owl:Class>
-                                <owl:unionOf rdf:parseType="Collection">
-                                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0000332"/>
-                                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0000349"/>
-                                </owl:unionOf>
-                            </owl:Class>
-                        </owl:someValuesFrom>
-                    </owl:Restriction>
                     <owl:Restriction>
                         <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
                         <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000480"/>
@@ -2915,6 +2876,7 @@ Das Element dient der Gliederung von Lehrplänen und Bildungsstandards, indem es
     <!-- https://w3id.org/lehrplan/ontology/LP_0000350 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0000350">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -3060,6 +3022,7 @@ Das Element dient der Gliederung von Lehrplänen und Bildungsstandards, indem es
     <!-- https://w3id.org/lehrplan/ontology/LP_0000428 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0000428">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
         <rdfs:subClassOf>
             <owl:Class>
@@ -3116,6 +3079,7 @@ Das Element dient der Gliederung von Lehrplänen und Bildungsstandards, indem es
     <!-- https://w3id.org/lehrplan/ontology/LP_0000432 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0000432">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -3255,6 +3219,7 @@ Neben den verbindlichen Vorgaben enthält der Lehrplan häufig auch Hinweise zur
     <!-- https://w3id.org/lehrplan/ontology/LP_0000445 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0000445">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -3300,6 +3265,7 @@ Neben den verbindlichen Vorgaben enthält der Lehrplan häufig auch Hinweise zur
     <!-- https://w3id.org/lehrplan/ontology/LP_0000447 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0000447">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -3441,13 +3407,7 @@ Neben den verbindlichen Vorgaben enthält der Lehrplan häufig auch Hinweise zur
                 <owl:someValuesFrom rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000111"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000555"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000809"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:label xml:lang="de">Schulartfunktion</rdfs:label>
+        <rdfs:label xml:lang="de">Schulart Rolle</rdfs:label>
         <rdfs:label xml:lang="en">school type role</rdfs:label>
         <skos:definition xml:lang="en">A school type role assigned to a school based on its institutional recognition as a school of a specific type. It is linked to a school-type-specific educational mission and the associated organizational and pedagogical guidelines, and is carried out through the provision of corresponding educational programs.
 This role is fulfilled by a specific school and is described by a school type specification. A school may hold multiple school type functions simultaneously. Through institutional reclassification, existing school type functions may end and new ones may be added without the school ceasing to exist as an organization.</skos:definition>
@@ -3954,8 +3914,18 @@ The &quot;Bildungsstandards&quot; of the KMK represent a combination of content 
                 <owl:intersectionOf rdf:parseType="Collection">
                     <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0000808"/>
                     <owl:Restriction>
-                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000343"/>
-                        <owl:someValuesFrom rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000475"/>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000087"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0000475"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000024"/>
+                                        <owl:someValuesFrom rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000111"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
                     </owl:Restriction>
                 </owl:intersectionOf>
             </owl:Class>
@@ -4532,6 +4502,7 @@ It describes the depth and level of demand with which learning content and compe
     <!-- https://w3id.org/lehrplan/ontology/LP_0001003 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0001003">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -4592,6 +4563,7 @@ It describes the depth and level of demand with which learning content and compe
     <!-- https://w3id.org/lehrplan/ontology/LP_0001007 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0001007">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -4946,6 +4918,7 @@ Meistens handelt es sich hierbei um Überschriften von Kapiteln in Lehrplänen o
     <!-- https://w3id.org/lehrplan/ontology/LP_0001226 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0001226">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -4986,6 +4959,7 @@ Meistens handelt es sich hierbei um Überschriften von Kapiteln in Lehrplänen o
     <!-- https://w3id.org/lehrplan/ontology/LP_0001228 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0001228">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -5028,6 +5002,7 @@ Meistens handelt es sich hierbei um Überschriften von Kapiteln in Lehrplänen o
     <!-- https://w3id.org/lehrplan/ontology/LP_0001445 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0001445">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -5073,6 +5048,7 @@ Meistens handelt es sich hierbei um Überschriften von Kapiteln in Lehrplänen o
     <!-- https://w3id.org/lehrplan/ontology/LP_0001447 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0001447">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -5257,6 +5233,7 @@ Meistens handelt es sich hierbei um Überschriften von Kapiteln in Lehrplänen o
     <!-- https://w3id.org/lehrplan/ontology/LP_0002048 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002048">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -5276,6 +5253,7 @@ Meistens handelt es sich hierbei um Überschriften von Kapiteln in Lehrplänen o
     <!-- https://w3id.org/lehrplan/ontology/LP_0002049 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002049">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -5295,6 +5273,7 @@ Meistens handelt es sich hierbei um Überschriften von Kapiteln in Lehrplänen o
     <!-- https://w3id.org/lehrplan/ontology/LP_0002050 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002050">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -5355,6 +5334,7 @@ Meistens handelt es sich hierbei um Überschriften von Kapiteln in Lehrplänen o
     <!-- https://w3id.org/lehrplan/ontology/LP_0002057 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002057">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
         <rdfs:subClassOf>
             <owl:Class>
@@ -5384,6 +5364,7 @@ Meistens handelt es sich hierbei um Überschriften von Kapiteln in Lehrplänen o
     <!-- https://w3id.org/lehrplan/ontology/LP_0002059 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002059">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
         <rdfs:subClassOf>
             <owl:Class>
@@ -5412,6 +5393,7 @@ Meistens handelt es sich hierbei um Überschriften von Kapiteln in Lehrplänen o
     <!-- https://w3id.org/lehrplan/ontology/LP_0002060 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002060">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -5431,6 +5413,7 @@ Meistens handelt es sich hierbei um Überschriften von Kapiteln in Lehrplänen o
     <!-- https://w3id.org/lehrplan/ontology/LP_0002061 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002061">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -5894,6 +5877,8 @@ Meistens handelt es sich hierbei um Überschriften von Kapiteln in Lehrplänen o
     <!-- https://w3id.org/lehrplan/ontology/LP_0002115 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002115">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6020,6 +6005,7 @@ Im Sinne der Vergleichbarkeit von Lernprozessen erfolgt die Beschreibung der Ler
     <!-- https://w3id.org/lehrplan/ontology/LP_0002128 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002128">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6048,6 +6034,7 @@ Englisch Primar, Sek I und Sek II
     <!-- https://w3id.org/lehrplan/ontology/LP_0002129 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002129">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6199,6 +6186,7 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002140 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002140">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6247,6 +6235,7 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002144 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002144">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6354,6 +6343,7 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002151 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002151">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6374,6 +6364,7 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002153 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002153">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6397,6 +6388,7 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002163 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002163">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6444,6 +6436,7 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002169 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002169">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6504,6 +6497,7 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002177 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002177">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6523,6 +6517,7 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002178 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002178">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6543,6 +6538,7 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002179 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002179">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6583,6 +6579,7 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002182 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002182">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6671,6 +6668,7 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002188 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002188">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6736,6 +6734,7 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002192 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002192">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6780,6 +6779,7 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002195 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002195">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6825,6 +6825,8 @@ Physik Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002197 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002197">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -6873,6 +6875,7 @@ s. außerdem Englisch Sek I (=Lernbeschreibungsfunktion?)</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002200 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002200">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7122,6 +7125,7 @@ s. außerdem Englisch Sek I (=Lernbeschreibungsfunktion?)</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002214 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002214">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7144,6 +7148,7 @@ s. außerdem Englisch Sek I (=Lernbeschreibungsfunktion?)</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002215 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002215">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7226,6 +7231,7 @@ s. außerdem Englisch Sek I (=Lernbeschreibungsfunktion?)</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002221 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002221">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7291,6 +7297,7 @@ s. außerdem Englisch Sek I (=Lernbeschreibungsfunktion?)</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002225 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002225">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7311,6 +7318,7 @@ s. außerdem Englisch Sek I (=Lernbeschreibungsfunktion?)</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002226 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002226">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7351,6 +7359,7 @@ s. außerdem Englisch Sek I (=Lernbeschreibungsfunktion?)</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002228 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002228">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7416,6 +7425,7 @@ s. außerdem Englisch Sek I (=Lernbeschreibungsfunktion?)</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002232 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002232">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7437,6 +7447,7 @@ s. außerdem Englisch Sek I (=Lernbeschreibungsfunktion?)</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002233 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002233">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7483,6 +7494,7 @@ s. außerdem Englisch Sek I (=Lernbeschreibungsfunktion?)</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002235 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002235">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7503,6 +7515,7 @@ s. außerdem Englisch Sek I (=Lernbeschreibungsfunktion?)</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0002238 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002238">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7549,6 +7562,7 @@ Ist oft nochmal untergliedert. In Deutsch untergliedert in z.B.: &quot;Zur Unter
     <!-- https://w3id.org/lehrplan/ontology/LP_0002240 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0002240">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7623,6 +7637,7 @@ The &quot;Fremdsprachenniveau&quot; indicates the extent to which learners can u
     <!-- https://w3id.org/lehrplan/ontology/LP_0030001 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030001">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7741,6 +7756,7 @@ The &quot;Fremdsprachenniveau&quot; indicates the extent to which learners can u
     <!-- https://w3id.org/lehrplan/ontology/LP_0030007 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030007">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -7761,6 +7777,7 @@ The &quot;Fremdsprachenniveau&quot; indicates the extent to which learners can u
     <!-- https://w3id.org/lehrplan/ontology/LP_0030008 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030008">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -8016,6 +8033,7 @@ The &quot;Fremdsprachenniveau&quot; indicates the extent to which learners can u
     <!-- https://w3id.org/lehrplan/ontology/LP_0030018 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030018">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -8036,6 +8054,7 @@ The &quot;Fremdsprachenniveau&quot; indicates the extent to which learners can u
     <!-- https://w3id.org/lehrplan/ontology/LP_0030019 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030019">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -8076,6 +8095,7 @@ The &quot;Fremdsprachenniveau&quot; indicates the extent to which learners can u
     <!-- https://w3id.org/lehrplan/ontology/LP_0030021 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030021">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -8096,6 +8116,7 @@ The &quot;Fremdsprachenniveau&quot; indicates the extent to which learners can u
     <!-- https://w3id.org/lehrplan/ontology/LP_0030022 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030022">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -8157,7 +8178,8 @@ sind entweder auf einen Bildungsstandard bezogen oder auf einen Inhalt und Wisse
         <rdfs:label xml:lang="de">Lernbereich (TH)</rdfs:label>
         <skos:editorialNote>Mathe Primar
 Fremdsprach Primar, Englisch Sek I &amp; II
-Heimat- und Sachkunde Primar, Natur und Technik Sek I</skos:editorialNote>
+Heimat- und Sachkunde Primar, Natur und Technik Sek I
+NaWis Sek I &amp; II</skos:editorialNote>
     </owl:Class>
     
 
@@ -8185,6 +8207,7 @@ Heimat- und Sachkunde Primar, Natur und Technik Sek I</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030026 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030026">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -8197,7 +8220,7 @@ Heimat- und Sachkunde Primar, Natur und Technik Sek I</skos:editorialNote>
             </owl:Class>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="de">Kompetenz (TH)</rdfs:label>
-        <skos:altLabel>Kompetenzbeschreibung (TH)</skos:altLabel>
+        <skos:altLabel xml:lang="de">Kompetenzbeschreibung (TH)</skos:altLabel>
     </owl:Class>
     
 
@@ -8253,17 +8276,12 @@ Heimat- und Sachkunde Primar, Natur und Technik Sek I</skos:editorialNote>
                     <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0002097"/>
                     <owl:Restriction>
                         <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
-                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000480"/>
-                    </owl:Restriction>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
                         <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000497"/>
                     </owl:Restriction>
                 </owl:intersectionOf>
             </owl:Class>
         </rdfs:subClassOf>
-        <rdfs:label xml:lang="de">Thema (TH)</rdfs:label>
-        <skos:editorialNote>Deutsch Sek I</skos:editorialNote>
+        <rdfs:label xml:lang="de">Themenfeld (TH)</rdfs:label>
     </owl:Class>
     
 
@@ -8292,6 +8310,7 @@ Heimat- und Sachkunde Primar, Natur und Technik Sek I</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030031 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030031">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -8304,33 +8323,7 @@ Heimat- und Sachkunde Primar, Natur und Technik Sek I</skos:editorialNote>
             </owl:Class>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="de">Inhalt (TH)</rdfs:label>
-        <skos:altLabel>Zentraler Inhalt (TH)</skos:altLabel>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/lehrplan/ontology/LP_0030032 -->
-
-    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030032">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
-        <rdfs:subClassOf>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0002097"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
-                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000480"/>
-                    </owl:Restriction>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
-                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000497"/>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </rdfs:subClassOf>
-        <rdfs:label xml:lang="de">Schwerpunkt (TH)</rdfs:label>
-        <skos:editorialNote>Deutsch Gymnasium Sek I?
-Englisch Sek I und Sek II</skos:editorialNote>
+        <skos:altLabel xml:lang="de">Zentraler Inhalt (TH)</skos:altLabel>
     </owl:Class>
     
 
@@ -8400,6 +8393,8 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030036 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030036">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -8424,6 +8419,7 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030037 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030037">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -8642,6 +8638,7 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030048 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030048">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -8681,6 +8678,7 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030050 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030050">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
         <rdfs:subClassOf>
             <owl:Class>
@@ -8855,6 +8853,7 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030061 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030061">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -8875,6 +8874,8 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030062 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030062">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -8899,6 +8900,7 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030063 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030063">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -8920,6 +8922,7 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030064 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030064">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9028,6 +9031,7 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030069 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030069">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
         <rdfs:subClassOf>
             <owl:Class>
@@ -9099,6 +9103,7 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030074 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030074">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9119,6 +9124,7 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030075 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030075">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9139,6 +9145,7 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030076 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030076">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9243,6 +9250,7 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030081 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030081">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9263,6 +9271,7 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030082 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030082">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9288,6 +9297,7 @@ Englisch Sek I und Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030083 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030083">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9359,6 +9369,7 @@ Kommt in dem Fach Englisch vor: In der Grundschule unter “Inhaltsbezogene Komp
     <!-- https://w3id.org/lehrplan/ontology/LP_0030086 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030086">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9435,6 +9446,7 @@ Kommt in dem Fach Englisch vor: In der Grundschule unter “Inhaltsbezogene Komp
     <!-- https://w3id.org/lehrplan/ontology/LP_0030089 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030089">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9455,6 +9467,7 @@ Kommt in dem Fach Englisch vor: In der Grundschule unter “Inhaltsbezogene Komp
     <!-- https://w3id.org/lehrplan/ontology/LP_0030090 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030090">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9518,6 +9531,7 @@ Kommt in dem Fach Englisch vor: In der Grundschule unter “Inhaltsbezogene Komp
     <!-- https://w3id.org/lehrplan/ontology/LP_0030093 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030093">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9600,6 +9614,7 @@ Kommt in dem Fach Englisch vor: In der Grundschule unter “Inhaltsbezogene Komp
     <!-- https://w3id.org/lehrplan/ontology/LP_0030097 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030097">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9660,6 +9675,7 @@ Kommt in dem Fach Englisch vor: In der Grundschule unter “Inhaltsbezogene Komp
     <!-- https://w3id.org/lehrplan/ontology/LP_0030100 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030100">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9700,6 +9716,7 @@ Kommt in dem Fach Englisch vor: In der Grundschule unter “Inhaltsbezogene Komp
     <!-- https://w3id.org/lehrplan/ontology/LP_0030103 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030103">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9764,6 +9781,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030108 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030108">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9784,6 +9802,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030109 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030109">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9824,6 +9843,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030111 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030111">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9905,6 +9925,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030115 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030115">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -9946,6 +9967,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030117 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030117">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10008,6 +10030,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030120 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030120">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10028,6 +10051,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030121 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030121">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10048,6 +10072,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030122 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030122">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10109,6 +10134,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030125 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030125">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10154,6 +10180,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030127 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030127">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10206,6 +10233,8 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030129 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030129">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000852"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10234,6 +10263,8 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030130 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030130">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000852"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10258,6 +10289,8 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030131 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030131">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000852"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10273,7 +10306,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
                 </owl:intersectionOf>
             </owl:Class>
         </rdfs:subClassOf>
-        <rdfs:label xml:lang="de">Begegnungssituaton (SL)</rdfs:label>
+        <rdfs:label xml:lang="de">Begegnungssituation (SL)</rdfs:label>
         <skos:editorialNote>Englisch Sek I und II Gymnasium</skos:editorialNote>
     </owl:Class>
     
@@ -10282,6 +10315,8 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030132 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030132">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000852"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10327,6 +10362,8 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030134 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030134">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000852"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10474,6 +10511,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030141 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030141">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10515,6 +10553,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030143 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030143">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10680,6 +10719,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030151 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030151">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10806,6 +10846,7 @@ Kommt in Sachunterricht Primar vor.</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030157 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030157">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10973,6 +11014,7 @@ Methodische und fachdidaktische Erläuterungen - Oberstufe</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030165 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030165">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -10993,6 +11035,7 @@ Methodische und fachdidaktische Erläuterungen - Oberstufe</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030166 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030166">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -11141,6 +11184,7 @@ Methodische und fachdidaktische Erläuterungen - Oberstufe</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030172 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030172">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -11161,6 +11205,7 @@ Methodische und fachdidaktische Erläuterungen - Oberstufe</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030173 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030173">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
         <rdfs:subClassOf>
             <owl:Class>
@@ -11509,6 +11554,7 @@ Methodische und fachdidaktische Erläuterungen - Oberstufe</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030184 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030184">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -11529,6 +11575,7 @@ Methodische und fachdidaktische Erläuterungen - Oberstufe</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030185 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030185">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -11549,6 +11596,7 @@ Methodische und fachdidaktische Erläuterungen - Oberstufe</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030186 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030186">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -11967,6 +12015,7 @@ Methodische und fachdidaktische Erläuterungen - Oberstufe</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030200 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030200">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12057,6 +12106,7 @@ Methodische und fachdidaktische Erläuterungen - Oberstufe</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030204 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030204">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12077,6 +12127,7 @@ Methodische und fachdidaktische Erläuterungen - Oberstufe</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030205 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030205">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12098,6 +12149,7 @@ Methodische und fachdidaktische Erläuterungen - Oberstufe</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030206 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030206">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12182,6 +12234,7 @@ Methodische und fachdidaktische Erläuterungen - Oberstufe</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030210 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030210">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12248,6 +12301,7 @@ Aus dem Lehrplan: “Der Sachunterricht ist vielperspektivisch angelegt. Für di
     <!-- https://w3id.org/lehrplan/ontology/LP_0030213 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030213">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12292,6 +12346,7 @@ Aus dem Lehrplan: “Der Sachunterricht ist vielperspektivisch angelegt. Für di
     <!-- https://w3id.org/lehrplan/ontology/LP_0030215 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030215">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12358,6 +12413,7 @@ Aus dem Lehrplan: “Der Sachunterricht ist vielperspektivisch angelegt. Für di
     <!-- https://w3id.org/lehrplan/ontology/LP_0030218 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030218">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12481,6 +12537,7 @@ Aus dem Lehrplan: “Der Sachunterricht ist vielperspektivisch angelegt. Für di
     <!-- https://w3id.org/lehrplan/ontology/LP_0030224 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030224">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12501,6 +12558,7 @@ Aus dem Lehrplan: “Der Sachunterricht ist vielperspektivisch angelegt. Für di
     <!-- https://w3id.org/lehrplan/ontology/LP_0030225 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030225">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12731,6 +12789,7 @@ Aus dem Lehrplan: “Der Sachunterricht ist vielperspektivisch angelegt. Für di
     <!-- https://w3id.org/lehrplan/ontology/LP_0030235 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030235">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12757,6 +12816,7 @@ Aus dem Lehrplan: “Der Sachunterricht ist vielperspektivisch angelegt. Für di
     <!-- https://w3id.org/lehrplan/ontology/LP_0030236 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030236">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12845,6 +12905,7 @@ Aus dem Lehrplan: “Der Sachunterricht ist vielperspektivisch angelegt. Für di
     <!-- https://w3id.org/lehrplan/ontology/LP_0030240 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030240">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12865,6 +12926,7 @@ Aus dem Lehrplan: “Der Sachunterricht ist vielperspektivisch angelegt. Für di
     <!-- https://w3id.org/lehrplan/ontology/LP_0030241 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030241">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12928,6 +12990,7 @@ Aus dem Lehrplan: “Der Sachunterricht ist vielperspektivisch angelegt. Für di
     <!-- https://w3id.org/lehrplan/ontology/LP_0030244 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030244">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -12988,6 +13051,7 @@ Aus dem Lehrplan: “Der Sachunterricht ist vielperspektivisch angelegt. Für di
     <!-- https://w3id.org/lehrplan/ontology/LP_0030247 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030247">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13007,6 +13071,7 @@ Aus dem Lehrplan: “Der Sachunterricht ist vielperspektivisch angelegt. Für di
     <!-- https://w3id.org/lehrplan/ontology/LP_0030248 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030248">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13049,6 +13114,7 @@ Mathe Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030250 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030250">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13069,6 +13135,7 @@ Mathe Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030251 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030251">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13089,6 +13156,7 @@ Mathe Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030252 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030252">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
         <rdfs:subClassOf>
             <owl:Class>
@@ -13139,6 +13207,7 @@ Mathe Sek II</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030254 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030254">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13183,6 +13252,7 @@ Deutsch Sek I</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030256 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030256">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13291,6 +13361,7 @@ Deutsch Sek I</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030261 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030261">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13312,6 +13383,7 @@ Deutsch Sek I</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030262 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030262">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13395,6 +13467,7 @@ Deutsch Sek I</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030266 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030266">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13412,9 +13485,20 @@ Deutsch Sek I</skos:editorialNote>
     
 
 
+    <!-- https://w3id.org/lehrplan/ontology/LP_0030267 -->
+
+    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030267">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000111"/>
+        <rdfs:label xml:lang="de">Allgemeinbildende Schulart</rdfs:label>
+        <skos:definition xml:lang="de">Eine allgemeinbildende Schulart ist eine Schulart, deren Bildungsauftrag vorrangig auf die Vermittlung einer allgemeinen, nicht berufsbezogenen Bildung ausgerichtet ist und auf weiterführende Schul- oder Bildungsabschlüsse vorbereitet.</skos:definition>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/lehrplan/ontology/LP_0030268 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030268">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
         <rdfs:subClassOf>
             <owl:Class>
@@ -13442,6 +13526,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030269 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030269">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
         <rdfs:subClassOf>
             <owl:Class>
@@ -13490,6 +13575,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030271 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030271">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13514,6 +13600,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030272 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030272">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13582,6 +13669,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030275 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030275">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13622,6 +13710,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030277 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030277">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13641,6 +13730,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030278 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030278">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13664,6 +13754,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030279 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030279">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13724,6 +13815,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030282 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030282">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13748,6 +13840,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030283 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030283">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13767,6 +13860,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030284 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030284">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13783,7 +13877,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
             </owl:Class>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="de">Möglicher inhaltlicher Aspekt (TH)</rdfs:label>
-        <skos:editorialNote>Englisch / Fremdsprache Primar</skos:editorialNote>
+        <skos:editorialNote>Englisch / Fremdsprache Primar -&gt; vermutlich veraltet</skos:editorialNote>
     </owl:Class>
     
 
@@ -13791,6 +13885,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030285 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030285">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
         <rdfs:subClassOf>
             <owl:Class>
@@ -13813,34 +13908,10 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     
 
 
-    <!-- https://w3id.org/lehrplan/ontology/LP_0030286 -->
-
-    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030286">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
-        <rdfs:subClassOf>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0002097"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
-                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000480"/>
-                    </owl:Restriction>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
-                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000497"/>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </rdfs:subClassOf>
-        <rdfs:label xml:lang="de">Einblick in andere Kulturen (TH)</rdfs:label>
-        <skos:editorialNote>Englisch / Fremdsprache</skos:editorialNote>
-    </owl:Class>
-    
-
-
     <!-- https://w3id.org/lehrplan/ontology/LP_0030287 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030287">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13853,7 +13924,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
             </owl:Class>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="de">Sprachfunktion/Redeabsicht (TH)</rdfs:label>
-        <skos:editorialNote>Englisch / Fremdsprache Primar</skos:editorialNote>
+        <skos:editorialNote>Englisch / Fremdsprache Primar -&gt; vermutlich veraltet</skos:editorialNote>
     </owl:Class>
     
 
@@ -13873,7 +13944,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
             </owl:Class>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="de">Mögliches sprachliche Mittel zur Realisierung der Redeabsichten (TH)</rdfs:label>
-        <skos:editorialNote>Englisch / Fremdsprache Primar</skos:editorialNote>
+        <skos:editorialNote>Englisch / Fremdsprache Primar -&gt; vermutlich veraltet</skos:editorialNote>
     </owl:Class>
     
 
@@ -13881,6 +13952,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030289 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030289">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
         <rdfs:subClassOf>
             <owl:Class>
@@ -13906,6 +13978,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030290 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030290">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -13918,27 +13991,9 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
             </owl:Class>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="de">Wesentlicher inhaltlicher Schwerpunkt (TH)</rdfs:label>
-        <skos:editorialNote>Englisch Sek I</skos:editorialNote>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/lehrplan/ontology/LP_0030291 -->
-
-    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030291">
-        <rdfs:subClassOf>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0002097"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
-                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000480"/>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </rdfs:subClassOf>
-        <rdfs:label xml:lang="de">Wesentlicher inhaltlicher Aspekt (TH)</rdfs:label>
-        <skos:editorialNote>Englisch / Fremdsprache Sek I und II</skos:editorialNote>
+        <skos:altLabel xml:lang="de">Schwerpunkt (TH)</skos:altLabel>
+        <skos:altLabel xml:lang="de">Wesentlicher inhaltlicher Aspekt (TH)</skos:altLabel>
+        <skos:editorialNote>Englisch Sek I &amp; II</skos:editorialNote>
     </owl:Class>
     
 
@@ -13946,6 +14001,7 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     <!-- https://w3id.org/lehrplan/ontology/LP_0030292 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030292">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
         <rdfs:subClassOf>
             <owl:Class>
@@ -13968,56 +14024,10 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!</skos:editorialNote>
     
 
 
-    <!-- https://w3id.org/lehrplan/ontology/LP_0030293 -->
-
-    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030293">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
-        <rdfs:subClassOf>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0002097"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
-                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000480"/>
-                    </owl:Restriction>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
-                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000497"/>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </rdfs:subClassOf>
-        <rdfs:label xml:lang="de">Structure (TH)</rdfs:label>
-        <skos:editorialNote>Englisch / Fremdsprache Sek I &amp; II
-kommt nur unter dem Punkt &quot;Grammatik&quot; vor</skos:editorialNote>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/lehrplan/ontology/LP_0030294 -->
-
-    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030294">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
-        <rdfs:subClassOf>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0002097"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
-                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000497"/>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </rdfs:subClassOf>
-        <rdfs:label xml:lang="de">Themenkomplex (TH)</rdfs:label>
-        <skos:editorialNote>Englisch / Fremdsprache Sek II Qualifikationsphase</skos:editorialNote>
-    </owl:Class>
-    
-
-
     <!-- https://w3id.org/lehrplan/ontology/LP_0030295 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030295">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -14030,27 +14040,7 @@ kommt nur unter dem Punkt &quot;Grammatik&quot; vor</skos:editorialNote>
             </owl:Class>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="de">Schülerexperiment (TH)</rdfs:label>
-        <skos:altLabel>Verbindlicher Schwerpunkt für Schülerexperimente (TH)</skos:altLabel>
-        <skos:editorialNote>Physik</skos:editorialNote>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/lehrplan/ontology/LP_0030296 -->
-
-    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030296">
-        <rdfs:subClassOf>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0002097"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
-                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0001014"/>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </rdfs:subClassOf>
-        <rdfs:label xml:lang="de">Projektvorschlag (TH)</rdfs:label>
+        <skos:altLabel xml:lang="de">Verbindlicher Schwerpunkt für Schülerexperimente (TH)</skos:altLabel>
         <skos:editorialNote>Physik</skos:editorialNote>
     </owl:Class>
     
@@ -14305,6 +14295,109 @@ kommt nur unter dem Punkt &quot;Grammatik&quot; vor</skos:editorialNote>
     
 
 
+    <!-- https://w3id.org/lehrplan/ontology/LP_0030319 -->
+
+    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030319">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000111"/>
+        <rdfs:label xml:lang="de">Berufsbildende Schulart</rdfs:label>
+        <skos:definition xml:lang="de">Eine berufsbildende Schulart ist eine Schulart, deren Bildungsauftrag schwerpunktmäßig auf die berufliche Bildung und Qualifizierung ausgerichtet ist und die auf die Aufnahme, Ausübung oder Höherqualifizierung in beruflichen Tätigkeiten vorbereitet.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/lehrplan/ontology/LP_0030320 -->
+
+    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030320">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000111"/>
+        <rdfs:label xml:lang="de">Förderschulart</rdfs:label>
+        <skos:definition xml:lang="de">Die Förderschulart ist eine Schulart für Schülerinnen und Schüler mit festgestelltem sonderpädagogischem Förderbedarf, die durch spezielle pädagogische, therapeutische und organisatorische Maßnahmen eine individuelle Förderung gewährleisten.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/lehrplan/ontology/LP_0030321 -->
+
+    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030321">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0002097"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
+                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000497"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="de">Leitidee (TH)</rdfs:label>
+        <skos:editorialNote>Mathe Primar</skos:editorialNote>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/lehrplan/ontology/LP_0030322 -->
+
+    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030322">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0030325"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0002097"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
+                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0030326"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="de">Querschnittsaufgabe (TH)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/lehrplan/ontology/LP_0030323 -->
+
+    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030323">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000263"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0002097"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
+                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000479"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="de">Lernausgangslage (TH)</rdfs:label>
+        <skos:altLabel xml:lang="de">Lernvoraussetzung (TH)</skos:altLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/lehrplan/ontology/LP_0030324 -->
+
+    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030324">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0002097"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
+                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000497"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="de">Wahlbereich (TH)</rdfs:label>
+        <skos:editorialNote>z.B. Mathe Gymnasium</skos:editorialNote>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/lehrplan/ontology/LP_0030325 -->
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030325">
@@ -14320,8 +14413,9 @@ kommt nur unter dem Punkt &quot;Grammatik&quot; vor</skos:editorialNote>
             </owl:Class>
         </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000261"/>
-        <rdfs:label xml:lang="de">CE-Leitperspektive</rdfs:label>
+        <rdfs:label xml:lang="de">CE-Querschnittsthema</rdfs:label>
         <rdfs:label xml:lang="en">guiding perspective</rdfs:label>
+        <skos:altLabel xml:lang="de">CE-Leitperspektive</skos:altLabel>
         <skos:definition xml:lang="en">A guiding perspective is a curricular element that describes overarching educational principles connecting all subjects and types of schools, addressing socially relevant topics such as politics, culture, environment, and economy.
 These educational principles promote key competencies, value orientation, and personal development for an autonomous and responsible life.
 Serving as a unifying thread, they are embedded across subjects in both teaching and school life.
@@ -14337,7 +14431,8 @@ Beispiele für alternative Begriffe sind: (fach-)übergreifendes Thema, (fach-)�
 - (Fach)Übergreifendes Ziel
 - Bildungs- und Erziehungsziel
 - Querschnittsthema
-- Weiteres Thema</skos:editorialNote>
+- Weiteres Thema
+- Leitperspektive</skos:editorialNote>
     </owl:Class>
     
 
@@ -14540,6 +14635,32 @@ Beispiele für alternative Begriffe sind: (fach-)übergreifendes Thema, (fach-)�
             </owl:Class>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="de">Aufgabengebiet (HH)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/lehrplan/ontology/LP_0030337 -->
+
+    <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0030337">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000332"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000349"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/lehrplan/ontology/LP_0002097"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
+                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000480"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000483"/>
+                        <owl:hasValue rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000497"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="de">Prinzip (TH)</rdfs:label>
+        <skos:editorialNote>In den NaWis unter den Basiskonzepten</skos:editorialNote>
     </owl:Class>
     
 
@@ -15807,6 +15928,7 @@ gilt für die Jahrgangsstufen 7-9</skos:editorialNote>
         <LP_0000026 rdf:resource="https://w3id.org/lehrplan/ontology/LP_2000009"/>
         <LP_0000026 rdf:resource="https://w3id.org/lehrplan/ontology/LP_2000010"/>
         <rdfs:label xml:lang="de">Hauptschulabschlussbezogener Kurs (TH)</rdfs:label>
+        <skos:altLabel xml:lang="de">Anspruchsebene I (TH)</skos:altLabel>
         <skos:editorialNote>gilt für die Jahrgangsstufen 9-10</skos:editorialNote>
     </owl:NamedIndividual>
     
@@ -15820,6 +15942,7 @@ gilt für die Jahrgangsstufen 7-9</skos:editorialNote>
         <LP_0000026 rdf:resource="https://w3id.org/lehrplan/ontology/LP_2000009"/>
         <LP_0000026 rdf:resource="https://w3id.org/lehrplan/ontology/LP_2000010"/>
         <rdfs:label xml:lang="de">Realschulabschlussbezogener Kurs (TH)</rdfs:label>
+        <skos:altLabel xml:lang="de">Anspruchsebene II (TH)</skos:altLabel>
         <skos:editorialNote>gilt für die Jahrgangsstufen 9-10</skos:editorialNote>
     </owl:NamedIndividual>
     
@@ -17413,6 +17536,7 @@ Die Funktion soll also nur verwendet werden, für Elemente, die nicht über die 
         <rdf:type rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000069"/>
         <rdf:type rdf:resource="https://w3id.org/lehrplan/ontology/LP_0001038"/>
         <rdfs:label xml:lang="de">Gymnasialniveau Sek I (TH)</rdfs:label>
+        <skos:altLabel xml:lang="de">Anspruchsebene III (TH)</skos:altLabel>
         <skos:altLabel xml:lang="de">Niveau für den Erwerb der allgemeinen Hochschulreife Sek I (TH)</skos:altLabel>
     </owl:NamedIndividual>
     

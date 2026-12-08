@@ -1,7 +1,7 @@
 
 
-VERSION=1.0.0rc6
-PRIOR_VERSION=1.0.0rc5
+VERSION=1.0.0rc7
+PRIOR_VERSION=1.0.0rc6
 ONTBASE=https://w3id.org/lehrplan/ontology/
 ANNOTATE_ONTOLOGY_VERSION="annotate -V $ONTBASE$VERSION --annotation owl:versionInfo $VERSION"
 
@@ -28,8 +28,8 @@ sh run.sh make VERSION=$VERSION ONTBASE=$ONTBASE release-land-TH
 sh run.sh make VERSION=$VERSION ONTBASE=$ONTBASE release-bista
 #sh run.sh make VERSION=$VERSION ONTBASE=$ONTBASE lp-ohne-land.owl
 
-#sh run.sh make VERSION=$VERSION PRIOR_VERSION=$PRIOR_VERSION update-ontology-annotations
-sh run.sh make VERSION=$VERSION  update-ontology-annotations
+sh run.sh make VERSION=$VERSION PRIOR_VERSION=$PRIOR_VERSION update-ontology-annotations
+#sh run.sh make VERSION=$VERSION  update-ontology-annotations
 
 #sh run.sh make clean
 # finally refresh imports again, so that version IRIs are updated back to "normal". 

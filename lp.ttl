@@ -17,23 +17,24 @@
 @base <https://w3id.org/lehrplan/ontology/> .
 
 <https://w3id.org/lehrplan/ontology/> rdf:type owl:Ontology ;
-                                       owl:versionIRI <https://w3id.org/lehrplan/ontology/1.0.0rc6> ;
-                                       terms:bibliographicCitation "Lehrplan Ontology. Version 1.0.0rc6, https://w3id.org/lehrplan/ontology" ;
-                                       terms:created "2026-10-25" ;
+                                       owl:versionIRI <https://w3id.org/lehrplan/ontology/1.0.0rc7> ;
+                                       terms:bibliographicCitation "Lehrplan Ontology. Version 1.0.0rc7, https://w3id.org/lehrplan/ontology" ;
+                                       terms:created "2026-12-08" ;
                                        terms:creator <https://orcid.org/0000-0001-6378-2618> ,
                                                      <https://orcid.org/0000-0001-7192-7143> ,
                                                      "Almut Steinlein"@de ,
                                                      "Cindy Bloes"@de ,
                                                      "Johann Bergh"@de ,
-                                                     "Laura Junghanns"@de ;
+                                                     "Laura Junghanns"@de ,
+                                                     "Winfried Prokert"@de ;
                                        terms:description "Diese Ontologie ist eine formale Repräsentation, die die grundlegenden Konzepte und ihre Beziehungen zueinander im Bereich der Lehrplangestaltung und -umsetzung im deutschen Schulsystem erfasst."@de ,
                                                          "This ontology is a formal representation that captures the fundamental concepts and their relationships to one another in the field of curriculum design and implementation of the German school system."@en ;
                                        terms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
                                        terms:title "Curriculum Ontology"@en ,
                                                    "Lehrplan Ontologie"@de ;
                                        doap:repository <https://github.com/FWU-DE/lehrplan-ontologie> ;
-                                       owl:priorVersion <https://w3id.org/lehrplan/ontology/> ;
-                                       owl:versionInfo "1.0.0rc6" .
+                                       owl:priorVersion <https://w3id.org/lehrplan/ontology/1.0.0rc6> ;
+                                       owl:versionInfo "1.0.0rc7" .
 
 #################################################################
 #    Annotation properties
@@ -622,15 +623,6 @@ ontology:LP_0000086 rdf:type owl:ObjectProperty ;
                                "ist Niveau von"@de .
 
 
-###  https://w3id.org/lehrplan/ontology/LP_0000343
-ontology:LP_0000343 rdf:type owl:ObjectProperty ;
-                    rdfs:subPropertyOf obo:RO_0000087 ;
-                    owl:inverseOf ontology:LP_0000555 ;
-                    rdfs:range ontology:LP_0000475 ;
-                    rdfs:label "has school type function"@en ,
-                               "hat Schulartfunktion"@de .
-
-
 ###  https://w3id.org/lehrplan/ontology/LP_0000440
 ontology:LP_0000440 rdf:type owl:ObjectProperty ;
                     rdfs:subPropertyOf ontology:LP_0000024 ;
@@ -697,12 +689,6 @@ ontology:LP_0000550 rdf:type owl:ObjectProperty ;
                     rdfs:range ontology:LP_0000547 ;
                     rdfs:label "has validity scope"@en ,
                                "hat Gültigkeitsbereich"@de .
-
-
-###  https://w3id.org/lehrplan/ontology/LP_0000555
-ontology:LP_0000555 rdf:type owl:ObjectProperty ;
-                    rdfs:subPropertyOf obo:RO_0000081 ;
-                    rdfs:label "ist Schulartrolle von"@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000556
@@ -1464,7 +1450,7 @@ ontology:LP_0000008 rdf:type owl:Class ;
                                       owl:onProperty ontology:LP_0000024 ;
                                       owl:someValuesFrom ontology:LP_0000019
                                     ] ;
-                    rdfs:label "Schulabschluss"@de ,
+                    rdfs:label "Schulabschluss Rolle"@de ,
                                "school-leaving qualification role"@en ;
                     skos:definition "A school-leaving qualification role is a role inherent in a person, conferred through official recognition of successful completion of a specified school educational track, and associated with eligibility for specified further educational or employment opportunities."@en ,
                                     "Ein Schulabschluss ist ein einer Person innewohnender Status (Rolle), der durch die offizielle Anerkennung des erfolgreichen Abschlusses eines bestimmten schulischen Bildungswegs verliehen wird und mit der Berechtigung zu bestimmten Weiterbildungs- oder Beschäftigungsmöglichkeiten verbunden ist."@de .
@@ -1560,14 +1546,14 @@ ontology:LP_0000019 rdf:type owl:Class ;
                                                          ) ;
                                       rdf:type owl:Class
                                     ] ;
-                    rdfs:label "Schulabschlussspezifikation"@de ,
+                    rdfs:label "Schulabschluss"@de ,
                                "school-leaving qualification specification"@en ;
                     skos:altLabel "Abschluss" ;
                     skos:definition """A school-leaving qualification specification is an information content entity that describes a school-leaving qualification role, specifies the requirements for its official conferral on a person, and defines the educational or employment eligibility associated with that role.
 The specification establishes the conditions under which successful completion of a specified educational track qualifies a person to bear the role. It describes the qualification’s designation, the required educational achievements, and the entitlements associated with holding it.
 These specifications may differ according to the school type, federal state, and educational track. Examples include specifications for the “Erster Schulabschluss”, the “Mittlerer Schulabschluss”, and the “Allgemeine Hochschulreife” (Abitur).
 The specification is distinct from both the qualification role borne by an individual person and the certificate documenting its conferral."""@en ,
-                                    """Eine Schulabchlussspezifikation ist eine Informationseinheit, die eine Schulabschlussrolle beschreibt, die Anforderungen für deren offizielle Verleihung an eine Person festlegt und die mit dieser Rolle verbundenen Bildungs- oder Beschäftigungsansprüche definiert.
+                                    """Ein Schulabschluss ist eine Informationseinheit, die eine Schulabschlussrolle beschreibt, die Anforderungen für deren offizielle Verleihung an eine Person festlegt und die mit dieser Rolle verbundenen Bildungs- oder Beschäftigungsansprüche definiert.
 Die Spezifikation legt die Bedingungen fest, unter denen der erfolgreiche Abschluss eines bestimmten Bildungswegs eine Person dazu berechtigt, diese Rolle einzunehmen. Sie beschreibt die Bezeichnung des Abschlusses, die erforderlichen akademischen Leistungen und die mit dem Besitz des Abschlusses verbundenen Ansprüche.
 Diese Spezifikationen können je nach Schulart, Bundesland und Bildungsweg variieren. Beispiele hierfür sind Spezifikationen für den „Ersten Schulabschluss“, den „Mittleren Schulabschluss“ und die „Allgemeine Hochschulreife“ (Abitur).
 Die Spezifikation unterscheidet sich sowohl von der Qualifikationsrolle, die eine Person innehat, als auch von dem Zeugnis, das die Verleihung dieser Qualifikation dokumentiert."""@de .
@@ -2733,14 +2719,6 @@ Unterklassen des “Curricularen Elements”, die nicht bundeslandspezifisch sin
 ontology:LP_0000263 rdf:type owl:Class ;
                     owl:equivalentClass [ owl:intersectionOf ( ontology:LP_0000261
                                                                [ rdf:type owl:Restriction ;
-                                                                 owl:onProperty obo:BFO_0000050 ;
-                                                                 owl:someValuesFrom ontology:LP_0000349
-                                                               ]
-                                                               [ rdf:type owl:Restriction ;
-                                                                 owl:onProperty ontology:LP_0000024 ;
-                                                                 owl:someValuesFrom ontology:LP_0000346
-                                                               ]
-                                                               [ rdf:type owl:Restriction ;
                                                                  owl:onProperty ontology:LP_0000483 ;
                                                                  owl:hasValue ontology:LP_0000479
                                                                ]
@@ -2821,14 +2799,6 @@ s. außerdem Moderne Fremdsprache - Englisch Sek I.""" .
 ###  https://w3id.org/lehrplan/ontology/LP_0000332
 ontology:LP_0000332 rdf:type owl:Class ;
                     owl:equivalentClass [ owl:intersectionOf ( ontology:LP_0000261
-                                                               [ rdf:type owl:Restriction ;
-                                                                 owl:onProperty obo:BFO_0000050 ;
-                                                                 owl:someValuesFrom [ rdf:type owl:Class ;
-                                                                                      owl:unionOf ( ontology:LP_0000332
-                                                                                                    ontology:LP_0000349
-                                                                                                  )
-                                                                                    ]
-                                                               ]
                                                                [ rdf:type owl:Restriction ;
                                                                  owl:onProperty ontology:LP_0000483 ;
                                                                  owl:hasValue ontology:LP_0000480
@@ -2943,7 +2913,8 @@ Das Element dient der Gliederung von Lehrplänen und Bildungsstandards, indem es
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000350
 ontology:LP_0000350 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000342
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000342
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -3046,7 +3017,8 @@ ontology:LP_0000426 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000428
 ontology:LP_0000428 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    ontology:LP_0000349 ,
                                     [ owl:intersectionOf ( ontology:LP_0000426
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
@@ -3087,7 +3059,8 @@ ontology:LP_0000431 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000432
 ontology:LP_0000432 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000342
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000342
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -3188,7 +3161,8 @@ ontology:LP_0000443 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000445
 ontology:LP_0000445 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000441
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -3221,7 +3195,8 @@ ontology:LP_0000446 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000447
 ontology:LP_0000447 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000441
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -3326,12 +3301,8 @@ ontology:LP_0000475 rdf:type owl:Class ;
                                     [ rdf:type owl:Restriction ;
                                       owl:onProperty ontology:LP_0000024 ;
                                       owl:someValuesFrom ontology:LP_0000111
-                                    ] ,
-                                    [ rdf:type owl:Restriction ;
-                                      owl:onProperty ontology:LP_0000555 ;
-                                      owl:someValuesFrom ontology:LP_0000809
                                     ] ;
-                    rdfs:label "Schulartfunktion"@de ,
+                    rdfs:label "Schulart Rolle"@de ,
                                "school type role"@en ;
                     skos:definition """A school type role assigned to a school based on its institutional recognition as a school of a specific type. It is linked to a school-type-specific educational mission and the associated organizational and pedagogical guidelines, and is carried out through the provision of corresponding educational programs.
 This role is fulfilled by a specific school and is described by a school type specification. A school may hold multiple school type functions simultaneously. Through institutional reclassification, existing school type functions may end and new ones may be added without the school ceasing to exist as an organization."""@en ,
@@ -3704,8 +3675,15 @@ ontology:LP_0000808 rdf:type owl:Class ;
 ontology:LP_0000809 rdf:type owl:Class ;
                     rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000808
                                                            [ rdf:type owl:Restriction ;
-                                                             owl:onProperty ontology:LP_0000343 ;
-                                                             owl:someValuesFrom ontology:LP_0000475
+                                                             owl:onProperty obo:RO_0000087 ;
+                                                             owl:someValuesFrom [ owl:intersectionOf ( ontology:LP_0000475
+                                                                                                       [ rdf:type owl:Restriction ;
+                                                                                                         owl:onProperty ontology:LP_0000024 ;
+                                                                                                         owl:someValuesFrom ontology:LP_0000111
+                                                                                                       ]
+                                                                                                     ) ;
+                                                                                  rdf:type owl:Class
+                                                                                ]
                                                            ]
                                                          ) ;
                                       rdf:type owl:Class
@@ -4125,7 +4103,8 @@ ontology:LP_0001002 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0001003
 ontology:LP_0001003 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002101
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002101
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -4167,7 +4146,8 @@ ontology:LP_0001006 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0001007
 ontology:LP_0001007 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002101
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002101
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -4419,7 +4399,8 @@ ontology:LP_0001224 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0001226
 ontology:LP_0001226 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0001441
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0001441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -4447,7 +4428,8 @@ ontology:LP_0001227 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0001228
 ontology:LP_0001228 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0001441
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0001441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -4477,7 +4459,8 @@ ontology:LP_0001441 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0001445
 ontology:LP_0001445 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0001441
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0001441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -4510,7 +4493,8 @@ ontology:LP_0001446 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0001447
 ontology:LP_0001447 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0001441
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0001441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -4646,7 +4630,8 @@ ontology:LP_0002046 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002048
 ontology:LP_0002048 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000434
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000434
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -4659,7 +4644,8 @@ ontology:LP_0002048 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002049
 ontology:LP_0002049 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000434
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000434
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -4672,7 +4658,8 @@ ontology:LP_0002049 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002050
 ontology:LP_0002050 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000434
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000434
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -4714,7 +4701,8 @@ ontology:LP_0002052 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002057
 ontology:LP_0002057 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    ontology:LP_0000349 ,
                                     [ owl:intersectionOf ( ontology:LP_0002051
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
@@ -4737,7 +4725,8 @@ ontology:LP_0002057 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002059
 ontology:LP_0002059 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    ontology:LP_0000349 ,
                                     [ owl:intersectionOf ( ontology:LP_0002051
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
@@ -4759,7 +4748,8 @@ ontology:LP_0002059 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002060
 ontology:LP_0002060 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002051
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002051
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -4772,7 +4762,8 @@ ontology:LP_0002060 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002061
 ontology:LP_0002061 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002051
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002051
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -5097,7 +5088,9 @@ ontology:LP_0002114 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002115
 ontology:LP_0002115 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002089
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002089
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -5187,7 +5180,8 @@ ontology:LP_0002126 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002128
 ontology:LP_0002128 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002118
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002118
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -5209,7 +5203,8 @@ Englisch Primar, Sek I und Sek II
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002129
 ontology:LP_0002129 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002118
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002118
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -5318,7 +5313,8 @@ ontology:LP_0002139 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002140
 ontology:LP_0002140 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002080
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002080
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -5354,7 +5350,8 @@ ontology:LP_0002143 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002144
 ontology:LP_0002144 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002080
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002080
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -5433,7 +5430,8 @@ ontology:LP_0002149 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002151
 ontology:LP_0002151 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002080
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002080
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -5447,7 +5445,8 @@ ontology:LP_0002151 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002153
 ontology:LP_0002153 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002080
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002080
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -5464,7 +5463,8 @@ ontology:LP_0002153 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002163
 ontology:LP_0002163 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002080
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002080
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -5497,7 +5497,8 @@ ontology:LP_0002164 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002169
 ontology:LP_0002169 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002076
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002076
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -5539,7 +5540,8 @@ ontology:LP_0002175 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002177
 ontology:LP_0002177 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -5552,7 +5554,8 @@ ontology:LP_0002177 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002178
 ontology:LP_0002178 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -5566,7 +5569,8 @@ ontology:LP_0002178 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002179
 ontology:LP_0002179 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -5594,7 +5598,8 @@ ontology:LP_0002181 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002182
 ontology:LP_0002182 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -5656,7 +5661,8 @@ ontology:LP_0002187 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002188
 ontology:LP_0002188 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002085
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002085
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -5703,7 +5709,8 @@ ontology:LP_0002191 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002192
 ontology:LP_0002192 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002085
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002085
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -5735,7 +5742,8 @@ ontology:LP_0002193 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002195
 ontology:LP_0002195 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000342
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000342
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -5768,7 +5776,9 @@ ontology:LP_0002196 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002197
 ontology:LP_0002197 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000342
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000342
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -5804,7 +5814,8 @@ ontology:LP_0002198 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002200
 ontology:LP_0002200 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000342
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000342
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -5981,7 +5992,8 @@ ontology:LP_0002212 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002214
 ontology:LP_0002214 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000426
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000426
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -5997,7 +6009,8 @@ ontology:LP_0002214 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002215
 ontology:LP_0002215 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000426
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000426
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -6055,7 +6068,8 @@ ontology:LP_0002220 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002221
 ontology:LP_0002221 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000426
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000426
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -6102,7 +6116,8 @@ ontology:LP_0002224 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002225
 ontology:LP_0002225 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000441
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -6116,7 +6131,8 @@ ontology:LP_0002225 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002226
 ontology:LP_0002226 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000441
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -6144,7 +6160,8 @@ ontology:LP_0002227 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002228
 ontology:LP_0002228 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002076
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002076
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -6191,7 +6208,8 @@ ontology:LP_0002230 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002232
 ontology:LP_0002232 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -6206,7 +6224,8 @@ ontology:LP_0002232 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002233
 ontology:LP_0002233 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -6240,7 +6259,8 @@ ontology:LP_0002234 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002235
 ontology:LP_0002235 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -6254,7 +6274,8 @@ ontology:LP_0002235 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002238
 ontology:LP_0002238 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -6288,7 +6309,8 @@ Ist oft nochmal untergliedert. In Deutsch untergliedert in z.B.: \"Zur Unterrich
 
 ###  https://w3id.org/lehrplan/ontology/LP_0002240
 ontology:LP_0002240 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -6341,7 +6363,8 @@ The \"Fremdsprachenniveau\" indicates the extent to which learners can understan
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030001
 ontology:LP_0030001 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002118
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002118
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -6424,7 +6447,8 @@ ontology:LP_0030006 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030007
 ontology:LP_0030007 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000441
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -6438,7 +6462,8 @@ ontology:LP_0030007 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030008
 ontology:LP_0030008 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000441
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -6623,7 +6648,8 @@ ontology:LP_0030017 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030018
 ontology:LP_0030018 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002103
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002103
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -6637,7 +6663,8 @@ ontology:LP_0030018 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030019
 ontology:LP_0030019 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002097
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -6665,7 +6692,8 @@ ontology:LP_0030020 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030021
 ontology:LP_0030021 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002103
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002103
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -6679,7 +6707,8 @@ ontology:LP_0030021 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030022
 ontology:LP_0030022 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002103
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002103
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -6725,7 +6754,8 @@ ontology:LP_0030024 rdf:type owl:Class ;
                     rdfs:label "Lernbereich (TH)"@de ;
                     skos:editorialNote """Mathe Primar
 Fremdsprach Primar, Englisch Sek I & II
-Heimat- und Sachkunde Primar, Natur und Technik Sek I""" .
+Heimat- und Sachkunde Primar, Natur und Technik Sek I
+NaWis Sek I & II""" .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030025
@@ -6744,7 +6774,8 @@ ontology:LP_0030025 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030026
 ontology:LP_0030026 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002097
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -6753,7 +6784,7 @@ ontology:LP_0030026 rdf:type owl:Class ;
                                       rdf:type owl:Class
                                     ] ;
                     rdfs:label "Kompetenz (TH)"@de ;
-                    skos:altLabel "Kompetenzbeschreibung (TH)" .
+                    skos:altLabel "Kompetenzbeschreibung (TH)"@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030027
@@ -6791,17 +6822,12 @@ ontology:LP_0030029 rdf:type owl:Class ;
                                     [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
-                                                             owl:hasValue ontology:LP_0000480
-                                                           ]
-                                                           [ rdf:type owl:Restriction ;
-                                                             owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000497
                                                            ]
                                                          ) ;
                                       rdf:type owl:Class
                                     ] ;
-                    rdfs:label "Thema (TH)"@de ;
-                    skos:editorialNote "Deutsch Sek I" .
+                    rdfs:label "Themenfeld (TH)"@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030030
@@ -6821,7 +6847,8 @@ ontology:LP_0030030 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030031
 ontology:LP_0030031 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002097
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -6830,27 +6857,7 @@ ontology:LP_0030031 rdf:type owl:Class ;
                                       rdf:type owl:Class
                                     ] ;
                     rdfs:label "Inhalt (TH)"@de ;
-                    skos:altLabel "Zentraler Inhalt (TH)" .
-
-
-###  https://w3id.org/lehrplan/ontology/LP_0030032
-ontology:LP_0030032 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
-                                    [ owl:intersectionOf ( ontology:LP_0002097
-                                                           [ rdf:type owl:Restriction ;
-                                                             owl:onProperty ontology:LP_0000483 ;
-                                                             owl:hasValue ontology:LP_0000480
-                                                           ]
-                                                           [ rdf:type owl:Restriction ;
-                                                             owl:onProperty ontology:LP_0000483 ;
-                                                             owl:hasValue ontology:LP_0000497
-                                                           ]
-                                                         ) ;
-                                      rdf:type owl:Class
-                                    ] ;
-                    rdfs:label "Schwerpunkt (TH)"@de ;
-                    skos:editorialNote """Deutsch Gymnasium Sek I?
-Englisch Sek I und Sek II""" .
+                    skos:altLabel "Zentraler Inhalt (TH)"@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030033
@@ -6899,7 +6906,9 @@ ontology:LP_0030035 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030036
 ontology:LP_0030036 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000342
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000342
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -6917,7 +6926,8 @@ ontology:LP_0030036 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030037
 ontology:LP_0030037 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002076
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002076
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7075,7 +7085,8 @@ ontology:LP_0030047 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030048
 ontology:LP_0030048 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002080
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002080
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -7102,7 +7113,8 @@ ontology:LP_0030049 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030050
 ontology:LP_0030050 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    ontology:LP_0000349 ,
                                     [ owl:intersectionOf ( ontology:LP_0002089
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
@@ -7228,7 +7240,8 @@ ontology:LP_0030060 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030061
 ontology:LP_0030061 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7242,7 +7255,9 @@ ontology:LP_0030061 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030062
 ontology:LP_0030062 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -7260,7 +7275,8 @@ ontology:LP_0030062 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030063
 ontology:LP_0030063 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7275,7 +7291,8 @@ ontology:LP_0030063 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030064
 ontology:LP_0030064 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7353,7 +7370,8 @@ ontology:LP_0030068 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030069
 ontology:LP_0030069 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    ontology:LP_0000349 ,
                                     [ owl:intersectionOf ( ontology:LP_0002051
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
@@ -7406,7 +7424,8 @@ ontology:LP_0030073 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030074
 ontology:LP_0030074 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002085
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002085
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7420,7 +7439,8 @@ ontology:LP_0030074 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030075
 ontology:LP_0030075 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002085
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002085
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7434,7 +7454,8 @@ ontology:LP_0030075 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030076
 ontology:LP_0030076 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002076
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002076
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7508,7 +7529,8 @@ ontology:LP_0030080 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030081
 ontology:LP_0030081 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -7522,7 +7544,8 @@ ontology:LP_0030081 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030082
 ontology:LP_0030082 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -7541,7 +7564,8 @@ ontology:LP_0030082 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030083
 ontology:LP_0030083 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -7594,7 +7618,8 @@ Kommt in dem Fach Englisch vor: In der Grundschule unter “Inhaltsbezogene Komp
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030086
 ontology:LP_0030086 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7649,7 +7674,8 @@ ontology:LP_0030088 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030089
 ontology:LP_0030089 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7663,7 +7689,8 @@ ontology:LP_0030089 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030090
 ontology:LP_0030090 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7708,7 +7735,8 @@ ontology:LP_0030092 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030093
 ontology:LP_0030093 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7766,7 +7794,8 @@ ontology:LP_0030096 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030097
 ontology:LP_0030097 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002097
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -7808,7 +7837,8 @@ ontology:LP_0030099 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030100
 ontology:LP_0030100 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000342
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000342
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7836,7 +7866,8 @@ ontology:LP_0030102 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030103
 ontology:LP_0030103 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000342
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000342
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7882,7 +7913,8 @@ Kommt in Sachunterricht Primar vor.""" .
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030108
 ontology:LP_0030108 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000342
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000342
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7896,7 +7928,8 @@ ontology:LP_0030108 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030109
 ontology:LP_0030109 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000342
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000342
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7924,7 +7957,8 @@ ontology:LP_0030110 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030111
 ontology:LP_0030111 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000342
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000342
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -7981,7 +8015,8 @@ ontology:LP_0030114 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030115
 ontology:LP_0030115 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000426
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000426
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -8010,7 +8045,8 @@ ontology:LP_0030116 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030117
 ontology:LP_0030117 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0001441
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0001441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -8054,7 +8090,8 @@ ontology:LP_0030119 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030120
 ontology:LP_0030120 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0001441
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0001441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -8068,7 +8105,8 @@ ontology:LP_0030120 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030121
 ontology:LP_0030121 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -8082,7 +8120,8 @@ ontology:LP_0030121 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030122
 ontology:LP_0030122 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0001441
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0001441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -8125,7 +8164,8 @@ ontology:LP_0030124 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030125
 ontology:LP_0030125 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -8158,7 +8198,8 @@ ontology:LP_0030126 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030127
 ontology:LP_0030127 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -8198,7 +8239,9 @@ ontology:LP_0030128 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030129
 ontology:LP_0030129 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    ontology:LP_0000852 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -8220,7 +8263,9 @@ ontology:LP_0030129 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030130
 ontology:LP_0030130 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    ontology:LP_0000852 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -8238,7 +8283,9 @@ ontology:LP_0030130 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030131
 ontology:LP_0030131 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    ontology:LP_0000852 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -8250,13 +8297,15 @@ ontology:LP_0030131 rdf:type owl:Class ;
                                                          ) ;
                                       rdf:type owl:Class
                                     ] ;
-                    rdfs:label "Begegnungssituaton (SL)"@de ;
+                    rdfs:label "Begegnungssituation (SL)"@de ;
                     skos:editorialNote "Englisch Sek I und II Gymnasium" .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030132
 ontology:LP_0030132 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    ontology:LP_0000852 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -8289,7 +8338,9 @@ ontology:LP_0030133 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030134
 ontology:LP_0030134 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    ontology:LP_0000852 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -8394,7 +8445,8 @@ ontology:LP_0030140 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030141
 ontology:LP_0030141 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -8423,7 +8475,8 @@ ontology:LP_0030142 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030143
 ontology:LP_0030143 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -8540,7 +8593,8 @@ ontology:LP_0030150 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030151
 ontology:LP_0030151 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -8630,7 +8684,8 @@ ontology:LP_0030156 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030157
 ontology:LP_0030157 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -8749,7 +8804,8 @@ ontology:LP_0030164 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030165
 ontology:LP_0030165 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000426
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000426
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -8763,7 +8819,8 @@ ontology:LP_0030165 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030166
 ontology:LP_0030166 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000426
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000426
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -8871,7 +8928,8 @@ ontology:LP_0030171 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030172
 ontology:LP_0030172 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000426
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000426
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -8885,7 +8943,8 @@ ontology:LP_0030172 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030173
 ontology:LP_0030173 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    ontology:LP_0000349 ,
                                     [ owl:intersectionOf ( ontology:LP_0000426
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
@@ -9143,7 +9202,8 @@ ontology:LP_0030183 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030184
 ontology:LP_0030184 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -9157,7 +9217,8 @@ ontology:LP_0030184 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030185
 ontology:LP_0030185 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -9171,7 +9232,8 @@ ontology:LP_0030185 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030186
 ontology:LP_0030186 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -9478,7 +9540,8 @@ ontology:LP_0030199 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030200
 ontology:LP_0030200 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002093
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002093
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -9544,7 +9607,8 @@ ontology:LP_0030203 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030204
 ontology:LP_0030204 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002101
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002101
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -9558,7 +9622,8 @@ ontology:LP_0030204 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030205
 ontology:LP_0030205 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002101
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002101
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -9573,7 +9638,8 @@ ontology:LP_0030205 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030206
 ontology:LP_0030206 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002118
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002118
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -9633,7 +9699,8 @@ ontology:LP_0030209 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030210
 ontology:LP_0030210 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000441
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -9681,7 +9748,8 @@ Aus dem Lehrplan: “Der Sachunterricht ist vielperspektivisch angelegt. Für di
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030213
 ontology:LP_0030213 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002101
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002101
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -9713,7 +9781,8 @@ ontology:LP_0030214 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030215
 ontology:LP_0030215 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002101
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002101
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -9761,7 +9830,8 @@ ontology:LP_0030217 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030218
 ontology:LP_0030218 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002101
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002101
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -9848,7 +9918,8 @@ ontology:LP_0030223 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030224
 ontology:LP_0030224 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002101
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002101
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -9862,7 +9933,8 @@ ontology:LP_0030224 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030225
 ontology:LP_0030225 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002101
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002101
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -10026,7 +10098,8 @@ ontology:LP_0030234 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030235
 ontology:LP_0030235 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002118
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002118
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10046,7 +10119,8 @@ ontology:LP_0030235 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030236
 ontology:LP_0030236 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002118
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002118
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10110,7 +10184,8 @@ ontology:LP_0030239 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030240
 ontology:LP_0030240 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10124,7 +10199,8 @@ ontology:LP_0030240 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030241
 ontology:LP_0030241 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10169,7 +10245,8 @@ ontology:LP_0030243 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030244
 ontology:LP_0030244 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10211,7 +10288,8 @@ ontology:LP_0030246 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030247
 ontology:LP_0030247 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002051
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002051
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10224,7 +10302,8 @@ ontology:LP_0030247 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030248
 ontology:LP_0030248 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0001441
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0001441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10254,7 +10333,8 @@ Mathe Sek II""" .
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030250
 ontology:LP_0030250 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000441
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -10268,7 +10348,8 @@ ontology:LP_0030250 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030251
 ontology:LP_0030251 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000441
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000441
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -10282,7 +10363,8 @@ ontology:LP_0030251 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030252
 ontology:LP_0030252 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    ontology:LP_0000349 ,
                                     [ owl:intersectionOf ( ontology:LP_0002103
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
@@ -10320,7 +10402,8 @@ ontology:LP_0030253 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030254
 ontology:LP_0030254 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002103
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002103
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -10352,7 +10435,8 @@ ontology:LP_0030255 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030256
 ontology:LP_0030256 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002103
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002103
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10430,7 +10514,8 @@ ontology:LP_0030260 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030261
 ontology:LP_0030261 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10445,7 +10530,8 @@ ontology:LP_0030261 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030262
 ontology:LP_0030262 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002102
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002102
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10504,7 +10590,8 @@ ontology:LP_0030265 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030266
 ontology:LP_0030266 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0000536
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0000536
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10516,9 +10603,17 @@ ontology:LP_0030266 rdf:type owl:Class ;
                     skos:altLabel "Kompetenz (Bistas)"@de .
 
 
+###  https://w3id.org/lehrplan/ontology/LP_0030267
+ontology:LP_0030267 rdf:type owl:Class ;
+                    rdfs:subClassOf ontology:LP_0000111 ;
+                    rdfs:label "Allgemeinbildende Schulart"@de ;
+                    skos:definition "Eine allgemeinbildende Schulart ist eine Schulart, deren Bildungsauftrag vorrangig auf die Vermittlung einer allgemeinen, nicht berufsbezogenen Bildung ausgerichtet ist und auf weiterführende Schul- oder Bildungsabschlüsse vorbereitet."@de .
+
+
 ###  https://w3id.org/lehrplan/ontology/LP_0030268
 ontology:LP_0030268 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    ontology:LP_0000349 ,
                                     [ owl:intersectionOf ( ontology:LP_0000536
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
@@ -10539,7 +10634,8 @@ Noch zu klären, ob CE-Bereich oder CE-Lerninhalt!""" .
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030269
 ontology:LP_0030269 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    ontology:LP_0000349 ,
                                     [ owl:intersectionOf ( ontology:LP_0000536
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
@@ -10575,7 +10671,8 @@ ontology:LP_0030270 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030271
 ontology:LP_0030271 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002103
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002103
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10593,7 +10690,8 @@ ontology:LP_0030271 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030272
 ontology:LP_0030272 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002103
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002103
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -10643,7 +10741,8 @@ ontology:LP_0030274 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030275
 ontology:LP_0030275 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002103
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002103
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -10671,7 +10770,8 @@ ontology:LP_0030276 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030277
 ontology:LP_0030277 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002097
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10684,7 +10784,8 @@ ontology:LP_0030277 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030278
 ontology:LP_0030278 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002103
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002103
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10701,7 +10802,8 @@ ontology:LP_0030278 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030279
 ontology:LP_0030279 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002103
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002103
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -10743,7 +10845,8 @@ ontology:LP_0030281 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030282
 ontology:LP_0030282 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002103
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002103
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -10761,7 +10864,8 @@ ontology:LP_0030282 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030283
 ontology:LP_0030283 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002097
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000479
@@ -10774,7 +10878,8 @@ ontology:LP_0030283 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030284
 ontology:LP_0030284 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002097
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -10787,12 +10892,13 @@ ontology:LP_0030284 rdf:type owl:Class ;
                                       rdf:type owl:Class
                                     ] ;
                     rdfs:label "Möglicher inhaltlicher Aspekt (TH)"@de ;
-                    skos:editorialNote "Englisch / Fremdsprache Primar" .
+                    skos:editorialNote "Englisch / Fremdsprache Primar -> vermutlich veraltet" .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030285
 ontology:LP_0030285 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    ontology:LP_0000349 ,
                                     [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
@@ -10809,28 +10915,10 @@ ontology:LP_0030285 rdf:type owl:Class ;
                     skos:editorialNote "Englisch / Fremdsprache Primar" .
 
 
-###  https://w3id.org/lehrplan/ontology/LP_0030286
-ontology:LP_0030286 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
-                                    [ owl:intersectionOf ( ontology:LP_0002097
-                                                           [ rdf:type owl:Restriction ;
-                                                             owl:onProperty ontology:LP_0000483 ;
-                                                             owl:hasValue ontology:LP_0000480
-                                                           ]
-                                                           [ rdf:type owl:Restriction ;
-                                                             owl:onProperty ontology:LP_0000483 ;
-                                                             owl:hasValue ontology:LP_0000497
-                                                           ]
-                                                         ) ;
-                                      rdf:type owl:Class
-                                    ] ;
-                    rdfs:label "Einblick in andere Kulturen (TH)"@de ;
-                    skos:editorialNote "Englisch / Fremdsprache" .
-
-
 ###  https://w3id.org/lehrplan/ontology/LP_0030287
 ontology:LP_0030287 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002097
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -10839,7 +10927,7 @@ ontology:LP_0030287 rdf:type owl:Class ;
                                       rdf:type owl:Class
                                     ] ;
                     rdfs:label "Sprachfunktion/Redeabsicht (TH)"@de ;
-                    skos:editorialNote "Englisch / Fremdsprache Primar" .
+                    skos:editorialNote "Englisch / Fremdsprache Primar -> vermutlich veraltet" .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030288
@@ -10853,12 +10941,13 @@ ontology:LP_0030288 rdf:type owl:Class ;
                                       rdf:type owl:Class
                                     ] ;
                     rdfs:label "Mögliches sprachliche Mittel zur Realisierung der Redeabsichten (TH)"@de ;
-                    skos:editorialNote "Englisch / Fremdsprache Primar" .
+                    skos:editorialNote "Englisch / Fremdsprache Primar -> vermutlich veraltet" .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030289
 ontology:LP_0030289 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    ontology:LP_0000349 ,
                                     [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
@@ -10877,7 +10966,8 @@ ontology:LP_0030289 rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030290
 ontology:LP_0030290 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002097
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -10886,26 +10976,15 @@ ontology:LP_0030290 rdf:type owl:Class ;
                                       rdf:type owl:Class
                                     ] ;
                     rdfs:label "Wesentlicher inhaltlicher Schwerpunkt (TH)"@de ;
-                    skos:editorialNote "Englisch Sek I" .
-
-
-###  https://w3id.org/lehrplan/ontology/LP_0030291
-ontology:LP_0030291 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002097
-                                                           [ rdf:type owl:Restriction ;
-                                                             owl:onProperty ontology:LP_0000483 ;
-                                                             owl:hasValue ontology:LP_0000480
-                                                           ]
-                                                         ) ;
-                                      rdf:type owl:Class
-                                    ] ;
-                    rdfs:label "Wesentlicher inhaltlicher Aspekt (TH)"@de ;
-                    skos:editorialNote "Englisch / Fremdsprache Sek I und II" .
+                    skos:altLabel "Schwerpunkt (TH)"@de ,
+                                  "Wesentlicher inhaltlicher Aspekt (TH)"@de ;
+                    skos:editorialNote "Englisch Sek I & II" .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030292
 ontology:LP_0030292 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    ontology:LP_0000349 ,
                                     [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
@@ -10922,44 +11001,10 @@ ontology:LP_0030292 rdf:type owl:Class ;
                     skos:editorialNote "Englisch / Fremdsprache Sek I & II" .
 
 
-###  https://w3id.org/lehrplan/ontology/LP_0030293
-ontology:LP_0030293 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
-                                    [ owl:intersectionOf ( ontology:LP_0002097
-                                                           [ rdf:type owl:Restriction ;
-                                                             owl:onProperty ontology:LP_0000483 ;
-                                                             owl:hasValue ontology:LP_0000480
-                                                           ]
-                                                           [ rdf:type owl:Restriction ;
-                                                             owl:onProperty ontology:LP_0000483 ;
-                                                             owl:hasValue ontology:LP_0000497
-                                                           ]
-                                                         ) ;
-                                      rdf:type owl:Class
-                                    ] ;
-                    rdfs:label "Structure (TH)"@de ;
-                    skos:editorialNote """Englisch / Fremdsprache Sek I & II
-kommt nur unter dem Punkt \"Grammatik\" vor""" .
-
-
-###  https://w3id.org/lehrplan/ontology/LP_0030294
-ontology:LP_0030294 rdf:type owl:Class ;
-                    rdfs:subClassOf ontology:LP_0000349 ,
-                                    [ owl:intersectionOf ( ontology:LP_0002097
-                                                           [ rdf:type owl:Restriction ;
-                                                             owl:onProperty ontology:LP_0000483 ;
-                                                             owl:hasValue ontology:LP_0000497
-                                                           ]
-                                                         ) ;
-                                      rdf:type owl:Class
-                                    ] ;
-                    rdfs:label "Themenkomplex (TH)"@de ;
-                    skos:editorialNote "Englisch / Fremdsprache Sek II Qualifikationsphase" .
-
-
 ###  https://w3id.org/lehrplan/ontology/LP_0030295
 ontology:LP_0030295 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002097
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
                                                            [ rdf:type owl:Restriction ;
                                                              owl:onProperty ontology:LP_0000483 ;
                                                              owl:hasValue ontology:LP_0000480
@@ -10968,21 +11013,7 @@ ontology:LP_0030295 rdf:type owl:Class ;
                                       rdf:type owl:Class
                                     ] ;
                     rdfs:label "Schülerexperiment (TH)"@de ;
-                    skos:altLabel "Verbindlicher Schwerpunkt für Schülerexperimente (TH)" ;
-                    skos:editorialNote "Physik" .
-
-
-###  https://w3id.org/lehrplan/ontology/LP_0030296
-ontology:LP_0030296 rdf:type owl:Class ;
-                    rdfs:subClassOf [ owl:intersectionOf ( ontology:LP_0002097
-                                                           [ rdf:type owl:Restriction ;
-                                                             owl:onProperty ontology:LP_0000483 ;
-                                                             owl:hasValue ontology:LP_0001014
-                                                           ]
-                                                         ) ;
-                                      rdf:type owl:Class
-                                    ] ;
-                    rdfs:label "Projektvorschlag (TH)"@de ;
+                    skos:altLabel "Verbindlicher Schwerpunkt für Schülerexperimente (TH)"@de ;
                     skos:editorialNote "Physik" .
 
 
@@ -11166,6 +11197,79 @@ ontology:LP_0030318 rdf:type owl:Class ;
                     skos:editorialNote "in Grundsatzband Gymnasium enthalten" .
 
 
+###  https://w3id.org/lehrplan/ontology/LP_0030319
+ontology:LP_0030319 rdf:type owl:Class ;
+                    rdfs:subClassOf ontology:LP_0000111 ;
+                    rdfs:label "Berufsbildende Schulart"@de ;
+                    skos:definition "Eine berufsbildende Schulart ist eine Schulart, deren Bildungsauftrag schwerpunktmäßig auf die berufliche Bildung und Qualifizierung ausgerichtet ist und die auf die Aufnahme, Ausübung oder Höherqualifizierung in beruflichen Tätigkeiten vorbereitet."@de .
+
+
+###  https://w3id.org/lehrplan/ontology/LP_0030320
+ontology:LP_0030320 rdf:type owl:Class ;
+                    rdfs:subClassOf ontology:LP_0000111 ;
+                    rdfs:label "Förderschulart"@de ;
+                    skos:definition "Die Förderschulart ist eine Schulart für Schülerinnen und Schüler mit festgestelltem sonderpädagogischem Förderbedarf, die durch spezielle pädagogische, therapeutische und organisatorische Maßnahmen eine individuelle Förderung gewährleisten."@de .
+
+
+###  https://w3id.org/lehrplan/ontology/LP_0030321
+ontology:LP_0030321 rdf:type owl:Class ;
+                    rdfs:subClassOf ontology:LP_0000349 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty ontology:LP_0000483 ;
+                                                             owl:hasValue ontology:LP_0000497
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                    rdfs:label "Leitidee (TH)"@de ;
+                    skos:editorialNote "Mathe Primar" .
+
+
+###  https://w3id.org/lehrplan/ontology/LP_0030322
+ontology:LP_0030322 rdf:type owl:Class ;
+                    rdfs:subClassOf ontology:LP_0030325 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty ontology:LP_0000483 ;
+                                                             owl:hasValue ontology:LP_0030326
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                    rdfs:label "Querschnittsaufgabe (TH)"@de .
+
+
+###  https://w3id.org/lehrplan/ontology/LP_0030323
+ontology:LP_0030323 rdf:type owl:Class ;
+                    rdfs:subClassOf ontology:LP_0000263 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty ontology:LP_0000483 ;
+                                                             owl:hasValue ontology:LP_0000479
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                    rdfs:label "Lernausgangslage (TH)"@de ;
+                    skos:altLabel "Lernvoraussetzung (TH)"@de .
+
+
+###  https://w3id.org/lehrplan/ontology/LP_0030324
+ontology:LP_0030324 rdf:type owl:Class ;
+                    rdfs:subClassOf ontology:LP_0000349 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty ontology:LP_0000483 ;
+                                                             owl:hasValue ontology:LP_0000497
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                    rdfs:label "Wahlbereich (TH)"@de ;
+                    skos:editorialNote "z.B. Mathe Gymnasium" .
+
+
 ###  https://w3id.org/lehrplan/ontology/LP_0030325
 ontology:LP_0030325 rdf:type owl:Class ;
                     owl:equivalentClass [ owl:intersectionOf ( ontology:LP_0000261
@@ -11177,8 +11281,9 @@ ontology:LP_0030325 rdf:type owl:Class ;
                                           rdf:type owl:Class
                                         ] ;
                     rdfs:subClassOf ontology:LP_0000261 ;
-                    rdfs:label "CE-Leitperspektive"@de ,
+                    rdfs:label "CE-Querschnittsthema"@de ,
                                "guiding perspective"@en ;
+                    skos:altLabel "CE-Leitperspektive"@de ;
                     skos:definition """A guiding perspective is a curricular element that describes overarching educational principles connecting all subjects and types of schools, addressing socially relevant topics such as politics, culture, environment, and economy.
 These educational principles promote key competencies, value orientation, and personal development for an autonomous and responsible life.
 Serving as a unifying thread, they are embedded across subjects in both teaching and school life.
@@ -11194,7 +11299,8 @@ Beispiele für alternative Begriffe sind: (fach-)übergreifendes Thema, (fach-)�
 - (Fach)Übergreifendes Ziel
 - Bildungs- und Erziehungsziel
 - Querschnittsthema
-- Weiteres Thema""" .
+- Weiteres Thema
+- Leitperspektive""" .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030327
@@ -11337,6 +11443,26 @@ ontology:LP_0030336 rdf:type owl:Class ;
                                       rdf:type owl:Class
                                     ] ;
                     rdfs:label "Aufgabengebiet (HH)"@de .
+
+
+###  https://w3id.org/lehrplan/ontology/LP_0030337
+ontology:LP_0030337 rdf:type owl:Class ;
+                    rdfs:subClassOf ontology:LP_0000332 ,
+                                    ontology:LP_0000349 ,
+                                    [ owl:intersectionOf ( ontology:LP_0002097
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty ontology:LP_0000483 ;
+                                                             owl:hasValue ontology:LP_0000480
+                                                           ]
+                                                           [ rdf:type owl:Restriction ;
+                                                             owl:onProperty ontology:LP_0000483 ;
+                                                             owl:hasValue ontology:LP_0000497
+                                                           ]
+                                                         ) ;
+                                      rdf:type owl:Class
+                                    ] ;
+                    rdfs:label "Prinzip (TH)"@de ;
+                    skos:editorialNote "In den NaWis unter den Basiskonzepten" .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030361
@@ -13001,6 +13127,7 @@ ontology:LP_0000310 rdf:type owl:NamedIndividual ,
                     ontology:LP_0000026 ontology:LP_2000009 ,
                                         ontology:LP_2000010 ;
                     rdfs:label "Hauptschulabschlussbezogener Kurs (TH)"@de ;
+                    skos:altLabel "Anspruchsebene I (TH)"@de ;
                     skos:editorialNote "gilt für die Jahrgangsstufen 9-10" .
 
 
@@ -13011,6 +13138,7 @@ ontology:LP_0000311 rdf:type owl:NamedIndividual ,
                     ontology:LP_0000026 ontology:LP_2000009 ,
                                         ontology:LP_2000010 ;
                     rdfs:label "Realschulabschlussbezogener Kurs (TH)"@de ;
+                    skos:altLabel "Anspruchsebene II (TH)"@de ;
                     skos:editorialNote "gilt für die Jahrgangsstufen 9-10" .
 
 
@@ -14145,7 +14273,8 @@ ontology:LP_0030359 rdf:type owl:NamedIndividual ,
                              ontology:LP_0000069 ,
                              ontology:LP_0001038 ;
                     rdfs:label "Gymnasialniveau Sek I (TH)"@de ;
-                    skos:altLabel "Niveau für den Erwerb der allgemeinen Hochschulreife Sek I (TH)"@de .
+                    skos:altLabel "Anspruchsebene III (TH)"@de ,
+                                  "Niveau für den Erwerb der allgemeinen Hochschulreife Sek I (TH)"@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030360
@@ -17027,6 +17156,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
                                         skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1048> ,
                                                         <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BB_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000057 ;
@@ -17059,6 +17189,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BB_0000045> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1002> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BB_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000057 ;
                                         rdfs:label "Chemietechnik"@de ;
@@ -17099,6 +17231,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BB_0000049> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1045> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BB_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000057 ;
                                         rdfs:label "Pädagogik/Pädagogik (b.)"@de ;
@@ -17639,7 +17772,9 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BE_0000043> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1033> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1048> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BE_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000048 ;
                                         rdfs:label "Wirtschaft-Arbeit-Technik"@de ;
@@ -17681,6 +17816,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BE_0000047> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1002> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BE_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000048 ;
                                         rdfs:label "Chemietechnik"@de ;
@@ -17760,7 +17897,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BW_0000002> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1044> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1044> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BW_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000049 ;
                                         rdfs:label "Alltagskultur, Ernährung und Soziales (AES) - Wahlpflichtfach"@de ;
@@ -17847,7 +17985,9 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BW_0000010> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1001> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1001> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1052> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BW_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000049 ;
                                         rdfs:label "Biologie, Naturphänomene und Technik (BNT)"@de ;
@@ -18040,6 +18180,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BW_0000028> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1042> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BW_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000049 ;
                                         rdfs:label "Gemeinschaftskunde"@de ;
@@ -18182,6 +18323,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BW_0000041> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1035> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BW_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000049 ;
                                         rdfs:label "Japanisch als spät beginnende Fremdsprache - Wahlfach in der Oberstufe"@de ;
@@ -18737,7 +18879,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BY_0000016> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1044> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1044> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BY_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000051 ;
                                         rdfs:label "Ernährung und Soziales"@de ;
@@ -19013,7 +19156,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BY_0000041> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1033> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1054> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BY_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000051 ;
                                         rdfs:label "Wirtschaft und Recht"@de ;
@@ -19121,7 +19265,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BY_0000051> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1059> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1052> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BY_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000051 ;
                                         rdfs:label "Natur und Technik (Gym)"@de ;
@@ -19315,7 +19460,9 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BY_0000069> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1059> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1042> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1058> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BY_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000051 ;
                                         rdfs:label "Mensch, Umwelt, Technik"@de ;
@@ -19326,6 +19473,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BY_0000070> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1042> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BY_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000051 ;
                                         rdfs:label "Mensch und Umwelt"@de ;
@@ -19454,7 +19603,9 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BY_0000082> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1012> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1012> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1054> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BY_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000051 ;
                                         rdfs:label "Gesundheitswirtschaft und Recht"@de ;
@@ -19539,7 +19690,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BY_0000090> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1043> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1043> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1045> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BY_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000051 ;
                                         rdfs:label "Pädagogik/Psychologie"@de ;
@@ -19561,6 +19713,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BY_0000092> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1043> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BY_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000051 ;
                                         rdfs:label "Sozialpsychologie"@de ;
@@ -19571,6 +19725,9 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BY_0000093> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1054> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BY_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000051 ;
                                         rdfs:label "Sozialwirtschaft und Recht"@de ;
@@ -19581,6 +19738,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BY_0000094> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BY_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000051 ;
                                         rdfs:label "Soziologie"@de ;
@@ -19676,6 +19834,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BY_0000103> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1042> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BY_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000051 ;
                                         rdfs:label "Leben in der Gesellschaft"@de ;
@@ -19778,6 +19937,10 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/BY_0000113> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1010> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1011> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1023> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/BY_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000051 ;
                                         rdfs:label "Geschichte/Politik/Geographie und Natur und Technik (FS)"@de ;
@@ -20171,6 +20334,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/HB_0000030> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1045> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/HB_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000056 ;
                                         rdfs:label "Pädagogik"@de ;
@@ -20269,6 +20433,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/HB_0000039> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/HB_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000056 ;
                                         rdfs:label "Soziologie"@de ;
@@ -20326,6 +20491,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
                                         skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1048> ,
                                                         <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/HB_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000056 ;
@@ -20338,6 +20504,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
                                         skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1048> ,
                                                         <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/HB_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000056 ;
@@ -20388,6 +20555,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/HE_0000003> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1048> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/HE_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000050 ;
                                         rdfs:label "Arbeitslehre"@de ;
@@ -20946,8 +21114,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/HH_0000017> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1016> ,
-                                                        <http://w3id.org/kim/schulfaecher/s1036> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1000> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1016> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/HH_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000045 ;
                                         rdfs:label "Alte Sprachen"@de ;
@@ -20958,7 +21126,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/HH_0000018> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1036> ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1000> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/HH_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000045 ;
                                         rdfs:label "Alte Sprachen: Griechisch"@de ;
@@ -21016,7 +21184,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
                                         skos:exactMatch <http://w3id.org/kim/schulfaecher/s1011> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/HH_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000045 ;
-                                        rdfs:label "Gecshichte"@de ;
+                                        rdfs:label "Geschichte"@de ;
                                         skos:editorialNote "Sek I, Sek II" .
 
 
@@ -21050,7 +21218,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
                                                         <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/HH_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000045 ;
-                                        rdfs:label "Lernbereich Naturwissenschatfen und Technik"@de ;
+                                        rdfs:label "Lernbereich Naturwissenschaften und Technik"@de ;
                                         skos:editorialNote "Stadtteilschule" .
 
 
@@ -21058,6 +21226,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/HH_0000027> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1052> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/HH_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000045 ;
                                         rdfs:label "Naturwissenschaften/Technik"@de ;
@@ -21229,6 +21399,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/HH_0000042> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1045> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/HH_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000045 ;
                                         rdfs:label "Pädagogik"@de ;
@@ -21304,7 +21475,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/HH_0000049> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1043> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1043> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1045> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/HH_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000045 ;
                                         rdfs:label "Fachrichtung Pädagogik/Psychologie an beruflichen Gymnasien"@de ;
@@ -21315,6 +21487,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/HH_0000050> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/HH_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000045 ;
                                         rdfs:label "Fachrichtung Technik an beruflichen Gymnasien"@de ;
@@ -21354,7 +21527,9 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/MV_0000002> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1033> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1048> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/MV_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000052 ;
                                         rdfs:label "AWT"@de ;
@@ -21582,7 +21757,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/MV_0000023> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1015> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1015> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1061> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/MV_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000052 ;
                                         rdfs:label "Kunst und Gestaltung"@de ;
@@ -21835,7 +22011,9 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/NI_0000001> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1033> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1048> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/NI_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000043 ;
                                         rdfs:label "Arbeit-Wirtschaft-Technik"@de ;
@@ -22007,6 +22185,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/NI_0000017> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1047> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/NI_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000043 ;
                                         rdfs:label "Hauswirtschaft"@de ;
@@ -22210,7 +22389,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/NI_0000036> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1012> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1012> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/NI_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000043 ;
                                         rdfs:label "Profil Gesundheit und Soziales"@de ;
@@ -22391,6 +22571,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/NW_0000002> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1048> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/NW_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000044 ;
                                         rdfs:label "Arbeitslehre"@de ;
@@ -22570,7 +22751,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/NW_0000018> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1036> ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1000> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/NW_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000044 ;
                                         rdfs:label "Griechisch"@de ;
@@ -22581,6 +22762,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/NW_0000019> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1047> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/NW_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000044 ;
                                         rdfs:label "Hauswirtschaft"@de ;
@@ -22867,7 +23049,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/NW_0000046> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1033> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/NW_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000044 ;
                                         rdfs:label "Sozialwissenschaften und Sozialwissenschaften/Wirtschaft"@de ;
@@ -22953,7 +23136,10 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/NW_0000054> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1033> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1047> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1048> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/NW_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000044 ;
                                         rdfs:label "Wirtschaft und Arbeitswelt (Wirtschaft, Hauswirtschaft, Technik)"@de ;
@@ -22976,6 +23162,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/NW_0000056> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1048> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/NW_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000044 ;
                                         rdfs:label "WP Arbeitslehre"@de ;
@@ -23008,7 +23195,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/NW_0000059> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1015> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1015> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1061> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/NW_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000044 ;
                                         rdfs:label "WP Darstellen und Gestalten"@de ;
@@ -23107,7 +23295,10 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/NW_0000068> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1033> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1047> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1048> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/NW_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000044 ;
                                         rdfs:label "WP Wirtschaft und Arbeitswelt (Wirtschaft, Hauswirtschaft, Technik)"@de ;
@@ -23125,6 +23316,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/RP_0000001> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1048> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/RP_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000046 ;
                                         rdfs:label "Arbeitslehre"@de ;
@@ -23146,7 +23338,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/RP_0000003> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1015> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1015> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1061> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/RP_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000046 ;
                                         rdfs:label "Bildende Kunst/Werken"@de ;
@@ -23181,7 +23374,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
                                                  ontology:LP_0000001 ;
                                         skos:closeMatch <http://w3id.org/kim/schulfaecher/s1001> ,
                                                         <http://w3id.org/kim/schulfaecher/s1002> ,
-                                                        <http://w3id.org/kim/schulfaecher/s1022> ;
+                                                        <http://w3id.org/kim/schulfaecher/s1022> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1052> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/RP_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000046 ;
                                         rdfs:label "Biologie, Chemie, Physik"@de ;
@@ -23390,7 +23584,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/RP_0000025> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1011> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1011> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/RP_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000046 ;
                                         rdfs:label "Geschichte-Sozialkunde"@de ;
@@ -23412,7 +23607,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/RP_0000027> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1047> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1047> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/RP_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000046 ;
                                         rdfs:label "Hauswirtschaft und Sozialwesen"@de ;
@@ -23624,6 +23820,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/RP_0000047> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1045> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/RP_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000046 ;
                                         rdfs:label "Sozialpädagogik"@de ;
@@ -23678,7 +23876,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/RP_0000052> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1033> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/RP_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000046 ;
                                         rdfs:label "Wirtschafts- und Sozialkunde"@de ;
@@ -24206,6 +24405,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/SL_0000002> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1048> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/SL_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000055 ;
                                         rdfs:label "Arbeitslehre"@de ;
@@ -24216,7 +24416,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/SL_0000003> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1033> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1048> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/SL_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000055 ;
                                         rdfs:label "Beruf und Wirtschaft"@de ;
@@ -25094,7 +25295,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/SN_0000020> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1042> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1042> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1054> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/SN_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000047 ;
                                         rdfs:label "Gemeinschaftskunde/Rechtserziehung"@de ;
@@ -25106,7 +25308,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
                                         skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
-                                                        <http://w3id.org/kim/schulfaecher/s1042> ;
+                                                        <http://w3id.org/kim/schulfaecher/s1042> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1054> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/SN_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000047 ;
                                         rdfs:label "Gemeinschaftskunde/Rechtserziehung/Wirtschaft"@de ;
@@ -25194,7 +25397,10 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/SN_0000029> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1033> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1047> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1058> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/SN_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000047 ;
                                         rdfs:label "Wirtschaft-Technik-Haushalt/Soziales"@de ;
@@ -25588,6 +25794,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/ST_0000015> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1047> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/ST_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000053 ;
                                         rdfs:label "Hauswirtschaft"@de ;
@@ -26132,7 +26339,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/TH_0000027> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1046> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1013> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1046> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/TH_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000031 ;
                                         rdfs:label "Medienbildung und Informatik 5/6"@de ;
@@ -26242,6 +26450,7 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/TH_0000037> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1058> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/TH_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000031 ;
                                         rdfs:label "Sozialwesen"@de ;
@@ -26339,6 +26548,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/TH_0000046> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1054> ;
                                         skos:exactMatch <http://w3id.org/kim/schulfaecher/s1033> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/TH_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000031 ;
@@ -26350,7 +26561,9 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 <https://w3id.org/schulfach/TH_0000047> rdf:type owl:NamedIndividual ,
                                                  skos:Concept ,
                                                  ontology:LP_0000001 ;
-                                        skos:exactMatch <http://w3id.org/kim/schulfaecher/s1033> ;
+                                        skos:closeMatch <http://w3id.org/kim/schulfaecher/s1033> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1054> ,
+                                                        <http://w3id.org/kim/schulfaecher/s1059> ;
                                         skos:topConceptOf <https://w3id.org/schulfach/TH_0000000> ;
                                         ontology:LP_0000029 ontology:LP_3000031 ;
                                         rdfs:label "Wirtschaft-Recht-Technik"@de ;
