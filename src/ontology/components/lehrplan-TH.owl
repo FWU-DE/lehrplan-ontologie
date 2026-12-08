@@ -238,7 +238,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030322> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030323> (Lernausgangslage (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030323> "Lernausgangslage (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030323> "Lernvorraussetzung (TH)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030323> "Lernvoraussetzung (TH)"@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030323> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000479>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030324> (Wahlbereich (TH))

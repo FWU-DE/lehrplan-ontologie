@@ -351,9 +351,9 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030130> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030130> "Englisch Sek I und II Gymnasium")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030130> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002102> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000479>) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0001014>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030131> (Begegnungssituaton (SL))
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030131> (Begegnungssituation (SL))
 
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030131> "Begegnungssituaton (SL)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030131> "Begegnungssituation (SL)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030131> "Englisch Sek I und II Gymnasium")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030131> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002102> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000479>) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0001014>)))
 
