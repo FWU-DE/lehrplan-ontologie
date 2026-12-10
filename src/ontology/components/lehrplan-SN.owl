@@ -103,6 +103,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002089> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002089> "element (SN)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002089> "Ein Element (SN) ist ein curriculares Element, das aus einem Lehrplan des Landes Sachsen stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002089> "An element (SN) is a curricular element that originates from a curriculum of the federal state of Saxony."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0002089> "Die Unterklassen dieses Elements sind die Elementtypen der zugehörigen Lehrpläne. Ihre Bedeutung ergibt sich aus der Funktion, die ihnen über „hat Funktion“ zugeordnet ist; Elementtypen mit derselben Funktion unterscheiden sich nur durch die im Lehrplan verwendete Bezeichnung."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0002089> "The subclasses of this element are the element types of the corresponding curricula. Their meaning results from the function assigned to them via “has function specification”; element types with the same function differ only in the name used in the curriculum."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002089> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000047>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002090> (Fachniveau Sek II (SN))

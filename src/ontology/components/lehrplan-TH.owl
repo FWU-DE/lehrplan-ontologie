@@ -57,6 +57,7 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000627>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030358>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030359>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030376>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
 
 
 
@@ -114,6 +115,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002097> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002097> "element (TH)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002097> "Ein Element (TH) ist ein curriculares Element, das aus einem Lehrplan des Landes Thüringen stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002097> "An element (TH) is a curricular element that originates from a curriculum of the federal state of Thuringia."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0002097> "Die Unterklassen dieses Elements sind die Elementtypen der zugehörigen Lehrpläne. Ihre Bedeutung ergibt sich aus der Funktion, die ihnen über „hat Funktion“ zugeordnet ist; Elementtypen mit derselben Funktion unterscheiden sich nur durch die im Lehrplan verwendete Bezeichnung."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0002097> "The subclasses of this element are the element types of the corresponding curricula. Their meaning results from the function assigned to them via “has function specification”; element types with the same function differ only in the name used in the curriculum."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000031>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002098> (Fachniveau Sek II (TH))

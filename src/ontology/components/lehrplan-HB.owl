@@ -113,6 +113,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002118> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002118> "element (HB)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002118> "Ein Element (HB) ist ein curriculares Element, das aus einem Lehrplan des Landes Bremen stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002118> "An element (HB) is a curricular element that originates from a curriculum of the state of Bremen."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0002118> "Die Unterklassen dieses Elements sind die Elementtypen der zugehörigen Lehrpläne. Ihre Bedeutung ergibt sich aus der Funktion, die ihnen über „hat Funktion“ zugeordnet ist; Elementtypen mit derselben Funktion unterscheiden sich nur durch die im Lehrplan verwendete Bezeichnung."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0002118> "The subclasses of this element are the element types of the corresponding curricula. Their meaning results from the function assigned to them via “has function specification”; element types with the same function differ only in the name used in the curriculum."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002118> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000056>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002119> (Fachniveau Sek II (HB))

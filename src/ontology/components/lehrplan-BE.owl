@@ -176,6 +176,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000573> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000573> "BOA level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000573> "Ein BOA Niveau ist ein Bildungsgangniveau (BE), das zum berufsorientierenden Abschluss befähigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000573> "A BOA level is an educational track level (BE) that qualifies for the career-oriented school leaving certificate (berufsorientierender Abschluss)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000573> "Die Individuen dieser Klasse (BOA A bis BOA E) verbinden den angestrebten Abschluss mit einer Niveaustufe BE/BB (ist Niveau von) und den Jahrgangsstufen, in denen das Niveau typischerweise erreicht wird (hat Jahrgangsstufe)."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000573> "The individuals of this class (BOA A to BOA E) link the targeted qualification to a niveau stage BE/BB (is niveau of) and to the class levels in which the level is typically reached (has class level)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000573> <https://w3id.org/lehrplan/ontology/LP_0000572>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000574> (BBR Niveau)
@@ -184,6 +186,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000574> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000574> "BBR level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000574> "Ein BBR Niveau ist ein Hauptschulniveau, das zur Berufsbildungsreife befähigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000574> "A BBR level is a Hauptschule level that qualifies for the vocational training maturity certificate (Berufsbildungsreife)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000574> "Die Individuen dieser Klasse (BBR A bis BBR F) verbinden den angestrebten Abschluss mit einer Niveaustufe BE/BB (ist Niveau von) und den Jahrgangsstufen, in denen das Niveau typischerweise erreicht wird (hat Jahrgangsstufe)."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000574> "The individuals of this class (BBR A to BBR F) link the targeted qualification to a niveau stage BE/BB (is niveau of) and to the class levels in which the level is typically reached (has class level)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000574> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000834> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000575> (EBBR Niveau)
@@ -192,6 +196,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000575> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000575> "EBBR level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000575> "Ein EBBR Niveau ist ein Hauptschulniveau, das zur erweiterten Berufsbildungsreife befähigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000575> "An EBBR level is a Hauptschule level that qualifies for the extended vocational training maturity certificate (erweiterte Berufsbildungsreife)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000575> "Die Individuen dieser Klasse (EBBR A bis EBBR G) verbinden den angestrebten Abschluss mit einer Niveaustufe BE/BB (ist Niveau von) und den Jahrgangsstufen, in denen das Niveau typischerweise erreicht wird (hat Jahrgangsstufe)."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000575> "The individuals of this class (EBBR A to EBBR G) link the targeted qualification to a niveau stage BE/BB (is niveau of) and to the class levels in which the level is typically reached (has class level)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000575> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000834> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000576> (MSA Niveau)
@@ -200,6 +206,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000576> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000576> "MSA level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000576> "Ein MSA Niveau ist ein Realschulniveau, das zum mittleren Schulabschluss befähigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000576> "An MSA level is a Realschule level that qualifies for the intermediate school leaving certificate (mittlerer Schulabschluss)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000576> "Die Individuen dieser Klasse (MSA A bis MSA G) verbinden den angestrebten Abschluss mit einer Niveaustufe BE/BB (ist Niveau von) und den Jahrgangsstufen, in denen das Niveau typischerweise erreicht wird (hat Jahrgangsstufe)."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000576> "The individuals of this class (MSA A to MSA G) link the targeted qualification to a niveau stage BE/BB (is niveau of) and to the class levels in which the level is typically reached (has class level)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000576> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000832> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000577> (Gymnasialniveau Sek I (BE))
@@ -208,7 +216,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000577> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000577> "Gymnasium level lower secondary (BE)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000577> "Ein Gymnasialniveau Sek I (BE) ist ein Gymnasialniveau Sek I aus dem Rahmenlehrplan Berlin/Brandenburg, das zum Übergang in die zweijährige Qualifikationsphase der gymnasialen Oberstufe befähigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000577> "A Gymnasium level lower secondary (BE) is a Gymnasium level lower secondary (Sek I) from the Berlin/Brandenburg framework curriculum that qualifies for transition to the two-year qualification phase of upper secondary education."@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000577> "Die Qualifikationsphase schließt mit dem Abitur ab."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000577> "Die Qualifikationsphase schließt mit dem Abitur ab. Die Individuen dieser Klasse (Gymnasialniveau Sek I A bis H) verbinden den angestrebten Abschluss mit einer Niveaustufe BE/BB (ist Niveau von) und den Jahrgangsstufen, in denen das Niveau typischerweise erreicht wird (hat Jahrgangsstufe)."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000577> "The individuals of this class (Gymnasialniveau Sek I A to H) link the targeted qualification to a niveau stage BE/BB (is niveau of) and to the class levels in which the level is typically reached (has class level)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000577> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000069> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001169> (Fachniveau Sek II (BE))
@@ -255,6 +264,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001441> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001441> "Ein Element (BE) ist ein curriculares Element, das aus einem Lehrplan des Landes Berlin stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001441> "An element (BE) is a curricular element that originates from a curriculum of the federal state of Berlin."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0001441> "Die Unterschiede zw. Berlin und Brandenburg müssten evtl. noch mal genauer geprüft werden. Ggf. sind die Klassen hier noch zu trennen."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0001441> "Die Unterklassen dieses Elements sind die Elementtypen der zugehörigen Lehrpläne. Ihre Bedeutung ergibt sich aus der Funktion, die ihnen über „hat Funktion“ zugeordnet ist; Elementtypen mit derselben Funktion unterscheiden sich nur durch die im Lehrplan verwendete Bezeichnung."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0001441> "The subclasses of this element are the element types of the corresponding curricula. Their meaning results from the function assigned to them via “has function specification”; element types with the same function differ only in the name used in the curriculum."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001441> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001445> (learning content (BE))

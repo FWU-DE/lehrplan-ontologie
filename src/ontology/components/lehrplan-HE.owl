@@ -41,6 +41,7 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0002002>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0002158>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030348>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030365>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
 
 
 
@@ -96,6 +97,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002076> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002076> "element (HE)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002076> "Ein Element (HE) ist ein curriculares Element, das aus einem Lehrplan des Landes Hessen stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002076> "An element (HE) is a curricular element that originates from a curriculum of the federal state of Hesse."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0002076> "Die Unterklassen dieses Elements sind die Elementtypen der zugehörigen Lehrpläne. Ihre Bedeutung ergibt sich aus der Funktion, die ihnen über „hat Funktion“ zugeordnet ist; Elementtypen mit derselben Funktion unterscheiden sich nur durch die im Lehrplan verwendete Bezeichnung."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0002076> "The subclasses of this element are the element types of the corresponding curricula. Their meaning results from the function assigned to them via “has function specification”; element types with the same function differ only in the name used in the curriculum."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002076> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000050>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002077> (Fachniveau Sek II (HE))

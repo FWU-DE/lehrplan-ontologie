@@ -68,6 +68,7 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0001020>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0001021>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030353>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030371>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
 
 
 
@@ -79,8 +80,8 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030371>))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000164> "Allgemeine Hochschulreife (RP)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000164> "Allgemeine Hochschulreife (RP)"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000164> "Allgemeine Hochschulreife (RP) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Rheinland-Pfalz verliehen wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000164> "Allgemeine Hochschulreife (RP) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Rhineland-Palatinate."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000164> "Allgemeine Hochschulreife (RP) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Rheinland-Pfalz verliehen wird."@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000164> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000280>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000164> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 
@@ -88,8 +89,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000164> ObjectIntersectionOf(
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000180> "Erster Abschluss (RP)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000180> "Erster Abschluss (RP)"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000180> "Erster Abschluss (RP) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Rheinland-Pfalz verliehen wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000180> "Erster Abschluss (RP) is an Erster Schulabschluss that is awarded under the regulations of the state of Rhineland-Palatinate."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000180> "Erster Abschluss (RP) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Rheinland-Pfalz verliehen wird."@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000180> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000282>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000180> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 
@@ -97,8 +98,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000180> ObjectIntersectionOf(
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000204> "Mittlerer Abschluss (RP)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000204> "Mittlerer Abschluss (RP)"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000204> "Mittlerer Abschluss (RP) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Rheinland-Pfalz verliehen wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000204> "Mittlerer Abschluss (RP) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Rhineland-Palatinate."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000204> "Mittlerer Abschluss (RP) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Rheinland-Pfalz verliehen wird."@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000204> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000281>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000204> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 
@@ -109,17 +110,22 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https:/
 s. außerdem Moderne Fremdsprache - Englisch Sek I.")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000328> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000342> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0000342> (Element (RP))
+# Class: <https://w3id.org/lehrplan/ontology/LP_0000342> (element (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000342> "Element (RP)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000342> "element (RP)"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000342> "Ein Element (RP) ist ein curriculares Element, das aus einem Lehrplan des Landes Rheinland-Pfalz stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000342> "An element (RP) is a curricular element that originates from a curriculum of the federal state of Rhineland-Palatinate."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000342> "Ein Element (RP) ist ein curriculares Element, das aus einem Lehrplan des Landes Rheinland-Pfalz stammt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000342> "Die Unterklassen dieses Elements sind die Elementtypen der zugehörigen Lehrpläne. Ihre Bedeutung ergibt sich aus der Funktion, die ihnen über „hat Funktion“ zugeordnet ist; Elementtypen mit derselben Funktion unterscheiden sich nur durch die im Lehrplan verwendete Bezeichnung."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000342> "The subclasses of this element are the element types of the corresponding curricula. Their meaning results from the function assigned to them via “has function specification”; element types with the same function differ only in the name used in the curriculum."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000342> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0000345> (Teilthema (RP))
+# Class: <https://w3id.org/lehrplan/ontology/LP_0000345> (subtopic (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000345> "Teilthema (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000345> "subtopic (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000345> "A subtopic (RP) is a topic (RP) that is subordinate to another topic (RP)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000345> "Ein Teilthema (RP) ist ein Thema (RP), das einem anderen Thema (RP) untergeordnet ist."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000345> "wird nicht so im LP benannt. Löschen?")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000345> <https://w3id.org/lehrplan/ontology/LP_0000328>)
 
@@ -129,9 +135,12 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000350> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000350> "kommt in Gemeinschaftskunde Sek II vor")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000350> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000342> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000479>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0000352> (Unterteilthema (RP))
+# Class: <https://w3id.org/lehrplan/ontology/LP_0000352> (sub-subtopic (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000352> "Unterteilthema (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000352> "sub-subtopic (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000352> "A sub-subtopic (RP) is a subtopic (RP) that is subordinate to another subtopic (RP)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000352> "Ein Unterteilthema (RP) ist ein Teilthema (RP), das einem anderen Teilthema (RP) untergeordnet ist."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000352> "wird nicht so im LP benannt. Löschen?")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000352> <https://w3id.org/lehrplan/ontology/LP_0000345>)
 
@@ -140,9 +149,12 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000352> <https://w3id.org/leh
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000353> "Lehrplanfragment (RP)"@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000353> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000342> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000627>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0000421> (KombinierterBereichRP)
+# Class: <https://w3id.org/lehrplan/ontology/LP_0000421> (Kombinierter Bereich (RP))
 
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000421> "KombinierterBereichRP"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000421> "Kombinierter Bereich (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000421> "combined area (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000421> "A combined area (RP) is an element (RP) that combines several areas of a curriculum of Rhineland-Palatinate into one common structural area."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000421> "Ein KombinierterBereichRP ist ein Element (RP), das mehrere Bereiche eines Lehrplans von Rheinland-Pfalz zu einem gemeinsamen Gliederungsbereich zusammenfasst."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000421> <https://w3id.org/lehrplan/ontology/LP_0000342>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000431> (Kompetenzbereich (RP))
@@ -160,8 +172,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000432> ObjectIntersectionOf(
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000433> "Lehrplan (RP)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000433> "curriculum (RP)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000433> "Rahmenplan (RP)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000433> "Ein Lehrplan (RP) ist ein Lehrplan des Landes Rheinland-Pfalz."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000433> "A curriculum (RP) is a curriculum of the federal state of Rhineland-Palatinate."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000433> "Ein Lehrplan (RP) ist ein Lehrplan des Landes Rheinland-Pfalz."@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000433> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000433> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0000342>))
 
@@ -169,16 +181,16 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000433> ObjectAllValuesFrom(<
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001018> "Fachniveau Sek II (RP)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001018> "Fachniveau Sek II (RP)"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001018> "Ein Fachniveau Sek II (RP) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Rheinland-Pfalz verwendet wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001018> "A Fachniveau Sek II (RP) is a Fachniveau Sek II that is used in the curricula of the state of Rhineland-Palatinate."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001018> "Ein Fachniveau Sek II (RP) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Rheinland-Pfalz verwendet wird."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001018> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0001019> (Bildungsgangniveau (RP))
+# Class: <https://w3id.org/lehrplan/ontology/LP_0001019> (educational track level (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001019> "Bildungsgangniveau (RP)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001019> "educational track level (RP)"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001019> "Ein Bildungsgangniveau (RP) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Rheinland-Pfalz verwendet wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001019> "An educational track level (RP) is an educational track level that is used in the curricula of the state of Rhineland-Palatinate."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001019> "Ein Bildungsgangniveau (RP) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Rheinland-Pfalz verwendet wird."@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001019> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002195> (Inhalt zum Erwerb der Kompetenzen (RP))
@@ -278,12 +290,18 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030100> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030101> (Teilkompetenzbereich (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030101> "Teilkompetenzbereich (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030101> "sub-competence area (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030101> "A sub-competence area (RP) is a competence area (RP) that is subordinate to another competence area (RP)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030101> "Ein Teilkompetenzbereich (RP) ist ein Kompetenzbereich (RP), der einem anderen Kompetenzbereich (RP) untergeordnet ist."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030101> "wird nicht so im LP benannt. Löschen?")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030101> <https://w3id.org/lehrplan/ontology/LP_0000431>)
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030102> (Teilteilkompetenzbereich (RP))
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030102> (sub-sub-competence area (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030102> "Teilteilkompetenzbereich (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030102> "sub-sub-competence area (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030102> "A sub-sub-competence area (RP) is a sub-competence area (RP) that is subordinate to another sub-competence area (RP)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030102> "Ein Teilteilkompetenzbereich (RP) ist ein Teilkompetenzbereich (RP), der einem anderen Teilkompetenzbereich (RP) untergeordnet ist."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030102> "wird nicht so im LP benannt. Löschen?")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030102> <https://w3id.org/lehrplan/ontology/LP_0030101>)
 
@@ -296,6 +314,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030103> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030104> (Teilleitgedanke (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030104> "Teilleitgedanke (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030104> "sub-guiding idea (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030104> "A sub-guiding idea (RP) is a thematic guiding idea (RP) that is subordinate to another thematic guiding idea (RP)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030104> "Ein Teilleitgedanke (RP) ist ein Thematischer Leitgedanke (RP), der einem anderen Thematischen Leitgedanken (RP) untergeordnet ist."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030104> "wird nicht so im LP benannt. Löschen?
 Kommt in Fremdsprache (Englisch) Primar vor.")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030104> <https://w3id.org/lehrplan/ontology/LP_0030034>)
@@ -303,6 +324,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030104> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030105> (Teillernbereich (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030105> "Teillernbereich (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030105> "sub-learning area (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030105> "A sub-learning area (RP) is a learning area (RP) that is subordinate to another learning area (RP)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030105> "Ein Teillernbereich (RP) ist ein Lernbereich (RP), der einem anderen Lernbereich (RP) untergeordnet ist."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030105> "wird nicht so im LP benannt. Löschen?
 Kommt in Englisch Sek II vor.")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030105> <https://w3id.org/lehrplan/ontology/LP_0030035>)
@@ -310,13 +334,19 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030105> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030106> (Teilteillernbereich (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030106> "Teilteillernbereich (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030106> "sub-sub-learning area (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030106> "A sub-sub-learning area (RP) is a sub-learning area (RP) that is subordinate to another sub-learning area (RP)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030106> "Ein Teilteillernbereich (RP) ist ein Teillernbereich (RP), der einem anderen Teillernbereich (RP) untergeordnet ist."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030106> "wird nicht so im LP benannt. Löschen?
 Kommt in Englisch Sek II vor.")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030106> <https://w3id.org/lehrplan/ontology/LP_0030105>)
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030107> (Teilerfahrungsbereich (RP))
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030107> (sub-experience area (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030107> "Teilerfahrungsbereich (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030107> "sub-experience area (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030107> "A sub-experience area (RP) is an experience area (RP) that is subordinate to another experience area (RP)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030107> "Ein Teilerfahrungsbereich (RP) ist ein Erfahrungsbereich (RP), der einem anderen Erfahrungsbereich (RP) untergeordnet ist."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030107> "wird nicht so im LP benannt. Löschen?
 Kommt in Sachunterricht Primar vor.")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030107> <https://w3id.org/lehrplan/ontology/LP_0030027>)

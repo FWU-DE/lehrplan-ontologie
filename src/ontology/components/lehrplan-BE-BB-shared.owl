@@ -169,6 +169,8 @@
         <rdfs:label xml:lang="en">niveau stage BE/BB</rdfs:label>
         <skos:definition xml:lang="de">Eine Niveaustufe BE/BB ist eine Informationseinheit, die eine der acht Stufen A bis H bezeichnet, mit denen die gemeinsamen Rahmenlehrpläne von Berlin und Brandenburg die Kompetenzentwicklung unabhängig von Jahrgangsstufe und Schulart beschreiben.</skos:definition>
         <skos:definition xml:lang="en">A niveau stage BE/BB is an information content entity that designates one of the eight stages A to H with which the joint framework curricula of Berlin and Brandenburg describe competence development independently of class level and school type.</skos:definition>
+        <skos:scopeNote xml:lang="de">Die Individuen Niveaustufe A bis H bezeichnen die acht Stufen; welche Jahrgangsstufen sie typischerweise umfassen, ergibt sich über die Bildungsgangniveaus, die auf sie verweisen (z. B. MSA E).</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">The individuals niveau stage A to H designate the eight stages; which class levels they typically cover follows from the educational track levels that refer to them (e.g. MSA E).</skos:scopeNote>
     </owl:Class>
     
 
@@ -219,6 +221,9 @@
     <owl:NamedIndividual rdf:about="https://w3id.org/lehrplan/ontology/LP_0000437">
         <rdf:type rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000003"/>
         <rdfs:label xml:lang="de">Naturwissenschaften (Schulfach)</rdfs:label>
+        <rdfs:label xml:lang="en">natural sciences (school subject)</rdfs:label>
+        <skos:definition xml:lang="de">Naturwissenschaften (Schulfach) ist ein Naturwissenschaftsfach, in dem Inhalte der Biologie, Chemie und Physik in einem gemeinsamen Fach unterrichtet werden.</skos:definition>
+        <skos:definition xml:lang="en">Natural sciences (school subject) is a natural science subject in which content from biology, chemistry and physics is taught in a single integrated subject.</skos:definition>
     </owl:NamedIndividual>
     
 
@@ -228,6 +233,9 @@
     <owl:NamedIndividual rdf:about="https://w3id.org/lehrplan/ontology/LP_0000452">
         <rdf:type rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000004"/>
         <rdfs:label xml:lang="de">Moderne Fremdsprachen (Schulfach)</rdfs:label>
+        <rdfs:label xml:lang="en">modern foreign languages (school subject)</rdfs:label>
+        <skos:definition xml:lang="de">Moderne Fremdsprachen (Schulfach) ist ein Fremdsprachenfach, das als Sammelbezeichnung die lebenden Fremdsprachen wie Englisch oder Französisch umfasst, im Unterschied zu den alten Sprachen.</skos:definition>
+        <skos:definition xml:lang="en">Modern foreign languages (school subject) is a foreign language subject that serves as a collective term for living foreign languages such as English or French, as opposed to classical languages.</skos:definition>
     </owl:NamedIndividual>
     
 
@@ -237,6 +245,9 @@
     <owl:NamedIndividual rdf:about="https://w3id.org/lehrplan/ontology/LP_0000453">
         <rdf:type rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000005"/>
         <rdfs:label xml:lang="de">Lebensgestaltung Ethik Religionskunde (Schulfach)</rdfs:label>
+        <rdfs:label xml:lang="en">Lebensgestaltung-Ethik-Religionskunde (school subject)</rdfs:label>
+        <skos:definition xml:lang="de">Lebensgestaltung Ethik Religionskunde (Schulfach) ist ein Gesellschaftswissenschaftsfach, in dem in Brandenburg Fragen der Lebensgestaltung, der Ethik und der Religionen bekenntnisfrei behandelt werden.</skos:definition>
+        <skos:definition xml:lang="en">Lebensgestaltung-Ethik-Religionskunde (school subject) is a social science subject in which questions of life planning, ethics and religions are addressed in a non-denominational way in Brandenburg.</skos:definition>
     </owl:NamedIndividual>
     
 

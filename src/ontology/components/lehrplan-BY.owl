@@ -103,6 +103,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000434> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000434> "element (BY)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000434> "Ein Element (BY) ist ein curriculares Element, das aus einem Lehrplan des Landes Bayern stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000434> "An element (BY) is a curricular element that originates from a curriculum of the federal state of Bavaria."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000434> "Die Unterklassen dieses Elements sind die Elementtypen der zugehörigen Lehrpläne. Ihre Bedeutung ergibt sich aus der Funktion, die ihnen über „hat Funktion“ zugeordnet ist; Elementtypen mit derselben Funktion unterscheiden sich nur durch die im Lehrplan verwendete Bezeichnung."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000434> "The subclasses of this element are the element types of the corresponding curricula. Their meaning results from the function assigned to them via “has function specification”; element types with the same function differ only in the name used in the curriculum."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000434> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000051>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000435> (Fachniveau Sek II (BY))
@@ -126,6 +128,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000819> ObjectAllValuesFrom(<
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002043> (Fachlehrplan (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002043> "Fachlehrplan (BY)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002043> "subject curriculum (BY)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002043> "Ein Fachlehrplan (BY) ist ein Lehrplanfragment (BY), das die Kompetenzerwartungen und Inhalte eines Schulfachs für eine Jahrgangsstufe einer Schulart festlegt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002043> "A subject curriculum (BY) is a curriculum fragment (BY) that specifies the competence expectations and content of a school subject for one class level of a school type."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0002043> "enthält Lernbereiche auf verschiedenen Ebenen, Kompetenzerwartungen und Inhalte")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002043> <https://w3id.org/lehrplan/ontology/LP_0002044>)
 
@@ -239,24 +244,36 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030303> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030304> (Bildungs- und Erziehungsauftrag (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030304> "Bildungs- und Erziehungsauftrag (BY)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030304> "educational mission (BY)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030304> "Ein Bildungs- und Erziehungsauftrag (BY) ist ein Lehrplanfragment (BY), das die Aufgaben und Ziele einer Schulart in Bildung und Erziehung beschreibt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030304> "An educational mission (BY) is a curriculum fragment (BY) that describes the tasks and goals of a school type in education and upbringing."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030304> "für jede Schulart einheitlich einen Bildungs- und Erziehungsauftrag")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030304> <https://w3id.org/lehrplan/ontology/LP_0002044>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030305> (Übergreifende Bildungs- und Erziehungsziele (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030305> "Übergreifende Bildungs- und Erziehungsziele (BY)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030305> "cross-curricular educational goals (BY)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030305> "Übergreifende Bildungs- und Erziehungsziele (BY) ist ein Lehrplanfragment (BY), das fächerübergreifende Ziele wie Medienbildung oder Werteerziehung beschreibt, die in allen Fächern verfolgt werden."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030305> "Cross-curricular educational goals (BY) is a curriculum fragment (BY) that describes cross-curricular goals such as media education or values education that are pursued in all subjects."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030305> "Schulart- und fächerübergreifende Bildungs- und Erziehungsziele sowie Alltagskompetenz und Lebensökonomie (BY)")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030305> <https://w3id.org/lehrplan/ontology/LP_0002044>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030306> (Fachprofil (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030306> "Fachprofil (BY)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030306> "subject profile (BY)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030306> "Ein Fachprofil (BY) ist ein Lehrplanfragment (BY), das den Bildungsbeitrag, das Selbstverständnis und den Aufbau eines Schulfachs in einer Schulart beschreibt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030306> "A subject profile (BY) is a curriculum fragment (BY) that describes the educational contribution, the self-conception and the structure of a school subject in a school type."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030306> "für jede Schulart und jedes Fach ein Fachprofil")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030306> <https://w3id.org/lehrplan/ontology/LP_0002044>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030307> (Grundlegende Kompetenzen (Jahrgangsstufenprofil) (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030307> "Grundlegende Kompetenzen (Jahrgangsstufenprofil) (BY)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030307> "basic competences (class level profile) (BY)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030307> "Grundlegende Kompetenzen (Jahrgangsstufenprofil) (BY) ist ein Lehrplanfragment (BY), das die grundlegenden Kompetenzen zusammenfasst, die Schülerinnen und Schüler am Ende einer Jahrgangsstufe in den Fächern erworben haben sollen."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030307> "Basic competences (class level profile) (BY) is a curriculum fragment (BY) that summarizes the basic competences students are expected to have acquired in the subjects by the end of a class level."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030307> "Jahrgangsstufenprofil (BY)")
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030307> "für jede Schulart, jede JS ein Profil (alle Kompetenzen aufgelistet)")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030307> <https://w3id.org/lehrplan/ontology/LP_0002044>)
@@ -264,6 +281,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030307> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030308> (Bayerische Leitlinie für die Bildung und Erziehung von Kindern bis zum Ende der Grundschulzeit (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030308> "Bayerische Leitlinie für die Bildung und Erziehung von Kindern bis zum Ende der Grundschulzeit (BY)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030308> "Bavarian guidelines for the education of children up to the end of primary school (BY)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030308> "Die Bayerische Leitlinie für die Bildung und Erziehung von Kindern bis zum Ende der Grundschulzeit (BY) ist ein Bildungs- und Erziehungsauftrag (BY), der die gemeinsamen Grundsätze für Bildung und Erziehung in Kindertageseinrichtungen und Grundschule wiedergibt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030308> "The Bavarian guidelines for the education of children up to the end of primary school (BY) is an educational mission (BY) that sets out the common principles of education and upbringing in day-care facilities and primary school."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030308> "Leitlinien (BY)")
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030308> "nur für Grundschule und Förderschule")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030308> <https://w3id.org/lehrplan/ontology/LP_0030304>)

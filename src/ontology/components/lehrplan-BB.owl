@@ -159,6 +159,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000441> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000441> "Ein Element (BB) ist ein curriculares Element, das aus einem Lehrplan der Länder Berlin und Brandenburg stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000441> "An element (BB) is a curricular element that originates from a curriculum of the federal states of Berlin and Brandenburg."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000441> "Die Unterschiede zw. Berlin und Brandenburg müssten evtl. noch mal genauer geprüft werden. Ggf. sind die Klassen hier noch zu trennen."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000441> "Die Unterklassen dieses Elements sind die Elementtypen der zugehörigen Lehrpläne. Ihre Bedeutung ergibt sich aus der Funktion, die ihnen über „hat Funktion“ zugeordnet ist; Elementtypen mit derselben Funktion unterscheiden sich nur durch die im Lehrplan verwendete Bezeichnung."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000441> "The subclasses of this element are the element types of the corresponding curricula. Their meaning results from the function assigned to them via “has function specification”; element types with the same function differ only in the name used in the curriculum."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000441> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000057>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000445> (Inhalt (BB))
@@ -405,6 +407,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030378> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030378> "EBR level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030378> "Ein EBR Niveau ist ein Hauptschulniveau, das in Brandenburg zur erweiterten Berufsbildungsreife befähigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030378> "An EBR level is a Hauptschule level that qualifies for the extended vocational training maturity certificate (erweiterte Berufsbildungsreife) in Brandenburg."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030378> "Die Individuen dieser Klasse (EBR A bis EBR G) verbinden den angestrebten Abschluss mit einer Niveaustufe BE/BB (ist Niveau von) und den Jahrgangsstufen, in denen das Niveau typischerweise erreicht wird (hat Jahrgangsstufe)."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030378> "The individuals of this class (EBR A to EBR G) link the targeted qualification to a niveau stage BE/BB (is niveau of) and to the class levels in which the level is typically reached (has class level)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030378> <https://w3id.org/lehrplan/ontology/LP_0000834>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030379> (FOR Niveau)
@@ -413,6 +417,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030379> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030379> "FOR level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030379> "Ein FOR Niveau ist ein Realschulniveau, das in Brandenburg zur Fachoberschulreife befähigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030379> "A FOR level is a Realschule level that qualifies for the Fachoberschulreife in Brandenburg."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030379> "Die Individuen dieser Klasse (FOR A bis FOR G) verbinden den angestrebten Abschluss mit einer Niveaustufe BE/BB (ist Niveau von) und den Jahrgangsstufen, in denen das Niveau typischerweise erreicht wird (hat Jahrgangsstufe)."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030379> "The individuals of this class (FOR A to FOR G) link the targeted qualification to a niveau stage BE/BB (is niveau of) and to the class levels in which the level is typically reached (has class level)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030379> <https://w3id.org/lehrplan/ontology/LP_0000832>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030380> (FOR-Q Niveau)
@@ -421,6 +427,8 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030380> "
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030380> "FOR-Q level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030380> "Ein FOR-Q Niveau ist ein Gymnasialniveau Sek I, das in Brandenburg zur Fachoberschulreife mit Berechtigung zum Besuch der gymnasialen Oberstufe befähigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030380> "A FOR-Q level is a Gymnasialniveau Sek I that qualifies for the Fachoberschulreife with entitlement to attend the upper secondary level of the Gymnasium in Brandenburg."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030380> "Die Individuen dieser Klasse (FOR-Q A bis FOR-Q H) verbinden den angestrebten Abschluss mit einer Niveaustufe BE/BB (ist Niveau von) und den Jahrgangsstufen, in denen das Niveau typischerweise erreicht wird (hat Jahrgangsstufe)."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030380> "The individuals of this class (FOR-Q A to FOR-Q H) link the targeted qualification to a niveau stage BE/BB (is niveau of) and to the class levels in which the level is typically reached (has class level)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030380> <https://w3id.org/lehrplan/ontology/LP_0000069>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_4e0f5fbc_4bc4_4eae_bbf3_3d692ba59a4b> (Verweis auf vernetzte Kompetenzen (BB))
