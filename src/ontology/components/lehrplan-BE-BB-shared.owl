@@ -155,6 +155,7 @@
         <rdfs:label xml:lang="de">Themenfeld</rdfs:label>
         <rdfs:label xml:lang="en">subject area</rdfs:label>
         <skos:definition xml:lang="de">Ein Themenfeld ist eine textuelle Entität, die einen fachlichen, inhaltlichen oder konzeptuellen Bereich bezeichnet, dem eine Entität thematisch zugeordnet ist.</skos:definition>
+        <skos:definition xml:lang="en">A subject area is a textual entity that designates a subject-related, content-related or conceptual area to which an entity is thematically assigned.</skos:definition>
         <skos:editorialNote>Themenfeld wird Berlin/Brandenburg im Datendump im Zusammenhang mit Übung verwendet</skos:editorialNote>
     </owl:Class>
     

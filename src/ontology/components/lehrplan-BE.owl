@@ -160,25 +160,29 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000572> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000573> (BOA Niveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000573> "BOA Niveau"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000573> "Abschlussniveau, das zum berufsorientierenden Abschluss befähigt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000573> "Ein BOA Niveau ist ein Bildungsgangniveau (BE), das zum berufsorientierenden Abschluss befähigt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000573> "A BOA level is an educational track level (BE) that qualifies for the career-oriented school leaving certificate (berufsorientierender Abschluss)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000573> <https://w3id.org/lehrplan/ontology/LP_0000572>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000574> (BBR Niveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000574> "BBR Niveau"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000574> "Abschlussniveau, das zur Berufsbildungsreife befähigt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000574> "Ein BBR Niveau ist ein Hauptschulniveau, das zur Berufsbildungsreife befähigt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000574> "A BBR level is a Hauptschule level that qualifies for the vocational training maturity certificate (Berufsbildungsreife)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000574> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000834> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000575> (EBBR Niveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000575> "EBBR Niveau"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000575> "Abschlussniveau, das zur erweiterten Berufsbildungsreife befähigt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000575> "Ein EBBR Niveau ist ein Hauptschulniveau, das zur erweiterten Berufsbildungsreife befähigt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000575> "An EBBR level is a Hauptschule level that qualifies for the extended vocational training maturity certificate (erweiterte Berufsbildungsreife)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000575> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000834> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000576> (MSA Niveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000576> "MSA Niveau"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000576> "Abschlussniveau, das zum mittleren Schulabschluss befähigt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000576> "Ein MSA Niveau ist ein Realschulniveau, das zum mittleren Schulabschluss befähigt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000576> "An MSA level is a Realschule level that qualifies for the intermediate school leaving certificate (mittlerer Schulabschluss)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000576> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000832> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000577> (Gymnasialniveau Sek I (BE))
