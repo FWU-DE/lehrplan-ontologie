@@ -51,18 +51,27 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030365>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000168> (Allgemeine Hochschulreife (HE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000168> "Allgemeine Hochschulreife (HE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000168> "Allgemeine Hochschulreife (HE)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000168> "Allgemeine Hochschulreife (HE) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Hessen verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000168> "Allgemeine Hochschulreife (HE) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Hesse."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000168> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0002000>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000168> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000050>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000182> (Erster Abschluss (HE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000182> "Erster Abschluss (HE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000182> "Erster Abschluss (HE)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000182> "Erster Abschluss (HE) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Hessen verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000182> "Erster Abschluss (HE) is an Erster Schulabschluss that is awarded under the regulations of the state of Hesse."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000182> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0002001>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000182> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000050>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000206> (Mittlerer Abschluss (HE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000206> "Mittlerer Abschluss (HE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000206> "Mittlerer Abschluss (HE)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000206> "Mittlerer Abschluss (HE) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Hessen verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000206> "Mittlerer Abschluss (HE) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Hesse."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000206> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0002002>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000206> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000050>)))
 
@@ -84,6 +93,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001005> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002076> (Element (HE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002076> "Element (HE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002076> "element (HE)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002076> "Ein Element (HE) ist ein curriculares Element, das aus einem Lehrplan des Landes Hessen stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002076> "An element (HE) is a curricular element that originates from a curriculum of the federal state of Hesse."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002076> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000050>)))
@@ -91,6 +101,9 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002076> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002077> (Fachniveau Sek II (HE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002077> "Fachniveau Sek II (HE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002077> "Fachniveau Sek II (HE)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002077> "Ein Fachniveau Sek II (HE) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Hessen verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002077> "A Fachniveau Sek II (HE) is a Fachniveau Sek II that is used in the curricula of the state of Hesse."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002077> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000050>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002169> (Bildungsstandard (HE))
@@ -102,6 +115,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002169> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002184> (Kerncurriculum (HE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002184> "Kerncurriculum (HE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002184> "core curriculum (HE)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002184> "Ein Kerncurriculum (HE) ist ein Lehrplan, der vom Land Hessen herausgegeben wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002184> "A core curriculum (HE) is a curriculum that is issued by the federal state of Hesse."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002184> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000050>)))
@@ -130,6 +144,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030038> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030039> (Bildungsgangniveau (HE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030039> "Bildungsgangniveau (HE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030039> "educational track level (HE)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030039> "Ein Bildungsgangniveau (HE) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Hessen verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030039> "An educational track level (HE) is an educational track level that is used in the curricula of the state of Hesse."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0030039> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000050>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030076> (Inhalt zu einem Inhaltsfeld (HE))

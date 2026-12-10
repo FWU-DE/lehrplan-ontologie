@@ -62,24 +62,34 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030362>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000144> (Erster Abschluss (BW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000144> "Erster Abschluss (BW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000144> "Erster Abschluss (BW)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000144> "Erster Abschluss (BW) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Baden-Württemberg verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000144> "Erster Abschluss (BW) is an Erster Schulabschluss that is awarded under the regulations of the state of Baden-Württemberg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000144> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000149>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000144> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000049>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000145> (Mittlerer Abschluss (BW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000145> "Mittlerer Abschluss (BW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000145> "Mittlerer Abschluss (BW)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000145> "Mittlerer Abschluss (BW) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Baden-Württemberg verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000145> "Mittlerer Abschluss (BW) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Baden-Württemberg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000145> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000150>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000145> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000049>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000146> (Allgemeine Hochschulreife (BW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000146> "Allgemeine Hochschulreife (BW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000146> "Allgemeine Hochschulreife (BW)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000146> "Allgemeine Hochschulreife (BW) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Baden-Württemberg verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000146> "Allgemeine Hochschulreife (BW) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Baden-Württemberg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000146> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000148>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000146> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000049>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000806> (Bildungsplan (BW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000806> "Bildungsplan (BW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000806> "Bildungsplan (BW)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000806> "Ein Bildungsplan (BW) ist ein Lehrplan des Landes Baden-Württemberg."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000806> "A Bildungsplan (BW) is a curriculum of the state of Baden-Württemberg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000806> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000049>)))
@@ -88,11 +98,15 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000806> ObjectAllValuesFrom(<
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001101> (Bildungsgangniveau (BW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001101> "Bildungsgangniveau (BW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001101> "educational track level (BW)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001101> "Ein Bildungsgangniveau (BW) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Baden-Württemberg verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001101> "An educational track level (BW) is an educational track level that is used in the curricula of the state of Baden-Württemberg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001101> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000049>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002051> (Element (BW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002051> "Element (BW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002051> "element (BW)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002051> "Ein Element (BW) ist ein curriculares Element, das aus einem Lehrplan des Landes Baden-Württemberg stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002051> "An element (BW) is a curricular element that originates from a curriculum of the federal state of Baden-Württemberg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002051> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000049>)))
@@ -131,6 +145,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002063> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002064> (Fachniveau Sek II (BW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002064> "Fachniveau Sek II (BW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002064> "Fachniveau Sek II (BW)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002064> "Ein Fachniveau Sek II (BW) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Baden-Württemberg verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002064> "A Fachniveau Sek II (BW) is a Fachniveau Sek II that is used in the curricula of the state of Baden-Württemberg."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002064> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000049>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030049> (Themenfeld (BW))

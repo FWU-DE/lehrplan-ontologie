@@ -78,18 +78,27 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030371>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000164> (Allgemeine Hochschulreife (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000164> "Allgemeine Hochschulreife (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000164> "Allgemeine Hochschulreife (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000164> "Allgemeine Hochschulreife (RP) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Rheinland-Pfalz verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000164> "Allgemeine Hochschulreife (RP) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Rhineland-Palatinate."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000164> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000280>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000164> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000180> (Erster Abschluss (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000180> "Erster Abschluss (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000180> "Erster Abschluss (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000180> "Erster Abschluss (RP) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Rheinland-Pfalz verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000180> "Erster Abschluss (RP) is an Erster Schulabschluss that is awarded under the regulations of the state of Rhineland-Palatinate."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000180> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000282>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000180> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000204> (Mittlerer Abschluss (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000204> "Mittlerer Abschluss (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000204> "Mittlerer Abschluss (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000204> "Mittlerer Abschluss (RP) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Rheinland-Pfalz verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000204> "Mittlerer Abschluss (RP) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Rhineland-Palatinate."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000204> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000281>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000204> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 
@@ -103,6 +112,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000328> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000342> (Element (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000342> "Element (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000342> "element (RP)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000342> "Ein Element (RP) ist ein curriculares Element, das aus einem Lehrplan des Landes Rheinland-Pfalz stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000342> "An element (RP) is a curricular element that originates from a curriculum of the federal state of Rhineland-Palatinate."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000342> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
@@ -148,6 +158,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000432> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000433> (Lehrplan (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000433> "Lehrplan (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000433> "curriculum (RP)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000433> "Rahmenplan (RP)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000433> "Ein Lehrplan (RP) ist ein Lehrplan des Landes Rheinland-Pfalz."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000433> "A curriculum (RP) is a curriculum of the federal state of Rhineland-Palatinate."@en)
@@ -157,11 +168,17 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000433> ObjectAllValuesFrom(<
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001018> (Fachniveau Sek II (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001018> "Fachniveau Sek II (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001018> "Fachniveau Sek II (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001018> "Ein Fachniveau Sek II (RP) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Rheinland-Pfalz verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001018> "A Fachniveau Sek II (RP) is a Fachniveau Sek II that is used in the curricula of the state of Rhineland-Palatinate."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001018> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001019> (Bildungsgangniveau (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001019> "Bildungsgangniveau (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001019> "educational track level (RP)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001019> "Ein Bildungsgangniveau (RP) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Rheinland-Pfalz verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001019> "An educational track level (RP) is an educational track level that is used in the curricula of the state of Rhineland-Palatinate."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001019> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002195> (Inhalt zum Erwerb der Kompetenzen (RP))

@@ -72,24 +72,34 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030372>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000172> (Allgemeine Hochschulreife (SH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000172> "Allgemeine Hochschulreife (SH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000172> "Allgemeine Hochschulreife (SH)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000172> "Allgemeine Hochschulreife (SH) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Schleswig-Holstein verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000172> "Allgemeine Hochschulreife (SH) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Schleswig-Holstein."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000172> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0002033>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000172> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000054>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000186> (Erster Abschluss (SH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000186> "Erster Abschluss (SH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000186> "Erster Abschluss (SH)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000186> "Erster Abschluss (SH) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Schleswig-Holstein verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000186> "Erster Abschluss (SH) is an Erster Schulabschluss that is awarded under the regulations of the state of Schleswig-Holstein."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000186> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0002034>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000186> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000054>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000210> (Mittlerer Abschluss (SH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000210> "Mittlerer Abschluss (SH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000210> "Mittlerer Abschluss (SH)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000210> "Mittlerer Abschluss (SH) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Schleswig-Holstein verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000210> "Mittlerer Abschluss (SH) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Schleswig-Holstein."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000210> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0002035>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000210> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000054>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000824> (Fachanforderung (SH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000824> "Fachanforderung (SH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000824> "Fachanforderung (SH)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000824> "Eine Fachanforderung (SH) ist ein Lehrplan des Landes Schleswig-Holstein."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000824> "A Fachanforderung (SH) is a curriculum of the state of Schleswig-Holstein."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000824> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000054>)))
@@ -98,6 +108,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000824> ObjectAllValuesFrom(<
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002103> (Element (SH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002103> "Element (SH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002103> "element (SH)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002103> "Ein Element (SH) ist ein curriculares Element, das aus einem Lehrplan des Landes Schleswig-Holstein stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002103> "An element (SH) is a curricular element that originates from a curriculum of the federal state of Schleswig-Holstein."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002103> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000054>)))
@@ -105,6 +116,9 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002103> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030010> (Fachniveau Sek II (SH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030010> "Fachniveau Sek II (SH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030010> "Fachniveau Sek II (SH)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030010> "Ein Fachniveau Sek II (SH) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Schleswig-Holstein verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030010> "A Fachniveau Sek II (SH) is a Fachniveau Sek II that is used in the curricula of the state of Schleswig-Holstein."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030010> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000054>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030018> (KMK-Bildungsstandard (SH))
@@ -179,6 +193,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030084> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030091> (Bildungsgangniveau (SH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030091> "Bildungsgangniveau (SH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030091> "educational track level (SH)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030091> "Ein Bildungsgangniveau (SH) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Schleswig-Holstein verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030091> "An educational track level (SH) is an educational track level that is used in the curricula of the state of Schleswig-Holstein."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0030091> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000054>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030095> (Themenfeld (SH))

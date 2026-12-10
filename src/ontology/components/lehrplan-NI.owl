@@ -92,27 +92,37 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030369>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000161> (Allgemeine Hochschulreife (NI))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000161> "Allgemeine Hochschulreife (NI)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000161> "Allgemeine Hochschulreife (NI)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000161> "Allgemeine Hochschulreife (NI) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Niedersachsen verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000161> "Allgemeine Hochschulreife (NI) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Lower Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000161> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0002020>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000161> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000043>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000177> (Erster Abschluss (NI))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000177> "Erster Abschluss (NI)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000177> "Erster Abschluss (NI)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000177> "Erster Abschluss (NI) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Niedersachsen verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000177> "Erster Abschluss (NI) is an Erster Schulabschluss that is awarded under the regulations of the state of Lower Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000177> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0002021>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000177> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000043>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000201> (Mittlerer Abschluss (NI))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000201> "Mittlerer Abschluss (NI)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000201> "Mittlerer Abschluss (NI)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000201> "Mittlerer Abschluss (NI) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Niedersachsen verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000201> "Mittlerer Abschluss (NI) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Lower Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000201> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0002022> <https://w3id.org/lehrplan/ontology/LP_0002023>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000201> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000043>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000823> (Kerncurriculum (NI))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000823> "Kerncurriculum (NI)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000823> "core curriculum (NI)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000823> "Lehrplan (NI)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000823> "Ein Kerncurriculum (NI) ist ein Lehrplan des Landes Niedersachsen."@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000823> "A Kerncurriculum (NI) is a curriculum of the state of Lower Saxony."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000823> "A core curriculum (NI) is a curriculum of the state of Lower Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000823> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000043>)))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000823> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0002101>))
 
@@ -143,6 +153,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001009> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002101> (Element (NI))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002101> "Element (NI)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002101> "element (NI)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002101> "Ein Element (NI) ist ein curriculares Element, das aus einem Lehrplan des Landes Niedersachsen stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002101> "An element (NI) is a curricular element that originates from a curriculum of the federal state of Lower Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002101> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000043>)))
@@ -192,11 +203,17 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030014> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030055> (Fachniveau Sek II (NI))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030055> "Fachniveau Sek II (NI)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030055> "Fachniveau Sek II (NI)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030055> "Ein Fachniveau Sek II (NI) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Niedersachsen verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030055> "A Fachniveau Sek II (NI) is a Fachniveau Sek II that is used in the curricula of the state of Lower Saxony."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030055> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000043>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030080> (Bildungsgangniveau (NI))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030080> "Bildungsgangniveau (NI)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030080> "educational track level (NI)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030080> "Ein Bildungsgangniveau (NI) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Niedersachsen verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030080> "An educational track level (NI) is an educational track level that is used in the curricula of the state of Lower Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0030080> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000043>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030201> (Kommunikative Teilkompetenz (NI))

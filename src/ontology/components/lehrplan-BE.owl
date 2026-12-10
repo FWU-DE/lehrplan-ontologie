@@ -111,18 +111,27 @@ Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#example>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000105> (Mittlerer Abschluss (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000105> "Mittlerer Abschluss (BE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000105> "Mittlerer Abschluss (BE)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000105> "Mittlerer Abschluss (BE) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Berlin verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000105> "Mittlerer Abschluss (BE) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Berlin."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000105> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000137>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000105> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000106> (Erster Abschluss (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000106> "Erster Abschluss (BE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000106> "Erster Abschluss (BE)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000106> "Erster Abschluss (BE) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Berlin verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000106> "Erster Abschluss (BE) is an Erster Schulabschluss that is awarded under the regulations of the state of Berlin."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000106> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000135> <https://w3id.org/lehrplan/ontology/LP_0000136>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000106> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000109> (Allgemeine Hochschulreife (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000109> "Allgemeine Hochschulreife (BE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000109> "Allgemeine Hochschulreife (BE)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000109> "Allgemeine Hochschulreife (BE) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Berlin verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000109> "Allgemeine Hochschulreife (BE) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Berlin."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000109> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000133>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000109> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
@@ -155,6 +164,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000564> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000572> (Bildungsgangniveau (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000572> "Bildungsgangniveau (BE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000572> "educational track level (BE)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000572> "Ein Bildungsgangniveau (BE) ist ein Bildungsgangniveau aus dem Rahmenlehrplan Berlin/Brandenburg, das einen zu erreichenden Abschluss in Verbindung mit Niveaustufe und Jahrgangsstufe ausdrückt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000572> "An educational track level (BE) is an educational track level from the Berlin/Brandenburg framework curriculum that expresses a qualification to be attained in connection with a proficiency level and a grade level."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000572> "Unterklassen entsprechen den konkreten Abschlussniveaus. Deren Instanzen enthalten die Verknüpfung zu Niveaustufe und Jahrgangsstufe."@de)
@@ -163,6 +173,7 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000572> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000573> (BOA Niveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000573> "BOA Niveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000573> "BOA level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000573> "Ein BOA Niveau ist ein Bildungsgangniveau (BE), das zum berufsorientierenden Abschluss befähigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000573> "A BOA level is an educational track level (BE) that qualifies for the career-oriented school leaving certificate (berufsorientierender Abschluss)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000573> <https://w3id.org/lehrplan/ontology/LP_0000572>)
@@ -170,6 +181,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000573> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000574> (BBR Niveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000574> "BBR Niveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000574> "BBR level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000574> "Ein BBR Niveau ist ein Hauptschulniveau, das zur Berufsbildungsreife befähigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000574> "A BBR level is a Hauptschule level that qualifies for the vocational training maturity certificate (Berufsbildungsreife)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000574> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000834> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
@@ -177,6 +189,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000574> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000575> (EBBR Niveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000575> "EBBR Niveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000575> "EBBR level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000575> "Ein EBBR Niveau ist ein Hauptschulniveau, das zur erweiterten Berufsbildungsreife befähigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000575> "An EBBR level is a Hauptschule level that qualifies for the extended vocational training maturity certificate (erweiterte Berufsbildungsreife)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000575> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000834> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
@@ -184,6 +197,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000575> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000576> (MSA Niveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000576> "MSA Niveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000576> "MSA level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000576> "Ein MSA Niveau ist ein Realschulniveau, das zum mittleren Schulabschluss befähigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000576> "An MSA level is a Realschule level that qualifies for the intermediate school leaving certificate (mittlerer Schulabschluss)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000576> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000832> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
@@ -191,6 +205,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000576> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000577> (Gymnasialniveau Sek I (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000577> "Gymnasialniveau Sek I (BE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000577> "Gymnasium level lower secondary (BE)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000577> "Ein Gymnasialniveau Sek I (BE) ist ein Gymnasialniveau Sek I aus dem Rahmenlehrplan Berlin/Brandenburg, das zum Übergang in die zweijährige Qualifikationsphase der gymnasialen Oberstufe befähigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000577> "A Gymnasium level lower secondary (BE) is a Gymnasium level lower secondary (Sek I) from the Berlin/Brandenburg framework curriculum that qualifies for transition to the two-year qualification phase of upper secondary education."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000577> "Die Qualifikationsphase schließt mit dem Abitur ab."@de)
@@ -199,6 +214,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000577> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001169> (Fachniveau Sek II (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001169> "Fachniveau Sek II (BE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001169> "Fachniveau Sek II (BE)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001169> "Ein Fachniveau Sek II (BE) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Berlin verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001169> "A Fachniveau Sek II (BE) is a Fachniveau Sek II that is used in the curricula of the state of Berlin."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001169> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001223> (Lehrplanfragment (BE))
@@ -233,6 +251,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001228> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001441> (Element (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001441> "Element (BE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001441> "element (BE)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001441> "Ein Element (BE) ist ein curriculares Element, das aus einem Lehrplan des Landes Berlin stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001441> "An element (BE) is a curricular element that originates from a curriculum of the federal state of Berlin."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0001441> "Die Unterschiede zw. Berlin und Brandenburg müssten evtl. noch mal genauer geprüft werden. Ggf. sind die Klassen hier noch zu trennen."@de)
@@ -320,6 +339,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001459> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030004> (Rahmenlehrplan (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030004> "Rahmenlehrplan (BE)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030004> "framework curriculum (BE)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030004> "Ein Rahmenlehrplan (BE) ist ein Lehrplan, der vom Land Berlin herausgegeben wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030004> "A framework curriculum (BE) is a curriculum that is issued by the federal state of Berlin."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0030004> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))

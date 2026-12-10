@@ -70,24 +70,34 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030375>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000171> (Allgemeine Hochschulreife (ST))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000171> "Allgemeine Hochschulreife (ST)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000171> "Allgemeine Hochschulreife (ST)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000171> "Allgemeine Hochschulreife (ST) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Sachsen-Anhalt verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000171> "Allgemeine Hochschulreife (ST) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Saxony-Anhalt."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000171> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000402>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000171> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000053>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000185> (Erster Abschluss (ST))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000185> "Erster Abschluss (ST)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000185> "Erster Abschluss (ST)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000185> "Erster Abschluss (ST) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Sachsen-Anhalt verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000185> "Erster Abschluss (ST) is an Erster Schulabschluss that is awarded under the regulations of the state of Saxony-Anhalt."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000185> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000403> <https://w3id.org/lehrplan/ontology/LP_0000404>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000185> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000053>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000209> (Mittlerer Abschluss (ST))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000209> "Mittlerer Abschluss (ST)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000209> "Mittlerer Abschluss (ST)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000209> "Mittlerer Abschluss (ST) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Sachsen-Anhalt verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000209> "Mittlerer Abschluss (ST) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Saxony-Anhalt."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000209> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000405> <https://w3id.org/lehrplan/ontology/LP_0000406>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000209> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000053>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000826> (Lehrplan (ST))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000826> "Lehrplan (ST)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000826> "curriculum (ST)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000826> "Ein Lehrplan (ST) ist ein Lehrplan des Landes Sachsen-Anhalt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000826> "A curriculum (ST) is a curriculum of the state of Saxony-Anhalt."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000826> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000053>)))
@@ -96,11 +106,15 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000826> ObjectAllValuesFrom(<
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001035> (Bildungsgangniveau (ST))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001035> "Bildungsgangniveau (ST)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001035> "educational track level (ST)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001035> "Ein Bildungsgangniveau (ST) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Sachsen-Anhalt verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001035> "An educational track level (ST) is an educational track level that is used in the curricula of the state of Saxony-Anhalt."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001035> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000053>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002093> (Element (ST))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002093> "Element (ST)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002093> "element (ST)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002093> "Ein Element (ST) ist ein curriculares Element, das aus einem Lehrplan des Landes Sachsen-Anhalt stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002093> "An element (ST) is a curricular element that originates from a curriculum of the federal state of Saxony-Anhalt."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002093> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000053>)))
@@ -108,6 +122,9 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002093> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002094> (Fachniveau Sek II (ST))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002094> "Fachniveau Sek II (ST)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002094> "Fachniveau Sek II (ST)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002094> "Ein Fachniveau Sek II (ST) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Sachsen-Anhalt verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002094> "A Fachniveau Sek II (ST) is a Fachniveau Sek II that is used in the curricula of the state of Saxony-Anhalt."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002094> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000053>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002174> (Lehrplanfragment (ST))

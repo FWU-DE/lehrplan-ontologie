@@ -165,7 +165,10 @@
 
     <owl:Class rdf:about="https://w3id.org/lehrplan/ontology/LP_0000443">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
-        <rdfs:label>Niveaustufe BE/BB</rdfs:label>
+        <rdfs:label xml:lang="de">Niveaustufe BE/BB</rdfs:label>
+        <rdfs:label xml:lang="en">niveau stage BE/BB</rdfs:label>
+        <skos:definition xml:lang="de">Eine Niveaustufe BE/BB ist eine Informationseinheit, die eine der acht Stufen A bis H bezeichnet, mit denen die gemeinsamen Rahmenlehrpläne von Berlin und Brandenburg die Kompetenzentwicklung unabhängig von Jahrgangsstufe und Schulart beschreiben.</skos:definition>
+        <skos:definition xml:lang="en">A niveau stage BE/BB is an information content entity that designates one of the eight stages A to H with which the joint framework curricula of Berlin and Brandenburg describe competence development independently of class level and school type.</skos:definition>
     </owl:Class>
     
 

@@ -111,24 +111,34 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030373>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000173> (Allgemeine Hochschulreife (SL))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000173> "Allgemeine Hochschulreife (SL)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000173> "Allgemeine Hochschulreife (SL)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000173> "Allgemeine Hochschulreife (SL) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Saarland verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000173> "Allgemeine Hochschulreife (SL) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Saarland."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000173> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000300>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000173> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000055>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000187> (Erster Abschluss (SL))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000187> "Erster Abschluss (SL)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000187> "Erster Abschluss (SL)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000187> "Erster Abschluss (SL) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Saarland verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000187> "Erster Abschluss (SL) is an Erster Schulabschluss that is awarded under the regulations of the state of Saarland."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000187> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000301>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000187> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000055>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000211> (Mittlerer Abschluss (SL))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000211> "Mittlerer Abschluss (SL)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000211> "Mittlerer Abschluss (SL)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000211> "Mittlerer Abschluss (SL) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Saarland verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000211> "Mittlerer Abschluss (SL) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Saarland."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000211> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000302>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000211> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000055>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000825> (Lehrplan (SL))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000825> "Lehrplan (SL)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000825> "curriculum (SL)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000825> "Kernlehrplan (SL)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000825> "Ein Lehrplan (SL) ist ein Lehrplan des Landes Saarland."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000825> "A curriculum (SL) is a curriculum of the state of Saarland."@en)
@@ -138,16 +148,23 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000825> ObjectAllValuesFrom(<
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001025> (Fachniveau Sek II (SL))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001025> "Fachniveau Sek II (SL)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001025> "Fachniveau Sek II (SL)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001025> "Ein Fachniveau Sek II (SL) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Saarland verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001025> "A Fachniveau Sek II (SL) is a Fachniveau Sek II that is used in the curricula of the state of Saarland."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001025> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000055>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001028> (Bildungsgangniveau (SL))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001028> "Bildungsgangniveau (SL)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001028> "educational track level (SL)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001028> "Ein Bildungsgangniveau (SL) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Saarland verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001028> "An educational track level (SL) is an educational track level that is used in the curricula of the state of Saarland."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001028> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000055>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002102> (Element (SL))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002102> "Element (SL)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002102> "element (SL)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002102> "Ein Element (SL) ist ein curriculares Element, das aus einem Lehrplan des Saarlandes stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002102> "An element (SL) is a curricular element that originates from a curriculum of the federal state of Saarland."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002102> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000055>)))

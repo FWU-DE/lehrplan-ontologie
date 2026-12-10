@@ -61,29 +61,42 @@ Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000170> (Allgemeine Hochschulreife (MV))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000170> "Allgemeine Hochschulreife (MV)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000170> "Allgemeine Hochschulreife (MV)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000170> "Allgemeine Hochschulreife (MV) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Mecklenburg-Vorpommern verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000170> "Allgemeine Hochschulreife (MV) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Mecklenburg-Western Pomerania."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000170> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000361>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000170> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000052>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000184> (Erster Abschluss (MV))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000184> "Erster Abschluss (MV)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000184> "Erster Abschluss (MV)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000184> "Erster Abschluss (MV) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Mecklenburg-Vorpommern verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000184> "Erster Abschluss (MV) is an Erster Schulabschluss that is awarded under the regulations of the state of Mecklenburg-Western Pomerania."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000184> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000362>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000184> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000052>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000208> (Mittlerer Abschluss (MV))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000208> "Mittlerer Abschluss (MV)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000208> "Mittlerer Abschluss (MV)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000208> "Mittlerer Abschluss (MV) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Mecklenburg-Vorpommern verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000208> "Mittlerer Abschluss (MV) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Mecklenburg-Western Pomerania."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000208> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000363>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000208> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000052>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001011> (Bildungsgangniveau (MV))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001011> "Bildungsgangniveau (MV)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001011> "educational track level (MV)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001011> "Ein Bildungsgangniveau (MV) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Mecklenburg-Vorpommern verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001011> "An educational track level (MV) is an educational track level that is used in the curricula of the state of Mecklenburg-Western Pomerania."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001011> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000052>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002080> (Element (MV))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002080> "Element (MV)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002080> "element (MV)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002080> "Ein Element (MV) ist ein curriculares Element, das aus einem Lehrplan des Landes Mecklenburg-Vorpommern stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002080> "An element (MV) is a curricular element that originates from a curriculum of the federal state of Mecklenburg-Western Pomerania."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002080> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000052>)))
@@ -91,6 +104,9 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002080> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002081> (Fachniveau Sek II (MV))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002081> "Fachniveau Sek II (MV)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002081> "Fachniveau Sek II (MV)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002081> "Ein Fachniveau Sek II (MV) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Mecklenburg-Vorpommern verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002081> "A Fachniveau Sek II (MV) is a Fachniveau Sek II that is used in the curricula of the state of Mecklenburg-Western Pomerania."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002081> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000052>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002136> (Lehrplanfragment (MV))
@@ -178,6 +194,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002163> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002164> (Rahmenplan (MV))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002164> "Rahmenplan (MV)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002164> "framework curriculum (MV)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002164> "Ein Rahmenplan (MV) ist ein Lehrplan, der vom Land Mecklenburg-Vorpommern herausgegeben wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002164> "A framework curriculum (MV) is a curriculum that is issued by the federal state of Mecklenburg-Western Pomerania."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002164> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000052>)))

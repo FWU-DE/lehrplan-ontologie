@@ -56,24 +56,34 @@ Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000165> (Allgemeine Hochschulreife (SN))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000165> "Allgemeine Hochschulreife (SN)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000165> "Allgemeine Hochschulreife (SN)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000165> "Allgemeine Hochschulreife (SN) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Sachsen verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000165> "Allgemeine Hochschulreife (SN) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000165> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000389>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000165> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000047>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000181> (Erster Abschluss (SN))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000181> "Erster Abschluss (SN)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000181> "Erster Abschluss (SN)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000181> "Erster Abschluss (SN) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Sachsen verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000181> "Erster Abschluss (SN) is an Erster Schulabschluss that is awarded under the regulations of the state of Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000181> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000390> <https://w3id.org/lehrplan/ontology/LP_0000391>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000181> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000047>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000205> (Mittlerer Abschluss (SN))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000205> "Mittlerer Abschluss (SN)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000205> "Mittlerer Abschluss (SN)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000205> "Mittlerer Abschluss (SN) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Sachsen verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000205> "Mittlerer Abschluss (SN) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000205> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000392>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000205> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000047>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000818> (Lehrplan (SN))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000818> "Lehrplan (SN)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000818> "curriculum (SN)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000818> "Ein Lehrplan (SN) ist ein Lehrplan des Landes Sachsen."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000818> "A curriculum (SN) is a curriculum of the state of Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000818> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000047>)))
@@ -82,11 +92,15 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000818> ObjectAllValuesFrom(<
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001032> (Bildungsgangniveau (SN))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001032> "Bildungsgangniveau (SN)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001032> "educational track level (SN)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001032> "Ein Bildungsgangniveau (SN) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Sachsen verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001032> "An educational track level (SN) is an educational track level that is used in the curricula of the state of Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001032> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000047>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002089> (Element (SN))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002089> "Element (SN)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002089> "element (SN)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002089> "Ein Element (SN) ist ein curriculares Element, das aus einem Lehrplan des Landes Sachsen stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002089> "An element (SN) is a curricular element that originates from a curriculum of the federal state of Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002089> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000047>)))
@@ -94,6 +108,9 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002089> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002090> (Fachniveau Sek II (SN))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002090> "Fachniveau Sek II (SN)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002090> "Fachniveau Sek II (SN)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002090> "Ein Fachniveau Sek II (SN) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Sachsen verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002090> "A Fachniveau Sek II (SN) is a Fachniveau Sek II that is used in the curricula of the state of Saxony."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002090> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000047>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002110> (Lehrplanfragment (SN))

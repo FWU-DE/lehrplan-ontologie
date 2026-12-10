@@ -128,24 +128,34 @@ Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#example>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000175> (Allgemeine Hochschulreife (BB))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000175> "Allgemeine Hochschulreife (BB)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000175> "Allgemeine Hochschulreife (BB)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000175> "Allgemeine Hochschulreife (BB) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Brandenburg verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000175> "Allgemeine Hochschulreife (BB) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Brandenburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000175> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000235>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000175> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000057>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000189> (Erster Abschluss (BB))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000189> "Erster Abschluss (BB)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000189> "Erster Abschluss (BB)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000189> "Erster Abschluss (BB) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Brandenburg verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000189> "Erster Abschluss (BB) is an Erster Schulabschluss that is awarded under the regulations of the state of Brandenburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000189> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000231> <https://w3id.org/lehrplan/ontology/LP_0000232>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000189> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000057>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000213> (Mittlerer Abschluss (BB))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000213> "Mittlerer Abschluss (BB)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000213> "Mittlerer Abschluss (BB)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000213> "Mittlerer Abschluss (BB) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Brandenburg verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000213> "Mittlerer Abschluss (BB) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Brandenburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000213> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000233> <https://w3id.org/lehrplan/ontology/LP_0000234>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000213> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000057>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000441> (Element (BB))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000441> "Element (BB)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000441> "element (BB)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000441> "Ein Element (BB) ist ein curriculares Element, das aus einem Lehrplan der Länder Berlin und Brandenburg stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000441> "An element (BB) is a curricular element that originates from a curriculum of the federal states of Berlin and Brandenburg."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000441> "Die Unterschiede zw. Berlin und Brandenburg müssten evtl. noch mal genauer geprüft werden. Ggf. sind die Klassen hier noch zu trennen."@de)
@@ -233,14 +243,18 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000459> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000807> (Rahmenlehrplan (BB))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000807> "Rahmenlehrplan (BB)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000807> "framework curriculum (BB)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000807> "Ein Rahmenlehrplan (BB) ist ein Lehrplan des Landes Brandenburg."@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000807> "A Rahmenlehrplan (BB) is a curriculum of the state of Brandenburg."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000807> "A framework curriculum (BB) is a curriculum of the state of Brandenburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000807> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000057>)))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000807> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0000441>))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002069> (Fachniveau Sek II (BB))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002069> "Fachniveau Sek II (BB)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002069> "Fachniveau Sek II (BB)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002069> "Ein Fachniveau Sek II (BB) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Brandenburg verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002069> "A Fachniveau Sek II (BB) is a Fachniveau Sek II that is used in the curricula of the state of Brandenburg."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002069> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000057>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002223> (Lehrplanfragment (BB))
@@ -380,21 +394,33 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030333> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030366> (Bildungsgangniveau (BB))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030366> "Bildungsgangniveau (BB)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030366> "educational track level (BB)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030366> "Ein Bildungsgangniveau (BB) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Brandenburg verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030366> "An educational track level (BB) is an educational track level that is used in the curricula of the state of Brandenburg."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030366> <https://w3id.org/lehrplan/ontology/LP_0000028>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030378> (EBR Niveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030378> "EBR Niveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030378> "EBR level"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030378> "Ein EBR Niveau ist ein Hauptschulniveau, das in Brandenburg zur erweiterten Berufsbildungsreife befähigt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030378> "An EBR level is a Hauptschule level that qualifies for the extended vocational training maturity certificate (erweiterte Berufsbildungsreife) in Brandenburg."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030378> <https://w3id.org/lehrplan/ontology/LP_0000834>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030379> (FOR Niveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030379> "FOR Niveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030379> "FOR level"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030379> "Ein FOR Niveau ist ein Realschulniveau, das in Brandenburg zur Fachoberschulreife befähigt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030379> "A FOR level is a Realschule level that qualifies for the Fachoberschulreife in Brandenburg."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030379> <https://w3id.org/lehrplan/ontology/LP_0000832>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030380> (FOR-Q Niveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030380> "FOR-Q Niveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030380> "FOR-Q level"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030380> "Ein FOR-Q Niveau ist ein Gymnasialniveau Sek I, das in Brandenburg zur Fachoberschulreife mit Berechtigung zum Besuch der gymnasialen Oberstufe befähigt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030380> "A FOR-Q level is a Gymnasialniveau Sek I that qualifies for the Fachoberschulreife with entitlement to attend the upper secondary level of the Gymnasium in Brandenburg."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030380> <https://w3id.org/lehrplan/ontology/LP_0000069>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_4e0f5fbc_4bc4_4eae_bbf3_3d692ba59a4b> (Verweis auf vernetzte Kompetenzen (BB))

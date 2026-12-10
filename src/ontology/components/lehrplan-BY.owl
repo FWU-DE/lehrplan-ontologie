@@ -73,24 +73,34 @@ Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000169> (Allgemeine Hochschulreife (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000169> "Allgemeine Hochschulreife (BY)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000169> "Allgemeine Hochschulreife (BY)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000169> "Allgemeine Hochschulreife (BY) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Bayern verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000169> "Allgemeine Hochschulreife (BY) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Bavaria."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000169> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000157>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000169> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000051>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000183> (Erster Abschluss (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000183> "Erster Abschluss (BY)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000183> "Erster Abschluss (BY)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000183> "Erster Abschluss (BY) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Bayern verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000183> "Erster Abschluss (BY) is an Erster Schulabschluss that is awarded under the regulations of the state of Bavaria."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000183> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000152> <https://w3id.org/lehrplan/ontology/LP_0000153>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000183> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000051>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000207> (Mittlerer Abschluss (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000207> "Mittlerer Abschluss (BY)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000207> "Mittlerer Abschluss (BY)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000207> "Mittlerer Abschluss (BY) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Bayern verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000207> "Mittlerer Abschluss (BY) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Bavaria."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000207> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000154> <https://w3id.org/lehrplan/ontology/LP_0000155> <https://w3id.org/lehrplan/ontology/LP_0000156> <https://w3id.org/lehrplan/ontology/LP_0000192>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000207> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000051>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000434> (Element (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000434> "Element (BY)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000434> "element (BY)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000434> "Ein Element (BY) ist ein curriculares Element, das aus einem Lehrplan des Landes Bayern stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000434> "An element (BY) is a curricular element that originates from a curriculum of the federal state of Bavaria."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000434> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000051>)))
@@ -98,12 +108,16 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000434> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000435> (Fachniveau Sek II (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000435> "Fachniveau Sek II (BY)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000435> "Fachniveau Sek II (BY)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000435> "Ein Fachniveau Sek II (BY) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Bayern verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000435> "A Fachniveau Sek II (BY) is a Fachniveau Sek II that is used in the curricula of the state of Bavaria."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000435> "in Bayern genannt Anforderungsniveau")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000435> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000051>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000819> (LehrplanPLUS (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000819> "LehrplanPLUS (BY)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000819> "LehrplanPLUS (BY)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000819> "Ein LehrplanPLUS (BY) ist ein Lehrplan des Landes Bayern."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000819> "A LehrplanPLUS (BY) is a curriculum of the state of Bavaria."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000819> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000051>)))
@@ -143,6 +157,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002050> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030053> (Bildungsgangniveau (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030053> "Bildungsgangniveau (BY)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030053> "educational track level (BY)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030053> "Ein Bildungsgangniveau (BY) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Bayern verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030053> "An educational track level (BY) is an educational track level that is used in the curricula of the state of Bavaria."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0030053> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000051>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030180> (Verweis auf DaZ (BY))

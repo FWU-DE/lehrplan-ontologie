@@ -61,24 +61,34 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030370>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000162> (Allgemeine Hochschulreife (NW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000162> "Allgemeine Hochschulreife (NW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000162> "Allgemeine Hochschulreife (NW)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000162> "Allgemeine Hochschulreife (NW) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Nordrhein-Westfalen verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000162> "Allgemeine Hochschulreife (NW) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of North Rhine-Westphalia."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000162> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000373>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000162> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000044>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000178> (Erster Abschluss (NW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000178> "Erster Abschluss (NW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000178> "Erster Abschluss (NW)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000178> "Erster Abschluss (NW) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Nordrhein-Westfalen verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000178> "Erster Abschluss (NW) is an Erster Schulabschluss that is awarded under the regulations of the state of North Rhine-Westphalia."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000178> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000374> <https://w3id.org/lehrplan/ontology/LP_0000375>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000178> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000044>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000202> (Mittlerer Abschluss (NW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000202> "Mittlerer Abschluss (NW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000202> "Mittlerer Abschluss (NW)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000202> "Mittlerer Abschluss (NW) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Nordrhein-Westfalen verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000202> "Mittlerer Abschluss (NW) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of North Rhine-Westphalia."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000202> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000376> <https://w3id.org/lehrplan/ontology/LP_0000377>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000202> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000044>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001000> (Kernlehrplan (NW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001000> "Kernlehrplan (NW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001000> "core curriculum (NW)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0001000> "Lehrplan (NW)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001000> "Ein Kernlehrplan (NW) ist ein Lehrplan, der vom Land Nordrhein-Westfalen herausgegeben wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001000> "A core curriculum (NW) is a curriculum that is issued by the federal state of North Rhine-Westphalia."@en)
@@ -88,6 +98,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001000> ObjectAllValuesFrom(<
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002085> (Element (NW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002085> "Element (NW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002085> "element (NW)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002085> "Ein Element (NW) ist ein curriculares Element, das aus einem Lehrplan des Landes Nordrhein-Westfalen stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002085> "An element (NW) is a curricular element that originates from a curriculum of the federal state of North Rhine-Westphalia."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002085> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000044>)))
@@ -95,6 +106,9 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002085> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002086> (Fachniveau Sek II (NW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002086> "Fachniveau Sek II (NW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002086> "Fachniveau Sek II (NW)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002086> "Ein Fachniveau Sek II (NW) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Nordrhein-Westfalen verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002086> "A Fachniveau Sek II (NW) is a Fachniveau Sek II that is used in the curricula of the state of North Rhine-Westphalia."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002086> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000044>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002186> (Lehrplanfragment (NW))
@@ -153,6 +167,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030009> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030041> (Bildungsgangniveau (NW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030041> "Bildungsgangniveau (NW)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030041> "educational track level (NW)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030041> "Ein Bildungsgangniveau (NW) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Nordrhein-Westfalen verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030041> "An educational track level (NW) is an educational track level that is used in the curricula of the state of North Rhine-Westphalia."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0030041> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000044>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030073> (Bereich (NW))

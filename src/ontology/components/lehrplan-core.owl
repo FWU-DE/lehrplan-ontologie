@@ -602,6 +602,7 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000002> (MINT-Fach)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000002> "MINT-Fach"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000002> "STEM subject"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000002> "A \"MINT-Fach\" is a \"Schulfach\" in which learners engage with one of the four areas: mathematics, computer science, natural sciences, and technology."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000002> "Ein “MINT-Fach” ist ein “Schulfach”, in dem sich die Lernenden mit einem der vier Bereiche Mathematik, Informatik, Naturwissenschaft und Technik auseinandersetzen."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000002> <https://w3id.org/lehrplan/ontology/LP_0000001>)
@@ -619,6 +620,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000003> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000004> (Fremdsprachenfach)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000004> "Fremdsprachenfach"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000004> "foreign language subject"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000004> "A foreign language subject is a school subject in which learners acquire a foreign language."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000004> "Ein Fremdsprachenfach ist ein Schulfach, in dem die Lernenden eine Fremdsprache erlernen."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0000004> "In Deutschland übliche Fremdsprachenfächer sind zum Beispiel die Fächer Englisch und Französisch."@de)
@@ -628,6 +630,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000004> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000005> (Gesellschaftswissenschaftsfach)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000005> "Gesellschaftswissenschaftsfach"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000005> "social science subject"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000005> "A social science subject is a school subject in which learners deal with cultural, social, economic and political topics."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000005> "Ein Gesellschaftswissenschaftsfach ist ein Schulfach, in dem sich die Lernenden mit kulturellen, sozialen, ökonomischen und politischen Themen auseinandersetzen."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0000005> "Zu den Gesellschaftswissenschaftsfächern gehören die Fächer Erziehungswissenschaften, Geographie, Geschichte, Sachunterricht, Sozialkunde, Politikwissenschaft und Wirtschaftskunde."@de)
@@ -777,6 +780,9 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3i
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000053> (Berlin-Brandenburg)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000053> "Berlin-Brandenburg"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000053> "Berlin-Brandenburg"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000053> "Berlin-Brandenburg ist eine Bundesland Bezeichnung, die eines der beiden Länder Berlin oder Brandenburg bezeichnet."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000053> "Berlin-Brandenburg is a state designation that designates one of the two states Berlin or Brandenburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000053> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_3000048> <https://w3id.org/lehrplan/ontology/LP_3000057>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000053> <https://w3id.org/lehrplan/ontology/LP_0000040>)
 DisjointClasses(<https://w3id.org/lehrplan/ontology/LP_0000053> <https://w3id.org/lehrplan/ontology/LP_0000054>)
@@ -784,12 +790,16 @@ DisjointClasses(<https://w3id.org/lehrplan/ontology/LP_0000053> <https://w3id.or
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000054> (Ohne-Berlin-Brandenburg)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000054> "Ohne-Berlin-Brandenburg"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000054> "excluding Berlin-Brandenburg"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000054> "Ohne-Berlin-Brandenburg ist eine Bundesland Bezeichnung, die eines der Länder außer Berlin und Brandenburg bezeichnet."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000054> "Excluding Berlin-Brandenburg is a state designation that designates one of the states other than Berlin and Brandenburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000054> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_3000031> <https://w3id.org/lehrplan/ontology/LP_3000043> <https://w3id.org/lehrplan/ontology/LP_3000044> <https://w3id.org/lehrplan/ontology/LP_3000045> <https://w3id.org/lehrplan/ontology/LP_3000046> <https://w3id.org/lehrplan/ontology/LP_3000047> <https://w3id.org/lehrplan/ontology/LP_3000049> <https://w3id.org/lehrplan/ontology/LP_3000050> <https://w3id.org/lehrplan/ontology/LP_3000051> <https://w3id.org/lehrplan/ontology/LP_3000052> <https://w3id.org/lehrplan/ontology/LP_3000053> <https://w3id.org/lehrplan/ontology/LP_3000054> <https://w3id.org/lehrplan/ontology/LP_3000055> <https://w3id.org/lehrplan/ontology/LP_3000056>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000054> <https://w3id.org/lehrplan/ontology/LP_0000040>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000056> (Einführungsphase)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000056> "Einführungsphase"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000056> "introductory phase"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000056> "Eine Einführungsphase ist eine Oberstufenphase, die den ersten Abschnitt der gymnasialen Oberstufe in der Sekundarstufe II beschreibt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000056> "An introductory phase is a secondary phase that describes the first section of the gymnasiale Oberstufe in upper secondary education."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000056> "Sie dient dem Übergang von der Mittelstufe in die Oberstufe, der Angleichung unterschiedlicher Lernvoraussetzungen sowie der Einführung in die Kursstruktur und Arbeitsweisen der Oberstufe."@de)
@@ -798,6 +808,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000056> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000057> (Qualifikationsphase)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000057> "Qualifikationsphase"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000057> "qualification phase"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000057> "Hauptphase"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000057> "Eine Qualifikationsphase ist eine Oberstufenphase, die den zweiten Abschnitt der gymnasialen Oberstufe beschreibt, in dem die erbrachten Leistungen in die Abiturnote einfließen."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000057> "A qualification phase is a secondary phase that describes the second section of the gymnasiale Oberstufe, in which the achievements made count towards the Abitur grade."@en)
@@ -807,6 +818,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000057> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000069> (Gymnasialniveau Sek I)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000069> "Gymnasialniveau Sek I"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000069> "Gymnasialniveau Sek I"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000069> "Ein Gymnasialniveau Sek I ist ein Bildungsgangniveau, das die Anforderungen des gymnasialen Bildungsgangs im Sekundarbereich I beschreibt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000069> "A Gymnasialniveau Sek I is an educational track level that describes the requirements of the Gymnasium educational track in lower secondary education."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000069> "Es umfasst meistens die Jahrgangsstufen 5 bis 10."@de)
@@ -816,6 +828,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000069> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000076> (Allgemeine Hochschulreife)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000076> "Allgemeine Hochschulreife"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000076> "Allgemeine Hochschulreife"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000076> "Allgemeine Hochschulreife ist ein Schulabschluss, der als höchster allgemeinbildender Abschluss zum Studium an einer Hochschule berechtigt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000076> "Allgemeine Hochschulreife is a school-leaving qualification specification for the highest general-education qualification, which entitles its holder to study at a higher education institution."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000076> "Er wird je nach Bundesland und Schulart nach der Jahrgangsstufe 12 oder 13 verliehen."@de)
@@ -827,6 +840,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000078> (Mittlerer Schulabschluss)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000078> "Mittlerer Schulabschluss"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000078> "Mittlerer Schulabschluss"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000078> "Mittlerer Schulabschluss ist ein allgemeinbildender Schulabschluss, der nach der Jahrgangsstufe 10 verliehen wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000078> "Mittlerer Schulabschluss is a school-leaving qualification specification for a general-education qualification that is awarded after grade 10."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000078> "In den Bundesländern trägt der “Mittlere Schulabschluss” verschiedene Bezeichnungen:
@@ -856,6 +870,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000079> (Erster Schulabschluss)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000079> "Erster Schulabschluss"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000079> "Erster Schulabschluss"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000079> "Erster Schulabschluss ist ein allgemeinbildender Schulabschluss, der je nach Bundesland und Schulart nach der Jahrgangsstufe 9 oder 10 als niedrigster allgemeinbildender Abschluss verliehen wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000079> "Erster Schulabschluss is a school-leaving qualification specification for the lowest general-education qualification, which is awarded after grade 9 or 10 depending on the federal state and school type."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000079> "In den Bundesländern trägt der “Erste Schulabschluss” verschiedene Bezeichnungen:
@@ -939,6 +954,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000263> ObjectSomeValuesFrom(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000265> (Fachniveau Sek II)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000265> "Fachniveau Sek II"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000265> "Fachniveau Sek II"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000265> "Ein Fachniveau Sek II ist ein Niveau, das das Anforderungsniveau eines bestimmten Fachs in der Sekundarstufe II bezeichnet und angibt, ob ein Curriculares Element einem Grundkurs oder einem Leistungskurs zugeordnet ist."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000265> "A Fachniveau Sek II is a niveau that denotes the level of requirements of a specific subject in upper secondary education and indicates whether a curricular element is assigned to a Grundkurs or a Leistungskurs."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000265> "Die beiden Fachniveaus unterscheiden sich in der Komplexität und Tiefe des Unterrichts sowie im Umfang der Inhalte und der zu erbringenden Leistungen. Während das „Bildungsgangniveau“ das Niveau eines gesamten Bildungsgangs beschreibt, der auf einen bestimmten Abschluss abzielt, bezieht sich das „Fachniveau Sek II“ auf die spezifischen Anforderungen eines Fachs innerhalb des Gymnasialen Bildungsganges der Sekundarstufe II."@de)
@@ -968,12 +984,18 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000332> ObjectSomeValuesFrom(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000336> (Fachbezogene Kompetenzspezifikation)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000336> "Fachbezogene Kompetenzspezifikation"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000336> "subject-specific competency specification"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000336> "Eine Fachbezogene Kompetenzspezifikation ist eine CE-Kompetenzspezifikation, die eine Kompetenz beschreibt, die einem bestimmten Schulfach zugeordnet ist."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000336> "A subject-specific competency specification is a competency specification that describes a competence assigned to a particular school subject."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000336> "Bezieht sich auf ein bestimmtes Fach")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000336> <https://w3id.org/lehrplan/ontology/LP_0000263>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000337> (Fachübergreifende Kompetenzspezifikation)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000337> "Fachübergreifende Kompetenzspezifikation"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000337> "cross-curricular competency specification"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000337> "Eine Fachübergreifende Kompetenzspezifikation ist eine CE-Kompetenzspezifikation, die eine Kompetenz beschreibt, die über ein einzelnes Schulfach hinausgeht."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000337> "A cross-curricular competency specification is a competency specification that describes a competence extending beyond a single school subject."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000337> "Bezüglich mehrere Fächer bzw. eines Fachverbund"@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000337> <https://w3id.org/lehrplan/ontology/LP_0000263>)
 
@@ -1046,6 +1068,7 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000482> (Strukturierungsfunktion)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000482> "Strukturierungsfunktion"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000482> "structuring function"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000482> "Eine Strukturierungsfunktion ist eine Funktionsspezifikation, die ein Lehrplanelement als strukturierenden Teil eines Lehrplans kennzeichnet."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000482> "A structuring function is a function specification that marks a curriculum element as a structuring part of a curriculum."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0000482> "Überschriften, Kapitel, Themenfelder, Kompetenzbereiche"@de)
@@ -1054,6 +1077,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000482> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000493> (Beschreibungsfunktion)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000493> "Beschreibungsfunktion"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000493> "description function"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000493> "Eine Beschreibungsfunktion ist eine Funktionsspezifikation, die ein Lehrplanelement als beschreibenden Teil eines Lehrplans kennzeichnet."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000493> "A description function is a function specification that marks a curriculum element as a describing part of a curriculum."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000493> <https://w3id.org/lehrplan/ontology/LP_0000478>)
@@ -1061,6 +1085,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000493> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000499> (Bezugsfunktionen)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000499> "Bezugsfunktionen"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000499> "reference function"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000499> "Eine Bezugsfunktion ist eine Funktionsspezifikation, die kennzeichnet, worauf sich ein länderspezifisches curriculares Element im Lehrplan inhaltlich bezieht."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000499> "A reference function is a function specification that indicates what a state-specific curricular element in a curriculum refers to in terms of content."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000499> "Die Ontologie definiert drei konkrete Bezugsfunktionen als Individuen. Die Begrifflichkeiten stammen aus den Bildungsstandards der KMK. Sie gelten besonders für die Fächer Deutsch und Mathematik."@de)
@@ -1092,6 +1117,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000508> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000530> (Grundkursniveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000530> "Grundkursniveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000530> "basic course level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000530> "A basic course level is a subject level upper secondary (Sek II) within the Gymnasium track of upper secondary education that conveys content and competencies at a basic level of requirements."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000530> "Ein Grundkursniveau ist ein Fachniveau Sek II im gymnasialen Bildungsgang der Sekundarstufe II, das Inhalte und Kompetenzen auf einem grundlegenden Anforderungsniveau vermittelt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000530> "Es beschreibt, in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb eines Fachs behandelt werden."@de)
@@ -1101,6 +1127,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000530> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000531> (Leistungskursniveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000531> "Leistungskursniveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000531> "advanced course level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000531> "An advanced course level is a subject level upper secondary (Sek II) within the Gymnasium track of upper secondary education that conveys content and competencies at an advanced level of requirements."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000531> "Ein Leistungskursniveau ist ein Fachniveau Sek II im gymnasialen Bildungsgang der Sekundarstufe II, das Inhalte und Kompetenzen auf einem vertieften Anforderungsniveau vermittelt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000531> "Es beschreibt, in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb eines Fachs behandelt werden."@de)
@@ -1130,6 +1157,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000540> ObjectSomeValuesFrom(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000541> (Erste Fremdsprache)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000541> "Erste Fremdsprache"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000541> "first foreign language"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000541> "Eine Erste Fremdsprache ist ein Schulfachbezug, der ausdrückt, dass ein Schulfach als erste Fremdsprache unterrichtet wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000541> "A first foreign language is a school subject property that expresses that a school subject is taught as the first foreign language."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000541> <https://w3id.org/lehrplan/ontology/LP_0000540>)
@@ -1137,6 +1165,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000541> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000542> (Zweite Fremdsprache)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000542> "Zweite Fremdsprache"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000542> "second foreign language"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000542> "Eine Zweite Fremdsprache ist ein Schulfachbezug, der ausdrückt, dass ein Schulfach als zweite Fremdsprache unterrichtet wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000542> "A second foreign language is a school subject property that expresses that a school subject is taught as the second foreign language."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000542> <https://w3id.org/lehrplan/ontology/LP_0000540>)
@@ -1144,6 +1173,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000542> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000543> (Dritte Fremdsprache)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000543> "Dritte Fremdsprache"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000543> "third foreign language"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000543> "Eine Dritte Fremdsprache ist ein Schulfachbezug, der ausdrückt, dass ein Schulfach als dritte Fremdsprache unterrichtet wird."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000543> "A third foreign language is a school subject property that expresses that a school subject is taught as the third foreign language."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000543> <https://w3id.org/lehrplan/ontology/LP_0000540>)
@@ -1151,6 +1181,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000543> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000544> (Pflichtfach)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000544> "Pflichtfach"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000544> "compulsory subject"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000544> "Ein Pflichtfach ist ein Schulfachbezug, der ausdrückt, dass ein Schulfach von allen Lernenden eines Bildungsgangs verbindlich belegt werden muss."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000544> "A compulsory subject is a school subject property that expresses that a school subject must be taken by all learners of an educational track."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000544> <https://w3id.org/lehrplan/ontology/LP_0000540>)
@@ -1158,6 +1189,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000544> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000545> (Wahlpflichtfach)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000545> "Wahlpflichtfach"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000545> "compulsory elective subject"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000545> "Ein Wahlpflichtfach ist ein Schulfachbezug, der ausdrückt, dass ein Schulfach aus einem vorgegebenen Angebot verpflichtend ausgewählt werden muss."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000545> "A compulsory elective subject is a school subject property that expresses that a school subject must be chosen from a prescribed set of options."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000545> "Ggf. könnte auf Wahlfach und Pflichfach geschlossen werden. Dies ist aktuell nicht implementiert."@de)
@@ -1174,6 +1206,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000547> <http://purl.obolibra
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000551> (Wahlfach)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000551> "Wahlfach"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000551> "elective subject"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000551> "Fakultatives Fach"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000551> "Ein Wahlfach ist ein Schulfachbezug, der ausdrückt, dass ein Schulfach freiwillig zusätzlich belegt werden kann."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000551> "An elective subject is a school subject property that expresses that a school subject can be taken voluntarily in addition."@en)
@@ -1215,6 +1248,7 @@ The \"Bildungsstandards\" of the KMK represent a combination of content and outp
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000802> (Anforderungsbereich)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000802> "Anforderungsbereich"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000802> "requirement area"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000802> "Ein Anforderungsbereich ist ein Niveau, das das Ausmaß an Eigenleistung und komplexem Denken angibt, das ein Lernziel von Lernenden erfordert."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000802> "A requirement area is a niveau that specifies the degree of independent work and complex thinking that a learning objective requires of learners."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000802> "Umfasst Repräsentationen für die drei Anforderungsbereiche. Im deutschen und österreichischen Schulsystem werden die Lernziele meist in drei Anforderungsbereiche aufgeteilt, die ein unterschiedliches Ausmaß von Eigenleistung und komplexem Denken vom Schüler erfordern. Der Anforderungsbereich I umfasst meist eine Reproduktion, Anforderungsbereich II eine Reorganisation (Umgestaltung) sowie einen Transfer (Übertragung, Anwendung) und Anforderungsbereich III Urteilsbildung, Reflexion und Problemlösung."@de)
@@ -1300,6 +1334,7 @@ the Gymnasium track, which leads to the General University Entrance Qualificatio
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000832> (Realschulniveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000832> "Realschulniveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000832> "Realschule level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000832> "Ein Realschulniveau ist ein Bildungsgangniveau, das das Niveau des Realschulbildungsgangs beschreibt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000832> "A Realschule level is an educational track level that describes the level of the Realschule track."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000832> "Es beschreibt, in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden."@de)
@@ -1309,6 +1344,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000832> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000834> (Hauptschulniveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000834> "Hauptschulniveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000834> "Hauptschule level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000834> "Ein Hauptschulniveau ist ein Bildungsgangniveau, das beschreibt, in welcher Tiefe und mit welchem Anspruch Lerninhalte und Kompetenzen im Hauptschulbildungsgang behandelt werden."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000834> "A Hauptschule level is an educational track level that describes the depth and degree of demand with which learning content and competences are addressed in the Hauptschule educational track."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000834> <https://w3id.org/lehrplan/ontology/LP_0000028>)
@@ -1316,6 +1352,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000834> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000835> (Gymnasialniveau Sek II)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000835> "Gymnasialniveau Sek II"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000835> "Gymnasium upper secondary level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000835> "Ein Gymnasialniveau Sek II ist ein Bildungsgangniveau, das beschreibt, in welcher Tiefe und mit welchem Anspruch Lerninhalte und Kompetenzen im gymnasialen Bildungsgang des Sekundarbereichs II behandelt werden."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000835> "A Gymnasium upper secondary level is an educational track level that describes the depth and degree of demand with which learning content and competences are addressed in the Gymnasium educational track of upper secondary education."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000835> "Es umfasst meistens die Jahrgangsstufen 11 bis 13."@de)
@@ -1370,6 +1407,7 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001015> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0010001> (Fremdsprachenniveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0010001> "Fremdsprachenniveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0010001> "foreign language level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0010001> "Ein Fremdsprachenniveau ist ein Niveau, das angibt, in welchem Umfang Lernende eine Fremdsprache verstehen, sprechen, lesen und schreiben können."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0010001> "A foreign language level is a level that indicates the extent to which learners can understand, speak, read and write a foreign language."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0010001> "Es entspricht dem Gemeinsamen Europäischen Referenzrahmen für Sprachen (GER), der die Sprachbeherrschung einer Fremdsprache in sechs Stufen von A1 (Anfänger) bis C2 (annähernd muttersprachliches Niveau) systematisiert. Es dient als Vergleichsgrundlage innerhalb von Bildungsabschlüssen und internationalen Qualifikationen."@de)
@@ -1422,6 +1460,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030266> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030267> (Allgemeinbildende Schulart)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030267> "Allgemeinbildende Schulart"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030267> "general education school type"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030267> "Eine allgemeinbildende Schulart ist eine Schulart, deren Bildungsauftrag vorrangig auf die Vermittlung einer allgemeinen, nicht berufsbezogenen Bildung ausgerichtet ist und auf weiterführende Schul- oder Bildungsabschlüsse vorbereitet."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030267> "A general education school type is a school type whose educational mission is primarily directed at providing general, non-vocational education and that prepares for further school or educational qualifications."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030267> <https://w3id.org/lehrplan/ontology/LP_0000111>)
@@ -1445,6 +1484,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030269> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030319> (Berufsbildende Schulart)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030319> "Berufsbildende Schulart"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030319> "vocational school type"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030319> "Eine berufsbildende Schulart ist eine Schulart, deren Bildungsauftrag schwerpunktmäßig auf die berufliche Bildung und Qualifizierung ausgerichtet ist und die auf die Aufnahme, Ausübung oder Höherqualifizierung in beruflichen Tätigkeiten vorbereitet."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030319> "A vocational school type is a school type whose educational mission focuses on vocational education and qualification and that prepares for taking up, practising or advancing in occupational activities."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030319> <https://w3id.org/lehrplan/ontology/LP_0000111>)
@@ -1452,6 +1492,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030319> <https://w3id.org/leh
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030320> (Förderschulart)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030320> "Förderschulart"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030320> "special needs school type"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030320> "Eine Förderschulart ist eine Schulart für Schülerinnen und Schüler mit festgestelltem sonderpädagogischem Förderbedarf, die durch spezielle pädagogische, therapeutische und organisatorische Maßnahmen eine individuelle Förderung gewährleistet."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030320> "A special needs school type is a school type for pupils with diagnosed special educational needs that ensures individual support through special pedagogical, therapeutic and organisational measures."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030320> <https://w3id.org/lehrplan/ontology/LP_0000111>)
@@ -1492,6 +1533,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030335> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030361> (Grundschulniveau)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030361> "Grundschulniveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030361> "primary school level"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030361> "Ein Grundschulniveau ist ein Bildungsgangniveau, das beschreibt, in welcher Tiefe und mit welchem Anspruch Lerninhalte und Kompetenzen im Primarbereich behandelt werden."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030361> "A primary school level is an educational track level that describes the depth and degree of demand with which learning content and competences are addressed in primary education."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030361> <https://w3id.org/lehrplan/ontology/LP_0000028>)

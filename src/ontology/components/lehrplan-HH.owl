@@ -74,24 +74,34 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030367>))
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000163> (Allgemeine Hochschulreife (HH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000163> "Allgemeine Hochschulreife (HH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000163> "Allgemeine Hochschulreife (HH)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000163> "Allgemeine Hochschulreife (HH) ist eine Allgemeine Hochschulreife, die nach den Regelungen des Landes Hamburg verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000163> "Allgemeine Hochschulreife (HH) is an Allgemeine Hochschulreife that is awarded under the regulations of the state of Hamburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000163> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000060>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000163> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000076> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000045>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000179> (Erster Abschluss (HH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000179> "Erster Abschluss (HH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000179> "Erster Abschluss (HH)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000179> "Erster Abschluss (HH) ist ein Erster Schulabschluss, der nach den Regelungen des Landes Hamburg verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000179> "Erster Abschluss (HH) is an Erster Schulabschluss that is awarded under the regulations of the state of Hamburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000179> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000271> <https://w3id.org/lehrplan/ontology/LP_0000272>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000179> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000079> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000045>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000203> (Mittlerer Abschluss (HH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000203> "Mittlerer Abschluss (HH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000203> "Mittlerer Abschluss (HH)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000203> "Mittlerer Abschluss (HH) ist ein Mittlerer Schulabschluss, der nach den Regelungen des Landes Hamburg verliehen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000203> "Mittlerer Abschluss (HH) is a Mittlerer Schulabschluss that is awarded under the regulations of the state of Hamburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000203> ObjectOneOf(<https://w3id.org/lehrplan/ontology/LP_0000270>))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000203> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000078> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000045>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000426> (Element (HH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000426> "Element (HH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000426> "element (HH)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000426> "Ein Element (HH) ist ein curriculares Element, das aus einem Lehrplan des Landes Hamburg stammt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000426> "An element (HH) is a curricular element that originates from a curriculum of the federal state of Hamburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000426> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000045>)))
@@ -104,6 +114,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000428> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000822> (Bildungsplan (HH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000822> "Bildungsplan (HH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000822> "Bildungsplan (HH)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000822> "Ein Bildungsplan (HH) ist ein Lehrplan des Landes Hamburg."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000822> "A Bildungsplan (HH) is a curriculum of the state of Hamburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000822> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000045>)))
@@ -112,11 +123,17 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000822> ObjectAllValuesFrom(<
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001108> (Bildungsgangniveau (HH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001108> "Bildungsgangniveau (HH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001108> "educational track level (HH)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001108> "Ein Bildungsgangniveau (HH) ist ein Bildungsgangniveau, das in den Lehrplänen des Landes Hamburg verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001108> "An educational track level (HH) is an educational track level that is used in the curricula of the state of Hamburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001108> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000045>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002072> (Fachniveau Sek II (HH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002072> "Fachniveau Sek II (HH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002072> "Fachniveau Sek II (HH)"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002072> "Ein Fachniveau Sek II (HH) ist ein Fachniveau Sek II, das in den Lehrplänen des Landes Hamburg verwendet wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002072> "A Fachniveau Sek II (HH) is a Fachniveau Sek II that is used in the curricula of the state of Hamburg."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002072> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000265> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000045>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002210> (Lehrplanfragment (HH))
