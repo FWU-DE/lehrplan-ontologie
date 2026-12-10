@@ -79,15 +79,17 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000202> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001000> (Kernlehrplan (NW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001000> "Kernlehrplan (NW)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0001000> "Lehrplan (NW)")
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001000> "Ein “Kernlehrplan (NW)” ist ein “Lehrplan” im Bundesland Nordrhein-Westfalen.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0001000> "Lehrplan (NW)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001000> "Ein Kernlehrplan (NW) ist ein Lehrplan, der vom Land Nordrhein-Westfalen herausgegeben wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001000> "A core curriculum (NW) is a curriculum that is issued by the federal state of North Rhine-Westphalia."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001000> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000044>)))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001000> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0002085>))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002085> (Element (NW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002085> "Element (NW)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002085> "Lehrplanelement bezogen auf den Lehrplan von Nordrhein-Westfalen"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002085> "Ein Element (NW) ist ein curriculares Element, das aus einem Lehrplan des Landes Nordrhein-Westfalen stammt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002085> "An element (NW) is a curricular element that originates from a curriculum of the federal state of North Rhine-Westphalia."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002085> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000044>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002086> (Fachniveau Sek II (NW))

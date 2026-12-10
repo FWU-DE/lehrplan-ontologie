@@ -45,6 +45,7 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0001014>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0002158>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030356>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030374>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
 
 
 
@@ -73,7 +74,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000205> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000818> (Lehrplan (SN))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000818> "Lehrplan (SN)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000818> "Ein “Lehrplan (SN)” ist ein “Lehrplan” im Bundesland Sachsen.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000818> "Ein Lehrplan (SN) ist ein Lehrplan des Landes Sachsen."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000818> "A curriculum (SN) is a curriculum of the state of Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000818> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000047>)))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000818> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0002089>))
 
@@ -85,7 +87,8 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001032> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002089> (Element (SN))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002089> "Element (SN)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002089> "Lehrplanelement bezogen auf den Lehrplan von Sachsen"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002089> "Ein Element (SN) ist ein curriculares Element, das aus einem Lehrplan des Landes Sachsen stammt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002089> "An element (SN) is a curricular element that originates from a curriculum of the federal state of Saxony."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002089> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000047>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002090> (Fachniveau Sek II (SN))
@@ -111,15 +114,19 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002114> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002115> (Lernziel und Lerninhalt (SN))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002115> "Lernziel und Lerninhalt (SN)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002115> "\"Lernziele und Lerninhalte sind verbindlich. Sie kennzeichnen grundlegende Anforderungen in den Bereichen Wissenserwerb, Kompetenzentwicklung und Werteorientierung.
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002115> "Ein Lernziel und Lerninhalt (SN) ist ein Element (SN), das verbindliche grundlegende Anforderungen in den Bereichen Wissenserwerb, Kompetenzentwicklung und Werteorientierung beschreibt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002115> "A learning objective and learning content (SN) is an element (SN) that describes binding basic requirements in the areas of knowledge acquisition, competence development and value orientation."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0002115> "\"Lernziele und Lerninhalte sind verbindlich. Sie kennzeichnen grundlegende Anforderungen in den Bereichen Wissenserwerb, Kompetenzentwicklung und Werteorientierung.
 
-Im Sinne der Vergleichbarkeit von Lernprozessen erfolgt die Beschreibung der Lernziele in der Regel unter Verwendung einheitlicher Begriffe. Diese verdeutlichen bei zunehmendem Umfang und steigender Komplexität der Lernanforderungen didaktische Schwerpunktsetzungen für die unterrichtliche Erarbeitung der Lerninhalte.\"")
+Im Sinne der Vergleichbarkeit von Lernprozessen erfolgt die Beschreibung der Lernziele in der Regel unter Verwendung einheitlicher Begriffe. Diese verdeutlichen bei zunehmendem Umfang und steigender Komplexität der Lernanforderungen didaktische Schwerpunktsetzungen für die unterrichtliche Erarbeitung der Lerninhalte.\""@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002115> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002089> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000479>) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002116> (Bemerkung (SN))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002116> "Bemerkung (SN)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002116> "\"Bemerkungen haben Empfehlungscharakter. Gegenstand der Bemerkungen sind inhaltliche Erläuterungen, Hinweise auf geeignete Lehr- und Lernmethoden und Beispiele für Möglichkeiten einer differenzierten Förderung der Schüler. Sie umfassen Bezüge zu Lernzielen und Lerninhalten des gleichen Faches, zu anderen Fächern und zu den überfachlichen Bildungs- und Erziehungszielen.\"")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002116> "Eine Bemerkung (SN) ist ein Element (SN), das Empfehlungen in Form inhaltlicher Erläuterungen, Hinweise auf geeignete Lehr- und Lernmethoden oder Beispiele für eine differenzierte Förderung enthält."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002116> "A remark (SN) is an element (SN) that contains recommendations in the form of content explanations, references to suitable teaching and learning methods or examples of differentiated support for students."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0002116> "\"Bemerkungen haben Empfehlungscharakter. Gegenstand der Bemerkungen sind inhaltliche Erläuterungen, Hinweise auf geeignete Lehr- und Lernmethoden und Beispiele für Möglichkeiten einer differenzierten Förderung der Schüler. Sie umfassen Bezüge zu Lernzielen und Lerninhalten des gleichen Faches, zu anderen Fächern und zu den überfachlichen Bildungs- und Erziehungszielen.\""@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002116> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002089> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0001014>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030050> (Ziel (SN))

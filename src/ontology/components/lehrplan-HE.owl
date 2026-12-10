@@ -84,7 +84,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001005> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002076> (Element (HE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002076> "Element (HE)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002076> "Lehrplanelement bezogen auf den Lehrplan von Hessen"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002076> "Ein Element (HE) ist ein curriculares Element, das aus einem Lehrplan des Landes Hessen stammt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002076> "An element (HE) is a curricular element that originates from a curriculum of the federal state of Hesse."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002076> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000050>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002077> (Fachniveau Sek II (HE))
@@ -101,7 +102,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002169> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002184> (Kerncurriculum (HE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002184> "Kerncurriculum (HE)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002184> "Ein “Kerncurriculum (HE)” ist ein “Lehrplan” im Bundesland Hessen.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002184> "Ein Kerncurriculum (HE) ist ein Lehrplan, der vom Land Hessen herausgegeben wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002184> "A core curriculum (HE) is a curriculum that is issued by the federal state of Hesse."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002184> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000050>)))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002184> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0002076>))
 

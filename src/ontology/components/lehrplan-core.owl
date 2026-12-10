@@ -293,7 +293,8 @@ Declaration(Datatype(<http://qudt.org/schema/qudt/LatexString>))
 # Annotation Property: <https://w3id.org/lehrplan/ontology/LP_0000015> (tracker item)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000015> "tracker item"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000015> "IRIs or similar locators for requests or discussions of an ontology term."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000015> "tracker item is a relation between an ontology term and an IRI or similar locator that refers to a request or discussion concerning that term."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000015> "tracker item ist eine Relation zwischen einem Ontologiebegriff und einer IRI oder einem ähnlichen Lokator, die auf eine Anfrage oder Diskussion zu diesem Begriff verweist."@de)
 
 
 ############################
@@ -399,7 +400,9 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000495> "
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000537> "has school subject"@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000537> "hat Schulfach"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000537> "Wird verwendet, um etwas einem Fach oder einem Fach mit besonderem \"Bezug\" (z.B. Zweite Fremdsprache) zuzuordnen."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000537> "hat Schulfach ist eine Relation zwischen einer Entität und einem Schulfach, die angibt, welchem Schulfach (gegebenenfalls mit einem bestimmten Schulfachbezug) die Entität zugeordnet ist."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000537> "has school subject is a relation between an entity and a school subject that specifies which school subject (possibly with a particular school subject property) the entity is assigned to."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000537> "Wird verwendet, um etwas einem Fach oder einem Fach mit besonderem \"Bezug\" (z.B. Zweite Fremdsprache) zuzuordnen."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000537> "wird üblicherweise am Lehrplan verwendet; kann ggf. auch an Kompetenzbereichen/Kompetenzspezifikation bzw. Themenbereichen/Themen verwendet werden, z.B. bei Lehrplänene die sich auf mehrere Fächer beziehen")
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0000537> "Gegeben sind:
 
@@ -439,7 +442,8 @@ ObjectPropertyRange(<https://w3id.org/lehrplan/ontology/LP_0000556> <https://w3i
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000565> "has direct part"@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000565> "hat direkten Teil"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000565> "a relation to specify a part at a particular level of granularity"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000565> "has direct part is a relation between a whole and a part that specifies the part at the immediately subordinate level of granularity."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000565> "hat direkten Teil ist eine Relation zwischen einem Ganzen und einem Teil, die den Teil auf der unmittelbar darunterliegenden Granularitätsebene angibt."@de)
 SubObjectPropertyOf(<https://w3id.org/lehrplan/ontology/LP_0000565> <http://purl.obolibrary.org/obo/BFO_0000051>)
 InverseObjectProperties(<https://w3id.org/lehrplan/ontology/LP_0000565> <https://w3id.org/lehrplan/ontology/LP_0000566>)
 
@@ -447,7 +451,8 @@ InverseObjectProperties(<https://w3id.org/lehrplan/ontology/LP_0000565> <https:/
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000566> "direct part of"@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000566> "direkt Teil von"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000566> "a relation between a specific part (at some level of granularity) and its whole."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000566> "direct part of is a relation between a part and a whole that specifies the whole at the immediately superordinate level of granularity."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000566> "direkt Teil von ist eine Relation zwischen einem Teil und einem Ganzen, die das Ganze auf der unmittelbar übergeordneten Granularitätsebene angibt."@de)
 SubObjectPropertyOf(<https://w3id.org/lehrplan/ontology/LP_0000566> <http://purl.obolibrary.org/obo/BFO_0000050>)
 
 # Object Property: <https://w3id.org/lehrplan/ontology/LP_0000812> (für Schulart)
@@ -1098,7 +1103,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000531> <https://w3id.org/leh
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000536> "Element (Bista)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000536> "element (Bista)"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000536> "Lehrplanelement bezogen auf die Vorgaben der KMK-Bildungsstandards"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000536> "Ein Element (Bista) ist ein curriculares Element, das aus den Bildungsstandards der Kultusministerkonferenz (KMK) stammt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000536> "An element (Bista) is a curricular element that originates from the educational standards of the Standing Conference of the Ministers of Education and Cultural Affairs (KMK)."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000536> <https://w3id.org/lehrplan/ontology/LP_0000261>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000540> (Schulfachbezug)
@@ -1190,9 +1196,10 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000567> ObjectIntersectionOf(
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000571> "Bildungsstandard (KMK)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000571> "educational standard (KMK)"@en)
 AnnotationAssertion(rdfs:seeAlso <https://w3id.org/lehrplan/ontology/LP_0000571> <https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2004/2004_12_16-Bildungsstandards-Konzeption-Entwicklung.pdf>)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000571> "Der “Bildungsstandard” ist eine “Informationseinheit”, die klar definierte, verbindliche Lernziele beschreibt, welche die Lernenden zu einem bestimmten Zeitpunkt erreichen sollen. Sie sorgt für eine einheitliche Qualität und Transparenz im Bildungssystem und ermöglicht eine objektive Messung der Leistungen.
-Die von der Kultusministerkonferenz (KMK) verabschiedeten Bildungsstandards greifen allgemeine Bildungsziele auf und legen fest, welche Kompetenzen die Schülerinnen und Schüler bis zu einer bestimmten Jahrgangsstufe an wesentlichen Inhalten erworben haben sollen. Die Bildungsstandards konzentrieren sich auf Kernbereiche eines Fachs und beschreiben erwartete Lernergebnisse. Die Bildungsstandards der Kultusministerkonferenz stellen eine Mischung aus Inhalts- und Outputstandards dar. Sie beziehen sich auf das im Durchschnitt erwartete Niveau der Leistungen von Schülerinnen und Schülern am Ende der Jahrgangsstufe 4, beim Ersten Schulabschluss, beim Mittleren Schulabschluss und bei der Allgemeinen Hochschulreife und sind damit Regelstandards. (Vgl. KMK)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000571> "The \"Bildungsstandard\" is an “Information Content Entity” that describes clearly defined, binding learning objectives which learners are expected to achieve at a specific point in time. It ensures consistent quality and transparency within the education system and enables objective performance measurement.
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000571> "Ein Bildungsstandard (KMK) ist eine Informationseinheit, die von der Kultusministerkonferenz (KMK) verabschiedete, verbindliche Lernziele beschreibt, welche die Lernenden bis zu einem bestimmten Zeitpunkt ihrer Schullaufbahn erreichen sollen."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000571> "An educational standard (KMK) is an information content entity that describes binding learning objectives adopted by the Standing Conference of the Ministers of Education and Cultural Affairs (KMK) which learners are expected to achieve by a specific point in their school career."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000571> "Sie sorgt für eine einheitliche Qualität und Transparenz im Bildungssystem und ermöglicht eine objektive Messung der Leistungen. Die von der Kultusministerkonferenz (KMK) verabschiedeten Bildungsstandards greifen allgemeine Bildungsziele auf und legen fest, welche Kompetenzen die Schülerinnen und Schüler bis zu einer bestimmten Jahrgangsstufe an wesentlichen Inhalten erworben haben sollen. Die Bildungsstandards konzentrieren sich auf Kernbereiche eines Fachs und beschreiben erwartete Lernergebnisse. Die Bildungsstandards der Kultusministerkonferenz stellen eine Mischung aus Inhalts- und Outputstandards dar. Sie beziehen sich auf das im Durchschnitt erwartete Niveau der Leistungen von Schülerinnen und Schülern am Ende der Jahrgangsstufe 4, beim Ersten Schulabschluss, beim Mittleren Schulabschluss und bei der Allgemeinen Hochschulreife und sind damit Regelstandards. (Vgl. KMK)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000571> "It ensures consistent quality and transparency within the education system and enables objective performance measurement.
 The \"Bildungsstandards\" adopted by the Kultusministerkonferenz (KMK) reflect general educational goals and define which competencies students should have acquired in key subject areas by a certain grade level.
 The \"Bildungsstandards\" focus on core areas of a subject and describe expected learning outcomes.
 The \"Bildungsstandards\" of the KMK represent a combination of content and output standards. They refer to the average expected performance level of students at the end of grade 4, at the point of the First School Leaving Certificate, the Intermediate School Leaving Certificate, and the General Higher Education Entrance Qualification, and are therefore considered regular standards. (cf. KMK)"@en)
@@ -1735,7 +1742,9 @@ ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000020> <https://w3id.org
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000046> "Sekundarbereich II"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000046> "Gymnasiale Oberstufe"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000046> "Sekundarstufe II"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000046> "Ist eine Schulstufe des Gymnasiums, die aber auch an anderen Schularten eingerichtet werden kann. Sie deckt die Jahrgangsstufen 11-13 oder 10-12 ab, je nach Land und Schulart. (Allgemeinbildender Bildungsgang mit Abiturprüfung als Abschluss, der zur Allgemeinen Hochschulreife führt.)")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000046> "Der Sekundarbereich II ist eine Schulstufe des Gymnasiums oder anderer Schularten, die je nach Land und Schulart die Jahrgangsstufen 11–13 oder 10–12 umfasst."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000046> "The Sekundarbereich II is an educational level of the Gymnasium or of other school types that comprises grades 11–13 or 10–12, depending on the federal state and school type."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000046> "Allgemeinbildender Bildungsgang mit Abiturprüfung als Abschluss, der zur Allgemeinen Hochschulreife führt."@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000020> <https://w3id.org/lehrplan/ontology/LP_0000046>)
 ObjectPropertyAssertion(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0000046> <https://w3id.org/lehrplan/ontology/LP_0000050>)
 ObjectPropertyAssertion(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0000046> <https://w3id.org/lehrplan/ontology/LP_0000051>)
@@ -1777,27 +1786,32 @@ ObjectPropertyAssertion(<https://w3id.org/lehrplan/ontology/LP_0000026> <https:/
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000479> (Kompetenzbeschreibungsfunktion)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000479> "Kompetenzbeschreibungsfunktion"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000479> "Ein Element, das diese Funktion innehat, beschreibt Kompetenzen, die SuS haben können oder eine Ausführung, in der die Kompetenz angewandt wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000479> "Die Kompetenzbeschreibungsfunktion ist eine Beschreibungsfunktion, die einem curricularen Element zukommt, das Kompetenzen von Schülerinnen und Schülern oder eine Ausführung, in der eine Kompetenz angewandt wird, beschreibt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000479> "The Kompetenzbeschreibungsfunktion is a description function that applies to a curricular element describing competences that students may have or a performance in which a competence is applied."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0000479> "Ein Lehrplanelement, das die Funktion innehat, beschreibt z.B. \"Die SuS sollen komplexe Zahlen addieren können\" oder \"über Konflikte sprechen\". Üblicherweise beginnt die Beschreibung mit \"Die SuS sollen .... \". Die Beschreibungen enthalten üblicherweise Operatoren."@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000493> <https://w3id.org/lehrplan/ontology/LP_0000479>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000480> (Lerninhaltsbeschreibungsfunktion)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000480> "Lerninhaltsbeschreibungsfunktion"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000480> "Ein Element, das diese Funktion innehat, beschreibt Inhalte, die im Unterricht vermittelt werden. Es beschreibt konkrete Themen oder Handlungsanweisungen zur Gestaltung des Unterrichts oder Mittel zum Erlangen von Kompetenzen."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000480> "Die Lerninhaltsbeschreibungsfunktion ist eine Beschreibungsfunktion, die einem curricularen Element zukommt, das im Unterricht zu vermittelnde Inhalte beschreibt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000480> "The Lerninhaltsbeschreibungsfunktion is a description function that applies to a curricular element describing content to be taught in lessons."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000480> "Es beschreibt konkrete Themen oder Handlungsanweisungen zur Gestaltung des Unterrichts oder Mittel zum Erlangen von Kompetenzen."@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000493> <https://w3id.org/lehrplan/ontology/LP_0000480>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000481> (Materialbeschreibungsfunktion)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000481> "Materialbeschreibungsfunktion"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000481> "Ein Element, das diese Funktion innehat, beschreibt Materialien, die im Unterricht verwendet werden können."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000481> "Die Materialbeschreibungsfunktion ist eine Beschreibungsfunktion, die ein Lehrplanelement als Beschreibung von Materialien kennzeichnet, die im Unterricht verwendet werden können."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000481> "The material description function is a description function that marks a curriculum element as describing materials that can be used in teaching."@en)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000493> <https://w3id.org/lehrplan/ontology/LP_0000481>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000497> (Bereichsfunktion)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000497> "Bereichsfunktion"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000497> "Ein Lehrplanelement, das diese Funktion innehat, beschreibt einen Kompetenzbereich. Einem Kompetenzbereich können Teilkompetenzbereiche untergeordnet werden."@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000497> "Ein Lehrplanelement, das diese Funktion innehat, beschreibt einen Teilkompetenzbereich. Teilkompetenzbereiche sind üblicherweise einem Kompetenzbereich oder anderen Teilkompetenzbereichen untergeordnet."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000497> "Die Bereichsfunktion ist eine Strukturierungsfunktion, die ein Lehrplanelement als Beschreibung eines Kompetenzbereichs oder Teilkompetenzbereichs kennzeichnet."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000497> "The area function is a structuring function that marks a curriculum element as describing a competence area or sub-competence area."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000497> "Einem Kompetenzbereich können Teilkompetenzbereiche untergeordnet werden. Teilkompetenzbereiche sind üblicherweise einem Kompetenzbereich oder anderen Teilkompetenzbereichen untergeordnet."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0000497> "Ein Lehrplanelement, das diese Funktion innehat, beschreibt ein Thema. Ein Thema kann einem Themenfeld oder anderen Themen untergeordnet werden."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0000497> "Ein Lehrplanelement, das diese Funktion innehat, beschreibt ein Themenfeld. Einem Themenfeld können Themen untergeordnet werden."@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000482> <https://w3id.org/lehrplan/ontology/LP_0000497>)
@@ -1827,37 +1841,39 @@ ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000478> <https://w3id.org
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000535> (Unterrichtsstunde)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000535> "Unterrichtsstunde"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000535> "Die Unterrichtsstunde ist ein festgelegter Zeitabschnitt für den Unterrichtsablauf."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000535> "Die Unterrichtsstunde ist eine Einheit, die einen festgelegten Zeitabschnitt des Unterrichtsablaufs als Maß für Zeitdauern angibt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000535> "The lesson is a unit that specifies a fixed time period of the course of teaching as a measure for durations."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000535> "Im Allgemeinen umfasst eine Schulstunde 45 Minuten."@de)
 ClassAssertion(<http://qudt.org/schema/qudt/Unit> <https://w3id.org/lehrplan/ontology/LP_0000535>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000627> (Fragmentfunktion)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000627> "Fragmentfunktion"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000627> "Ist eine Strukturierungsfunktion, die ein Lehrplanelement innehaben kann. 
-Ein Lehrplanelement, das diese Funktion innehat, identifiziert einen Teil des Lehrplans. Die Art des Lehrplanteils muss nicht näher spezifiziert sein.
-
-Wenngleich diese Definition auch auf Kompetenzbereiche oder Themenfelder anwendbar ist, ist sie ihnen ausdrücklich nicht gleichzusetzen, über- oder unterzuordnen. 
-Die Funktion soll also nur für Elemente verwendet werden, die nicht über die anderen Strukturierungsfunktionen spezifiziert werden können."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000627> "Die Fragmentfunktion ist eine Strukturierungsfunktion, die ein Lehrplanelement als Kennzeichnung eines nicht näher spezifizierten Teils des Lehrplans ausweist."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000627> "The fragment function is a structuring function that marks a curriculum element as identifying an unspecified part of the curriculum."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000627> "Wenngleich diese Definition auch auf Kompetenzbereiche oder Themenfelder anwendbar ist, ist sie ihnen ausdrücklich nicht gleichzusetzen, über- oder unterzuordnen. Die Funktion soll also nur für Elemente verwendet werden, die nicht über die anderen Strukturierungsfunktionen spezifiziert werden können."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0000627> "Funktion eines Lehrplanelements, das z.B. ein Kapitel, einen Absatz oder bestimmte Seiten des Lehrplans identifiziert."@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000482> <https://w3id.org/lehrplan/ontology/LP_0000627>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000803> (Anforderungsbereich 1: Reproduktion)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000803> "Anforderungsbereich 1: Reproduktion"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000803> "Der Anforderungsbereich 1 umfasst, dass Lernende grundlegende Inhalte aus einem klar abgegrenzten Themenfeld wiedergeben können. Dabei sollen sie vertraute Arbeitstechniken und Methoden anwenden, die zuvor eingeübt wurden.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000803> "Der Anforderungsbereich 1: Reproduktion ist ein Anforderungsbereich, der verlangt, dass Lernende grundlegende Inhalte aus einem klar abgegrenzten Themenfeld wiedergeben und dabei eingeübte Arbeitstechniken und Methoden anwenden."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000803> "Requirement area 1: reproduction is a requirement area that requires learners to reproduce basic content from a clearly delimited topic area using practised working techniques and methods."@en)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000802> <https://w3id.org/lehrplan/ontology/LP_0000803>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000804> (Anforderungsbereich 2: Reorganisation und Transfer)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000804> "Anforderungsbereich 2: Reorganisation und Transfer"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000804> "Der Anforderungsbereich 2 umfasst das selbstständige Strukturieren von Inhalten und deren Übertragung in bekannte Zusammenhänge. Lernende sollen das Erlernte sinnvoll anwenden und methodisch angemessen nutzen können.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000804> "Der Anforderungsbereich 2: Reorganisation und Transfer ist ein Anforderungsbereich, der verlangt, dass Lernende Inhalte selbstständig strukturieren, auf bekannte Zusammenhänge übertragen und methodisch angemessen anwenden."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000804> "Requirement area 2: reorganisation and transfer is a requirement area that requires learners to structure content independently, transfer it to familiar contexts and apply it in a methodologically appropriate way."@en)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000802> <https://w3id.org/lehrplan/ontology/LP_0000804>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000805> (Anforderungsbereich 3: Reflexion und Problemlösung)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000805> "Anforderungsbereich 3: Reflexion und Problemlösung"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000805> "Der Anforderungsbereich 3 umfasst die Fähigkeit, sich kritisch und reflektiert mit neuen Fragestellungen auseinanderzusetzen. Lernende sollen Methoden selbstständig einsetzen, um begründete Einschätzungen, Interpretationen oder Lösungsansätze zu entwickeln.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000805> "Der Anforderungsbereich 3: Reflexion und Problemlösung ist ein Anforderungsbereich, der verlangt, dass Lernende sich kritisch mit neuen Fragestellungen auseinandersetzen und Methoden selbstständig einsetzen, um begründete Einschätzungen, Interpretationen oder Lösungsansätze zu entwickeln."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000805> "Requirement area 3: reflection and problem solving is a requirement area that requires learners to engage critically with new questions and to use methods independently to develop well-founded assessments, interpretations or solutions."@en)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000802> <https://w3id.org/lehrplan/ontology/LP_0000805>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0001014> (Hinweisbeschreibungsfunktion)
@@ -1879,37 +1895,49 @@ ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000499> <https://w3id.org
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0030312> (C1 Fachkundige Sprachkenntnisse)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030312> "C1 Fachkundige Sprachkenntnisse"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030312> "Kann ein breites Spektrum anspruchsvoller, längerer Texte verstehen und auch implizite Bedeutungen erfassen. Kann sich spontan und fließend ausdrücken, ohne öfter deutlich erkennbar nach Worten suchen zu müssen. Kann die Sprache im gesellschaftlichen und beruflichen Leben oder in Ausbildung und Studium wirksam und flexibel gebrauchen. Kann sich klar, strukturiert und ausführlich zu komplexen Sachverhalten äußern und dabei verschiedene Mittel zur Textverknüpfung angemessen verwenden.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030312> "Das C1 Fachkundige Sprachkenntnisse ist ein Fremdsprachenniveau, das die GER-Stufe C1 bezeichnet, auf der Lernende anspruchsvolle, längere Texte einschließlich impliziter Bedeutungen verstehen und sich spontan, fließend und strukturiert auch zu komplexen Sachverhalten äußern können."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030312> "C1 Effective operational proficiency is a foreign language level that denotes CEFR level C1, at which learners can understand demanding, longer texts including implicit meaning and express themselves spontaneously, fluently and in a structured way, even on complex subjects."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030312> "Kann ein breites Spektrum anspruchsvoller, längerer Texte verstehen und auch implizite Bedeutungen erfassen. Kann sich spontan und fließend ausdrücken, ohne öfter deutlich erkennbar nach Worten suchen zu müssen. Kann die Sprache im gesellschaftlichen und beruflichen Leben oder in Ausbildung und Studium wirksam und flexibel gebrauchen. Kann sich klar, strukturiert und ausführlich zu komplexen Sachverhalten äußern und dabei verschiedene Mittel zur Textverknüpfung angemessen verwenden."@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0010001> <https://w3id.org/lehrplan/ontology/LP_0030312>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0030313> (C2 Annähernd muttersprachliche Kenntnisse)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030313> "C2 Annähernd muttersprachliche Kenntnisse"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030313> "Kann praktisch alles, was er/sie liest oder hört, mühelos verstehen. Kann Informationen aus verschiedenen schriftlichen und mündlichen Quellen zusammenfassen und dabei Begründungen und Erklärungen in einer zusammenhängenden Darstellung wiedergeben. Kann sich spontan, sehr flüssig und genau ausdrücken und auch bei komplexeren Sachverhalten feinere Bedeutungsnuancen deutlich machen.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030313> "Das C2 Annähernd muttersprachliche Kenntnisse ist ein Fremdsprachenniveau, das die GER-Stufe C2 bezeichnet, auf der Lernende praktisch alles Gelesene oder Gehörte mühelos verstehen und sich spontan, sehr flüssig und genau auch mit feinen Bedeutungsnuancen ausdrücken können."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030313> "C2 Mastery is a foreign language level that denotes CEFR level C2, at which learners can understand with ease virtually everything heard or read and express themselves spontaneously, very fluently and precisely, including finer shades of meaning."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030313> "Kann praktisch alles, was er/sie liest oder hört, mühelos verstehen. Kann Informationen aus verschiedenen schriftlichen und mündlichen Quellen zusammenfassen und dabei Begründungen und Erklärungen in einer zusammenhängenden Darstellung wiedergeben. Kann sich spontan, sehr flüssig und genau ausdrücken und auch bei komplexeren Sachverhalten feinere Bedeutungsnuancen deutlich machen."@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0010001> <https://w3id.org/lehrplan/ontology/LP_0030313>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0030314> (B2 Selbständige Sprachverwendung)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030314> "B2 Selbständige Sprachverwendung"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030314> "Kann die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen verstehen; versteht im eigenen Spezialgebiet auch Fachdiskussionen. Kann sich so spontan und fließend verständigen, dass ein normales Gespräch mit Muttersprachlern ohne größere Anstrengung auf beiden Seiten gut möglich ist. Kann sich zu einem breiten Themenspektrum klar und detailliert ausdrücken, einen Standpunkt zu einer aktuellen Frage erläutern und die Vor- und Nachteile verschiedener Möglichkeiten angeben.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030314> "Das B2 Selbständige Sprachverwendung ist ein Fremdsprachenniveau, das die GER-Stufe B2 bezeichnet, auf der Lernende die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen verstehen und sich so spontan und fließend verständigen können, dass ein normales Gespräch mit Muttersprachlern ohne größere Anstrengung möglich ist."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030314> "B2 Vantage is a foreign language level that denotes CEFR level B2, at which learners can understand the main ideas of complex texts on concrete and abstract topics and interact with a degree of spontaneity and fluency that makes regular interaction with native speakers possible without strain."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030314> "Kann die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen verstehen; versteht im eigenen Spezialgebiet auch Fachdiskussionen. Kann sich so spontan und fließend verständigen, dass ein normales Gespräch mit Muttersprachlern ohne größere Anstrengung auf beiden Seiten gut möglich ist. Kann sich zu einem breiten Themenspektrum klar und detailliert ausdrücken, einen Standpunkt zu einer aktuellen Frage erläutern und die Vor- und Nachteile verschiedener Möglichkeiten angeben."@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0010001> <https://w3id.org/lehrplan/ontology/LP_0030314>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0030315> (B1 Fortgeschrittene Sprachverwendung)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030315> "B1 Fortgeschrittene Sprachverwendung"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030315> "Kann die Hauptpunkte verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge aus Arbeit, Schule, Freizeit usw. geht. Kann die meisten Situationen bewältigen, denen man auf Reisen im Sprachgebiet begegnet. Kann sich einfach und zusammenhängend über vertraute Themen und persönliche Interessengebiete äußern. Kann über Erfahrungen und Ereignisse berichten, Träume, Hoffnungen und Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030315> "Das B1 Fortgeschrittene Sprachverwendung ist ein Fremdsprachenniveau, das die GER-Stufe B1 bezeichnet, auf der Lernende bei klarer Standardsprache die Hauptpunkte zu vertrauten Themen verstehen und sich einfach und zusammenhängend über vertraute Themen und persönliche Interessengebiete äußern können."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030315> "B1 Threshold is a foreign language level that denotes CEFR level B1, at which learners can understand the main points of clear standard input on familiar matters and produce simple connected text on familiar topics and areas of personal interest."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030315> "Kann die Hauptpunkte verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge aus Arbeit, Schule, Freizeit usw. geht. Kann die meisten Situationen bewältigen, denen man auf Reisen im Sprachgebiet begegnet. Kann sich einfach und zusammenhängend über vertraute Themen und persönliche Interessengebiete äußern. Kann über Erfahrungen und Ereignisse berichten, Träume, Hoffnungen und Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben."@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0010001> <https://w3id.org/lehrplan/ontology/LP_0030315>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0030316> (A2 Grundlegende Kenntnisse)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030316> "A2 Grundlegende Kenntnisse"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030316> "Kann Sätze und häufig gebrauchte Ausdrücke verstehen, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen (z. B. Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung). Kann sich in einfachen, routinemäßigen Situationen verständigen, in denen es um einen einfachen und direkten Austausch von Informationen über vertraute und geläufige Dinge geht. Kann mit einfachen Mitteln die eigene Herkunft und Ausbildung, die direkte Umgebung und Dinge im Zusammenhang mit unmittelbaren Bedürfnissen beschreiben.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030316> "Das A2 Grundlegende Kenntnisse ist ein Fremdsprachenniveau, das die GER-Stufe A2 bezeichnet, auf der Lernende häufig gebrauchte Sätze und Ausdrücke aus Bereichen unmittelbarer Bedeutung verstehen und sich in einfachen, routinemäßigen Situationen verständigen können."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030316> "A2 Waystage is a foreign language level that denotes CEFR level A2, at which learners can understand frequently used sentences and expressions related to areas of most immediate relevance and communicate in simple and routine situations."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030316> "Kann Sätze und häufig gebrauchte Ausdrücke verstehen, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen (z. B. Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung). Kann sich in einfachen, routinemäßigen Situationen verständigen, in denen es um einen einfachen und direkten Austausch von Informationen über vertraute und geläufige Dinge geht. Kann mit einfachen Mitteln die eigene Herkunft und Ausbildung, die direkte Umgebung und Dinge im Zusammenhang mit unmittelbaren Bedürfnissen beschreiben."@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0010001> <https://w3id.org/lehrplan/ontology/LP_0030316>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0030317> (A1 Anfänger)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030317> "A1 Anfänger"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030317> "Kann vertraute, alltägliche Ausdrücke und ganz einfache Sätze verstehen und verwenden, die auf die Befriedigung konkreter Bedürfnisse zielen. Kann sich und andere vorstellen und anderen Leuten Fragen zu ihrer Person stellen – z. B. wo sie wohnen, was für Leute sie kennen oder was für Dinge sie haben – und kann auf Fragen dieser Art Antwort geben. Kann sich auf einfache Art verständigen, wenn die Gesprächspartnerinnen oder Gesprächspartner langsam und deutlich sprechen und bereit sind zu helfen.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030317> "Das A1 Anfänger ist ein Fremdsprachenniveau, das die GER-Stufe A1 bezeichnet, auf der Lernende vertraute, alltägliche Ausdrücke und ganz einfache Sätze verstehen und verwenden und sich auf einfache Art verständigen können, wenn langsam und deutlich gesprochen wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030317> "A1 Breakthrough is a foreign language level that denotes CEFR level A1, at which learners can understand and use familiar everyday expressions and very basic phrases and interact in a simple way provided the other person talks slowly and clearly."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030317> "Kann vertraute, alltägliche Ausdrücke und ganz einfache Sätze verstehen und verwenden, die auf die Befriedigung konkreter Bedürfnisse zielen. Kann sich und andere vorstellen und anderen Leuten Fragen zu ihrer Person stellen – z. B. wo sie wohnen, was für Leute sie kennen oder was für Dinge sie haben – und kann auf Fragen dieser Art Antwort geben. Kann sich auf einfache Art verständigen, wenn die Gesprächspartnerinnen oder Gesprächspartner langsam und deutlich sprechen und bereit sind zu helfen."@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0010001> <https://w3id.org/lehrplan/ontology/LP_0030317>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0030326> (Leitperspektivenbeschreibungsfunktion)

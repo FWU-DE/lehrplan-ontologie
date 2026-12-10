@@ -62,6 +62,7 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000627>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0002158>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030346>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030363>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
 
 
 
@@ -90,7 +91,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000207> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000434> (Element (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000434> "Element (BY)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000434> "Lehrplanelement bezogen auf den Lehrplan von Bayern"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000434> "Ein Element (BY) ist ein curriculares Element, das aus einem Lehrplan des Landes Bayern stammt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000434> "An element (BY) is a curricular element that originates from a curriculum of the federal state of Bavaria."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000434> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000051>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000435> (Fachniveau Sek II (BY))
@@ -102,7 +104,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000435> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000819> (LehrplanPLUS (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000819> "LehrplanPLUS (BY)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000819> "Ein “LehrplanPLUS (BY)” ist ein “Lehrplan” im Bundesland Bayern.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000819> "Ein LehrplanPLUS (BY) ist ein Lehrplan des Landes Bayern."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000819> "A LehrplanPLUS (BY) is a curriculum of the state of Bavaria."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000819> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000051>)))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000819> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0000434>))
 
@@ -145,21 +148,27 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0030053> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030180> (Verweis auf DaZ (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030180> "Verweis auf DaZ (BY)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030180> "Verweist auf Kap4 - Lernbereiche")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030180> "Ein Verweis auf DaZ (BY) ist ein Element (BY), das auf Lehrplaninhalte zu Deutsch als Zweitsprache (DaZ) Bezug nimmt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030180> "A reference to German as a second language (BY) is an element (BY) that points to curriculum content on German as a second language (DaZ)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030180> "Verweist auf Kap4 - Lernbereiche."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030180> "Verweis zum Lehrplan Deutsch als Zweitsprache -> also auf Lernbereiche eines anderen Lehrplans")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030180> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000434> ObjectAllValuesFrom(<https://w3id.org/lehrplan/ontology/LP_0030072> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000349> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000051>))) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0002158>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030181> (Verweis auf übergreifende Ziele (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030181> "Verweis auf übergreifende Ziele (BY)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030181> "Verweist auf Kap0 - Textabsatz FUEZ")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030181> "Ein Verweis auf übergreifende Ziele (BY) ist ein Element (BY), das auf die fächerübergreifenden Bildungs- und Erziehungsziele eines bayerischen Lehrplans Bezug nimmt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030181> "A reference to cross-curricular objectives (BY) is an element (BY) that points to the cross-curricular educational objectives of a Bavarian curriculum."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030181> "Verweist auf Kap0 - Textabsatz FUEZ."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030181> "Verweis zu den Übergreifenden Zielen (\"Schulart- und fächerübergreifende Bildungs- und Erziehungsziele sowie Alltagskompetenz und Lebensökonomie\") -> also auf Prosatextteil?")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030181> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000434> ObjectAllValuesFrom(<https://w3id.org/lehrplan/ontology/LP_0030072> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0030325> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000051>))) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0002158>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030182> (Verweis auf Querverweise (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030182> "Verweis auf Querverweise (BY)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030182> "Verweist auf Kap4 - Lernbereiche")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030182> "Ein Verweis auf Querverweise (BY) ist ein Element (BY), das auf die Querbezüge eines Lernbereichs zu anderen Fächern oder Lernbereichen Bezug nimmt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030182> "A reference to cross-references (BY) is an element (BY) that points to the links of a learning area to other subjects or learning areas."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030182> "Verweist auf Kap4 - Lernbereiche."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030182> "Verweis auf die Fachlehrpläne anderer Fächer -> also auf Lernbereiche eines anderen Lehrplans")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030182> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000434> ObjectAllValuesFrom(<https://w3id.org/lehrplan/ontology/LP_0030072> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000349> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000051>))) ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0002158>)))
 
@@ -172,28 +181,36 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030183> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030299> (Verweis auf Aufgabe (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030299> "Verweis auf Aufgabe (BY)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030299> "Besteht aus Text, Dateianhängen, Links")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030299> "Ein Verweis auf Aufgabe (BY) ist ein Verweis auf Servicematerialien (BY), der auf eine Aufgabe zum Lehrplan Bezug nimmt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030299> "A reference to a task (BY) is a reference to service materials (BY) that points to a task related to the curriculum."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030299> "Besteht aus Text, Dateianhängen, Links."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030299> "z.B. PDF-Dokument zum Downloaden (Arbeitsblätter o.ä.)")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030299> <https://w3id.org/lehrplan/ontology/LP_0030183>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030300> (Verweis auf Material (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030300> "Verweis auf Material (BY)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030300> "Besteht aus Text, Dateianhängen, Links")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030300> "Ein Verweis auf Material (BY) ist ein Verweis auf Servicematerialien (BY), der auf Unterrichtsmaterial zum Lehrplan Bezug nimmt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030300> "A reference to material (BY) is a reference to service materials (BY) that points to teaching material related to the curriculum."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030300> "Besteht aus Text, Dateianhängen, Links."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030300> "z.B. Verlinkung auf Mundo zu einem spzifischen Material da")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030300> <https://w3id.org/lehrplan/ontology/LP_0030183>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030301> (Verweis auf mebis (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030301> "Verweis auf mebis (BY)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030301> "Besteht aus Text, Links in die ByCS")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030301> "Ein Verweis auf mebis (BY) ist ein Verweis auf Servicematerialien (BY), der auf Angebote der Lernplattform mebis in der BayernCloud Schule (ByCS) Bezug nimmt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030301> "A reference to mebis (BY) is a reference to service materials (BY) that points to resources of the mebis learning platform in the BayernCloud Schule (ByCS)."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030301> "Besteht aus Text, Links in die ByCS."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030301> "Verlinkung zu mebis -> Einloggen über ByCS")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030301> <https://w3id.org/lehrplan/ontology/LP_0030183>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030302> (Verweis auf Erläuterung (BY))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030302> "Verweis auf Erläuterung (BY)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030302> "Erläutert Kompetenzerwartungen und Inhalte; besteht aus Text (inkl. HTML und TeX), Dateianhängen, Links")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030302> "Ein Verweis auf Erläuterung (BY) ist ein Verweis auf Servicematerialien (BY), der auf Erläuterungen zu Kompetenzerwartungen und Inhalten des Lehrplans Bezug nimmt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030302> "A reference to an explanation (BY) is a reference to service materials (BY) that points to explanations of competence expectations and content of the curriculum."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0030302> "Besteht aus Text (inkl. HTML und TeX), Dateianhängen, Links."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030302> "Verweist auf Erläuterungen -> Erläuterungen selbst sind CE-Hinweise")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030302> <https://w3id.org/lehrplan/ontology/LP_0030183>)
 

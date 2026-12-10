@@ -99,6 +99,8 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0001516>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0001517>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0002158>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030377>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#example>))
 
 
 
@@ -153,8 +155,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000564> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000572> (Bildungsgangniveau (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000572> "Bildungsgangniveau (BE)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000572> "Ein Lehrplanelement von Berlin, mit dem ein zu erreichender Abschluss in Verbindung mit Niveaustufe und Jahrgangsstufe zum Ausdruck gebracht wird. Unterklassen entsprechen den konkreten Abschlussniveaus. Deren Instanzen enthalten die Verknüpfung zu Niveaustufe und Jahrgangsstufe."@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000572> "Ein Lehrplanelement von Berlin/Brandenburg, mit dem ein zu erreichender Abschluss in Verbindung mit Niveaustufe und Jahrgangsstufe zum Ausdruck gebracht wird. Unterklassen entsprechen den konkreten Abschlussniveaus. Deren Instanzen enthalten die Verknüpfung zu Niveaustufe und Jahrgangsstufe."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000572> "Ein Bildungsgangniveau (BE) ist ein Bildungsgangniveau aus dem Rahmenlehrplan Berlin/Brandenburg, das einen zu erreichenden Abschluss in Verbindung mit Niveaustufe und Jahrgangsstufe ausdrückt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000572> "An educational track level (BE) is an educational track level from the Berlin/Brandenburg framework curriculum that expresses a qualification to be attained in connection with a proficiency level and a grade level."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000572> "Unterklassen entsprechen den konkreten Abschlussniveaus. Deren Instanzen enthalten die Verknüpfung zu Niveaustufe und Jahrgangsstufe."@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000572> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000028> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000573> (BOA Niveau)
@@ -188,7 +191,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000576> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000577> (Gymnasialniveau Sek I (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000577> "Gymnasialniveau Sek I (BE)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000577> "Abschlussniveau, das zum Übergang in die 2-jährige Qualifikationsphase (Abitur) befähigt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000577> "Ein Gymnasialniveau Sek I (BE) ist ein Gymnasialniveau Sek I aus dem Rahmenlehrplan Berlin/Brandenburg, das zum Übergang in die zweijährige Qualifikationsphase der gymnasialen Oberstufe befähigt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000577> "A Gymnasium level lower secondary (BE) is a Gymnasium level lower secondary (Sek I) from the Berlin/Brandenburg framework curriculum that qualifies for transition to the two-year qualification phase of upper secondary education."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000577> "Die Qualifikationsphase schließt mit dem Abitur ab."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000577> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000069> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001169> (Fachniveau Sek II (BE))
@@ -228,7 +233,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001228> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001441> (Element (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001441> "Element (BE)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001441> "Lehrplanelement bezogen auf den Lehrplan von Berlin."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001441> "Ein Element (BE) ist ein curriculares Element, das aus einem Lehrplan des Landes Berlin stammt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001441> "An element (BE) is a curricular element that originates from a curriculum of the federal state of Berlin."@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0001441> "Die Unterschiede zw. Berlin und Brandenburg müssten evtl. noch mal genauer geprüft werden. Ggf. sind die Klassen hier noch zu trennen."@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001441> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
@@ -237,25 +243,29 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001441> ObjectIntersec
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001445> "Inhalt (BE)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001445> "learning content (BE)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0001445> "Lerninhalt (BE)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001445> "Learning content that is taught as part of teaching. The learning content can be linked to competences that the learner can acquire while learning the content."@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001445> "Lerninhalt, der im Rahmen des Unterrichts vermittelt wird. Der Lerninhalt kann mit Kompetenzen verknüpft sein, die die lernende Person beim Lernen des Inhalts erlangen kann."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001445> "A learning content (BE) is an element (BE) that describes subject matter that is taught as part of lessons."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001445> "Ein Inhalt (BE) ist ein Element (BE), das einen Gegenstand beschreibt, der im Rahmen des Unterrichts vermittelt wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0001445> "Der Lerninhalt kann mit Kompetenzen verknüpft sein, die die lernende Person beim Lernen des Inhalts erlangen kann."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0001445> "The learning content can be linked to competences that the learner can acquire while learning the content."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001445> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0001441> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001446> (Lernmaterial (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001446> "Lernmaterial (BE)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001446> "learning material (BE)"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001446> "Konkrete Mittel (z.B. in Form von Dokumenten), um bestimmte Kompetenzen zu erlernen."@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001446> "Some concrete means (e.g. in the form of documents) to acquire particular competences."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001446> "Ein Lernmaterial (BE) ist ein Element (BE), das ein konkretes Mittel zum Erwerb bestimmter Kompetenzen bezeichnet."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001446> "A learning material (BE) is an element (BE) that denotes a concrete means for acquiring particular competences."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0001446> "In Form von Dokumenten."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0001446> "In the form of documents."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001446> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0001441> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000481>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001447> (standard (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001447> "Standard (BE)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001447> "standard (BE)"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0001447> "Abschlussorientierter Standard (BE)")
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001447> "A competence is a competence item, which expresses a capability an individual already has or acquires throughout a learning process"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001447> "operationalisierbar und messbar"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0001447> "Abschlussorientierter Standard (BE)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001447> "A standard (BE) is an element (BE) that describes an operationalisable and measurable competence that an individual already has or acquires throughout a learning process."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001447> "Ein Standard (BE) ist ein Element (BE), das eine operationalisierbare und messbare Kompetenz beschreibt, die eine Person bereits besitzt oder im Lernprozess erwirbt."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0001447> "Inhaltsbezogener mathematischer Standard (BE)")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001447> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0001441> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000479>)))
 
@@ -263,8 +273,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001447> ObjectIntersectionOf(
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001448> "Thema (BE)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001448> "topic (BE)"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001448> "A concrete topic of school teaching that can be taught through particular learning content."@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001448> "Ein konkretes Thema des Unterrichts, das durch Lerninhalte vermittelt werden kann. Ein Thema kann einem Themenfeld untergeordnet und einem Inhalt untergeordnet sein."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001448> "A topic (BE) is an element (BE) that denotes a concrete subject of school teaching that can be taught through learning content."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001448> "Ein Thema (BE) ist ein Element (BE), das einen konkreten Gegenstand des Unterrichts bezeichnet, der durch Lerninhalte vermittelt werden kann."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0001448> "Ein Thema kann einem Themenfeld untergeordnet und einem Inhalt untergeordnet sein."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0001448> "kommt u.a. in Englisch vor")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001448> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0001441> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
 
@@ -273,8 +284,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001448> ObjectIntersectionOf(
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001449> "Themenfeld (BE)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001449> "topic area (BE)"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0001449> "Themenbereich (BE)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001449> "A topic area includes one or more topics that are the subject of teaching."@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001449> "Ein Themenfeld umfasst ein oder mehrere Themen, die im Unterricht behandelt werden."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001449> "A topic area (BE) is an element (BE) that groups one or more topics (BE) of teaching."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001449> "Ein Themenfeld (BE) ist ein Element (BE), das ein oder mehrere Themen (BE) des Unterrichts zusammenfasst."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0001449> "kommt u.a. in Englisch und Physik vor. \"Themenbereich\" in Mathe")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001449> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0001441> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
 
@@ -282,25 +293,25 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001449> ObjectIntersectionOf(
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001450> "Zusatzmaterial (BE)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001450> "additional material (BE)"@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001450> "Documents which refer to additional resources to learn with."@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001450> "Dokumente, die auf zusätzliche Ressourcen zum Lernen verweisen."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001450> "An additional material (BE) is an element (BE) that refers to supplementary resources for learning."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001450> "Ein Zusatzmaterial (BE) ist ein Element (BE), das auf ergänzende Ressourcen zum Lernen verweist."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001450> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0001441> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000481>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001451> (Übung (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001451> "exercise (BE)"@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001451> "Übung (BE)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001451> "A concrete action that helps to learn a skill."@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001451> "Eine konkrete Maßnahme, die dazu beiträgt, eine Kompetenz zu erlernen."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001451> "An exercise (BE) is an element (BE) that describes a concrete activity that helps to acquire a competence."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001451> "Eine Übung (BE) ist ein Element (BE), das eine konkrete Maßnahme beschreibt, die zum Erlernen einer Kompetenz beiträgt."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001451> <https://w3id.org/lehrplan/ontology/LP_0001441>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001459> (Kompetenzbereich (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0001459> "Kompetenzbereich (BE)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0001459> "Kompetenz (BE)")
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0001459> "Teilkompetenz (BE)")
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001459> "A competence area is a competence item, which groups specific competences together."@en)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001459> "Ein Kompetenzbereich ist zu verstehen als ein Kompetenzelement, das bestimmte Kompetenzen zu einer Gruppe zusammenfasst."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0001459> "Kompetenz (BE)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0001459> "Teilkompetenz (BE)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001459> "A competence area (BE) is an element (BE) that groups particular competences together."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0001459> "Ein Kompetenzbereich (BE) ist ein Element (BE), das bestimmte Kompetenzen zu einer Gruppe zusammenfasst."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0001459> "dealing with expertise"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0001459> "problem solving"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0001459> "reading competencies"@en)
@@ -309,7 +320,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001459> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030004> (Rahmenlehrplan (BE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030004> "Rahmenlehrplan (BE)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030004> "Ein “Rahmenlehrplan (BE)” ist ein “Lehrplan” im Bundesland Berlin.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030004> "Ein Rahmenlehrplan (BE) ist ein Lehrplan, der vom Land Berlin herausgegeben wird."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030004> "A framework curriculum (BE) is a curriculum that is issued by the federal state of Berlin."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0030004> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030004> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0001441>))
 

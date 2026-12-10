@@ -92,7 +92,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000203> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000426> (Element (HH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000426> "Element (HH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000426> "Lehrplanelement bezogen auf den Lehrplan von Hamburg"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000426> "Ein Element (HH) ist ein curriculares Element, das aus einem Lehrplan des Landes Hamburg stammt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000426> "An element (HH) is a curricular element that originates from a curriculum of the federal state of Hamburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000426> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000045>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000428> (Inhalt (HH))
@@ -103,7 +104,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000428> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000822> (Bildungsplan (HH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000822> "Bildungsplan (HH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000822> "Ein “Bildungsplan (HH)” ist ein “Lehrplan” im Bundesland Hamburg.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000822> "Ein Bildungsplan (HH) ist ein Lehrplan des Landes Hamburg."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000822> "A Bildungsplan (HH) is a curriculum of the state of Hamburg."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000822> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000045>)))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000822> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0000426>))
 

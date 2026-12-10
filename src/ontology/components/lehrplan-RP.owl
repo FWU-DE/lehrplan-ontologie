@@ -103,7 +103,8 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000328> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000342> (Element (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000342> "Element (RP)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000342> "Lehrplanelement bezogen auf den Lehrplan von Rheinland-Pfalz"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000342> "Ein Element (RP) ist ein curriculares Element, das aus einem Lehrplan des Landes Rheinland-Pfalz stammt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000342> "An element (RP) is a curricular element that originates from a curriculum of the federal state of Rhineland-Palatinate."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000342> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000345> (Teilthema (RP))
@@ -147,8 +148,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000432> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000433> (Lehrplan (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000433> "Lehrplan (RP)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000433> "Rahmenplan (RP)")
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000433> "Ein “Lehrplan (RP)” ist ein “Lehrplan” im Bundesland Rheinland-Pfalz.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000433> "Rahmenplan (RP)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000433> "Ein Lehrplan (RP) ist ein Lehrplan des Landes Rheinland-Pfalz."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000433> "A curriculum (RP) is a curriculum of the federal state of Rhineland-Palatinate."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000433> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000433> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0000342>))
 

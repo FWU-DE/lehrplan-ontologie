@@ -54,6 +54,7 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0002120>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0002121>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030347>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0030364>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#scopeNote>))
 
 
 
@@ -82,8 +83,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000212> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000821> (Bildungsplan (HB))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000821> "Bildungsplan (HB)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000821> "Lehrplan (HB)")
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000821> "Ein “Bildungsplan (HB)” ist ein “Lehrplan” im Bundesland Bremen.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000821> "Lehrplan (HB)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000821> "Ein Bildungsplan (HB) ist ein Lehrplan des Landes Bremen."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000821> "A Bildungsplan (HB) is a curriculum of the state of Bremen."@en)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000821> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000056>)))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000821> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0002118>))
 
@@ -253,7 +255,9 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030243> ObjectIntersectionOf(
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000034> (Erweitertes Anforderungsniveau (HB))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000034> "Erweitertes Anforderungsniveau (HB)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000034> "Bezeichnet das Niveau, das an Gesamt-, Regel-, Sekundar- u. ä. Schulen sowie Gymnasien bzgl. der Klassenstufen kleiner 11 gilt und das einem gymnasialen Bildungsgang entspricht. D.h. die Schülerinnen und Schüler verfolgen einen Bildungsgang, der zum Abitur führt, sind aber noch nicht in der gymnasialen Oberstufe (Klassenstufe 11/12/13).")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000034> "Das Erweiterte Anforderungsniveau (HB) ist ein Bildungsgangniveau (HB), das an Gesamt-, Regel-, Sekundar- und ähnlichen Schulen sowie an Gymnasien für die Jahrgangsstufen unterhalb von 11 gilt und einem gymnasialen Bildungsgang entspricht."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000034> "The Erweitertes Anforderungsniveau (HB) is an educational track level (HB) that applies to grades below 11 at Gesamtschulen, Regelschulen, Sekundarschulen and similar schools as well as at Gymnasien and corresponds to a Gymnasium educational track."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3id.org/lehrplan/ontology/LP_0000034> "D.h. die Schülerinnen und Schüler verfolgen einen Bildungsgang, der zum Abitur führt, sind aber noch nicht in der gymnasialen Oberstufe (Klassenstufe 11/12/13)."@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000069> <https://w3id.org/lehrplan/ontology/LP_0000034>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000832> <https://w3id.org/lehrplan/ontology/LP_0000034>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0001105> <https://w3id.org/lehrplan/ontology/LP_0000034>)
