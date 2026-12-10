@@ -84,7 +84,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001005> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002076> (Element (HE))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002076> "Element (HE)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002076> "Lehrplan Element bezogen auf den Lehrplan von Hessen"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002076> "Lehrplanelement bezogen auf den Lehrplan von Hessen"@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002076> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000050>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002077> (Fachniveau Sek II (HE))

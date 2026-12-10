@@ -85,7 +85,7 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001032> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002089> (Element (SN))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002089> "Element (SN)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002089> "Lehrplan Element bezogen auf den Lehrplan von Sachsen"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002089> "Lehrplanelement bezogen auf den Lehrplan von Sachsen"@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002089> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000047>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002090> (Fachniveau Sek II (SN))

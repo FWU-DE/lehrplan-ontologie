@@ -90,14 +90,14 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000210> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000824> (Fachanforderung (SH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000824> "Fachanforderung (SH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000824> "Ein “Fachanforderungen (SH)” ist ein “Lehrplan” im Bundesland Schleswig-Holstein.")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000824> "Eine “Fachanforderung (SH)” ist ein “Lehrplan” im Bundesland Schleswig-Holstein.")
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000824> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000438> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000054>)))
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000824> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <https://w3id.org/lehrplan/ontology/LP_0002103>))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002103> (Element (SH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002103> "Element (SH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002103> "Lehrplan Element bezogen auf den Lehrplan von Schleswig-Holstein")
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002103> "Lehrplanelement bezogen auf den Lehrplan von Schleswig-Holstein")
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002103> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000054>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030010> (Fachniveau Sek II (SH))
@@ -117,9 +117,9 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030020> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030020> "Deutsch")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030020> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002103> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030021> (Inhalt und Wissbestand (SH))
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030021> (Inhalt und Wissensbestand (SH))
 
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030021> "Inhalt und Wissbestand (SH)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030021> "Inhalt und Wissensbestand (SH)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030021> "Deutsch Sek II")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030021> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002103> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000480>)))
 

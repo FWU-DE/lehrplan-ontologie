@@ -75,7 +75,7 @@ Annotation(<http://purl.org/dc/terms/description> "Diese Ontologie ist eine form
 Annotation(<http://purl.org/dc/terms/description> "This ontology is a formal representation that captures the fundamental concepts and their relationships to one another in the field of curriculum design and implementation of the German school system."@en)
 Annotation(<http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/>)
 Annotation(<http://purl.org/dc/terms/title> "Curriculum Ontology"@en)
-Annotation(<http://purl.org/dc/terms/title> "Lehrplan Ontologie"@de)
+Annotation(<http://purl.org/dc/terms/title> "Lehrplan-Ontologie"@de)
 Annotation(<http://usefulinc.com/ns/doap#repository> <https://github.com/FWU-DE/lehrplan-ontologie>)
 
 Declaration(Class(:LP_0000567))

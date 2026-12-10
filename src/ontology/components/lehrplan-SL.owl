@@ -147,7 +147,7 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001028> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002102> (Element (SL))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002102> "Element (SL)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002102> "Lehrplan Element bezogen auf den Lehrplan des Saarland"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002102> "Lehrplanelement bezogen auf den Lehrplan des Saarlandes"@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002102> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000055>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002229> (Lehrplanfragment (SL))
@@ -384,9 +384,9 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030135> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030135> "Englisch Sek I und II Gymnasium")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030135> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002102> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0001014>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030136> (Hinweis für die Konzeption von Lernaufgaben mit IK-Schwerpunkt  (SL))
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030136> (Hinweis für die Konzeption von Lernaufgaben mit IK-Schwerpunkt (SL))
 
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030136> "Hinweis für die Konzeption von Lernaufgaben mit IK-Schwerpunkt  (SL)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030136> "Hinweis für die Konzeption von Lernaufgaben mit IK-Schwerpunkt (SL)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030136> "Englisch Sek I und II Gymnasium")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030136> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0002102> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0001014>)))
 

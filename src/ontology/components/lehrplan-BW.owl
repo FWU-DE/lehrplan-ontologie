@@ -92,7 +92,7 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001101> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002051> (Element (BW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002051> "Element (BW)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002051> "Lehrplan Element bezogen auf den Lehrplan von Baden-Württemberg"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002051> "Lehrplanelement bezogen auf den Lehrplan von Baden-Württemberg"@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002051> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000049>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002052> (Lehrplanfragment (BW))

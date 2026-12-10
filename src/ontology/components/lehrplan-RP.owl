@@ -103,7 +103,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000328> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000342> (Element (RP))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000342> "Element (RP)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000342> "Lehrplan Element bezogen auf den Lehrplan von Rheinland-Pfalz"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000342> "Lehrplanelement bezogen auf den Lehrplan von Rheinland-Pfalz"@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0000342> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000046>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000345> (Teilthema (RP))
@@ -208,9 +208,9 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002202> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0002202> "kommt in Deutsch Sek I vor")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0002202> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000342> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030027> (Erfahrungbereich (RP))
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030027> (Erfahrungsbereich (RP))
 
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030027> "Erfahrungbereich (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030027> "Erfahrungsbereich (RP)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030027> "kommt vor in Grundschule Sachunterricht")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030027> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000342> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000483> <https://w3id.org/lehrplan/ontology/LP_0000497>)))
 
@@ -295,9 +295,9 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https:/
 Kommt in Englisch Sek II vor.")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030106> <https://w3id.org/lehrplan/ontology/LP_0030105>)
 
-# Class: <https://w3id.org/lehrplan/ontology/LP_0030107> (Teilerfahrungsberich (RP))
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030107> (Teilerfahrungsbereich (RP))
 
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030107> "Teilerfahrungsberich (RP)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030107> "Teilerfahrungsbereich (RP)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0030107> "wird nicht so im LP benannt. Löschen?
 Kommt in Sachunterricht Primar vor.")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030107> <https://w3id.org/lehrplan/ontology/LP_0030027>)

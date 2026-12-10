@@ -87,7 +87,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001000> ObjectAllValuesFrom(<
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002085> (Element (NW))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002085> "Element (NW)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002085> "Lehrplan Element bezogen auf den Lehrplan von Nordrhein-Westfalen"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002085> "Lehrplanelement bezogen auf den Lehrplan von Nordrhein-Westfalen"@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002085> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000044>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002086> (Fachniveau Sek II (NW))

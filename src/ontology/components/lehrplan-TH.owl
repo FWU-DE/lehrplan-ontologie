@@ -97,7 +97,7 @@ EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0001038> ObjectIntersec
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002097> (Element (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002097> "Element (TH)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002097> "Lehrplan Element bezogen auf den Lehrplan von Thüringen"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002097> "Lehrplanelement bezogen auf den Lehrplan von Thüringen"@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002097> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000031>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002098> (Fachniveau Sek II (TH))

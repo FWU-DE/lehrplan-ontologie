@@ -86,7 +86,7 @@
     <owl:ObjectProperty rdf:about="https://w3id.org/lehrplan/ontology/LP_0000556">
         <rdfs:subPropertyOf rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000024"/>
         <rdfs:range rdf:resource="https://w3id.org/lehrplan/ontology/LP_0000043"/>
-        <rdfs:label xml:lang="de">hat Oberstufensphase</rdfs:label>
+        <rdfs:label xml:lang="de">hat Oberstufenphase</rdfs:label>
     </owl:ObjectProperty>
     
 

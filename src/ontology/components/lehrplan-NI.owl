@@ -142,7 +142,7 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0001009> ObjectIntersectionOf(
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002101> (Element (NI))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0002101> "Element (NI)"@de)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002101> "Lehrplan Element bezogen auf den Lehrplan von Niedersachsen"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0002101> "Lehrplanelement bezogen auf den Lehrplan von Niedersachsen"@de)
 EquivalentClasses(<https://w3id.org/lehrplan/ontology/LP_0002101> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000261> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000043>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0002203> (Kompetenzbereich (NI))
