@@ -674,16 +674,22 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#scopeNote> <https://w3i
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000010> "Person"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000010> "person"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000010> "Eine Person ist ein Objekt, das ein individueller Mensch ist."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000010> "A person is an object that is an individual human being."@en)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000011> (Lehrer Rolle)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000011> "Lehrer Rolle"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000011> "teacher role"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000011> "Eine Lehrer Rolle ist eine Rolle, die einer Person aufgrund ihrer Beauftragung zum Unterrichten an einer Schule zukommt und in Lehrprozessen realisiert wird, die diese Person gestaltet."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000011> "A teacher role is a role that inheres in a person by virtue of their assignment to teach at a school and that is realized in teaching processes designed by this person."@en)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000012> (Schüler Rolle)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000012> "Schüler Rolle"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000012> "student role"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000012> "Eine Schüler Rolle ist eine Rolle, die einer Person aufgrund ihrer Aufnahme an einer Schule zukommt und in Lehrprozessen realisiert wird, an denen diese Person als Lernende teilnimmt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000012> "A student role is a role that inheres in a person by virtue of their enrolment at a school and that is realized in teaching processes in which this person participates as a learner."@en)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000013> (Kompetenz)
 
@@ -1034,6 +1040,8 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https:/
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000478> "Funktionsspezifikation"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000478> "function specification"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000478> "Eine Funktionsspezifikation ist eine Informationseinheit, die angibt, welche Funktion ein curriculares Element innerhalb eines Lehrplans erfüllt."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000478> "A function specification is an information content entity that specifies which function a curricular element fulfils within a curriculum."@en)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000482> (Strukturierungsfunktion)
 
